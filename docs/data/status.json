@@ -1,21 +1,25 @@
 {
-  "generated_at": "2026-11-30T00:11:29+00:00",
+  "generated_at": "2026-11-30T08:18:43+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1848,
-  "changes_this_run": 10,
+  "items_seen": 1851,
+  "changes_this_run": 164,
   "errors": [],
   "state_preserved": false,
-  "public_items": 434,
-  "public_duplicate_revisions_removed": 3,
+  "public_items": 438,
+  "public_duplicate_revisions_removed": 2,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-11-30T00:11:32+00:00",
+  "application_status_checked_at": "2026-11-30T08:18:50+00:00",
   "application_status_candidates": 131,
-  "application_status_open_now": 21,
-  "application_status_fetches": 4,
+  "application_status_open_now": 23,
+  "application_status_fetches": 12,
   "application_status_errors": [],
   "application_status_warnings": [
+    {
+      "title": "相模原市福祉タクシー利用助成事業・自動車燃料費助成事業に係る申請書及び福祉タクシー利用券、自動車燃料給油券の印刷製本・封入封緘委託に係る条件付一般競争入札の結果について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
     {
       "title": "相模原市国民健康保険診療所受付業務に係る労働者派遣（その2）（長期継続契約）の条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -29,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 9,
+  "employment_notices_excluded": 5,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -59,7 +63,6 @@
     "大磯町",
     "小田原市",
     "川崎市",
-    "平塚市",
     "座間市",
     "横浜市",
     "横須賀市",
@@ -73,7 +76,7 @@
   ],
   "open_now_by_region": {
     "神奈川県": 3,
-    "横浜市": 5,
+    "横浜市": 7,
     "川崎市": 0,
     "相模原市": 9,
     "藤沢市": 1,
@@ -90,8 +93,8 @@
     "大磯町": 0,
     "二宮町": 0
   },
-  "open_now_exact_time": 7,
-  "open_now_high_value_exact_time": 4,
+  "open_now_exact_time": 8,
+  "open_now_high_value_exact_time": 5,
   "preparation_due_now": 15,
   "preparation_due_now_high_value": 6,
   "gbiz_enabled": true,
