@@ -1,8 +1,72 @@
 {
   "version": 2,
   "initialized": true,
-  "updated_at": "2026-11-30T22:31:39+00:00",
+  "updated_at": "2026-12-01T16:02:13+00:00",
   "items": {
+    "4ff77d175bd595131453": {
+      "fingerprint": "98238b8e685f7050197e422e35e62a881ce46db59d2f762ce0c1d24fb525a8b4",
+      "source_id": "yokohama_city_info"
+    },
+    "2b68258a49680d26a0c1": {
+      "fingerprint": "1c561252225038d66cdc5a38b93600aeb53ccb76081b57adb38c8fb935b6c7f7",
+      "source_id": "yokohama_city_info"
+    },
+    "b634aab578fcfb1c3d16": {
+      "fingerprint": "391b9c4d247e0618f229eb06885284b415437c6a917561cb81018aa0d8e17f5d",
+      "source_id": "yokohama_city_info"
+    },
+    "21533be39642c976a762": {
+      "fingerprint": "b3a74d9319419734cfbba95c150c2594c05316be95d366c12bacfb0bcd184f27",
+      "source_id": "yokohama_city_info"
+    },
+    "a48db1348cac6fc32aec": {
+      "fingerprint": "ef25e0c0d0967b036db8cb4e00295fcdd7f881625ae80c6648b596dd212c508e",
+      "source_id": "yokohama_city_info"
+    },
+    "a5c86ce5752e303be7c6": {
+      "fingerprint": "6502c12df460fd4e5357e35214b31766724044a60ad4280dac26d7d8adaae299",
+      "source_id": "yokohama_city_info"
+    },
+    "24d5be845406618e027f": {
+      "fingerprint": "f4d958dbd73b43dcf93dacf2b3a83bee0a11f1225c87098f38d8304dacefe525",
+      "source_id": "yokohama_city_info"
+    },
+    "973aa6768a6328adb6ab": {
+      "fingerprint": "367b47c1e8c409267cbaaa0e979f0b69fa4266535f15071631b315d08e5d0d64",
+      "source_id": "yokohama_city_info"
+    },
+    "4e542e437547ad4bb4af": {
+      "fingerprint": "8900742541b5ea741fb7ffa433807530fb77452607d02f2522cfca9a7c94cf0b",
+      "source_id": "yokohama_city_info"
+    },
+    "6329fed2256c6b3b4d3c": {
+      "fingerprint": "d0bdaab24cefb231baca91f2b4957bb7a7941ed23c852c17b8bc47203c15a205",
+      "source_id": "yokohama_city_info"
+    },
+    "e1d41bcbde2e80d2c0a4": {
+      "fingerprint": "2e3b50d09e6f82ba1ba6444344b4718d8e3e3c1922ad9f6fd679ee0992180b00",
+      "source_id": "yokohama_city_info"
+    },
+    "5a00fd9b866ecef31c32": {
+      "fingerprint": "39d93e9f4f2a1cbc830e7a9578d8f9253ce851dfaf8628f3747a3e0cfc9044d0",
+      "source_id": "yokohama_city_info"
+    },
+    "e18c8c2a4abe9e5af1a3": {
+      "fingerprint": "4d63df73786d6f28ba3a8a3f0e4883edf79e8f7d8cd55a2b6a7cca3fd454df08",
+      "source_id": "yokohama_city_info"
+    },
+    "8b8c2059221f5c8d2cee": {
+      "fingerprint": "74ae56e4f53670285c9b421c96861a4d09bfe5c34e061f76a53801e2d02d93e2",
+      "source_id": "yokohama_city_info"
+    },
+    "c2719c0765030d6d1433": {
+      "fingerprint": "d55943b18a0dde851c5842491c09c016ce62686a4e459fae8dd665c6ec120e1c",
+      "source_id": "yokohama_city_info"
+    },
+    "9c01e72b20abcb6f36a4": {
+      "fingerprint": "c75c67f43cc3f1bb2ca34b3dae3a937fe0ef6e15d18fe2a0531d53da6a1a10ff",
+      "source_id": "yokohama_city_info"
+    },
     "66e729dd1d535fe94248": {
       "fingerprint": "9bb209221013f606aa39eaafafc95d6ef940a6cb5118d8f9c4667488d1cb9791",
       "source_id": "yokohama_city_info"
@@ -231,10 +295,6 @@
       "fingerprint": "1738337bd654a28e192831e0c01f419574c631660958df099c76e69c002ffd40",
       "source_id": "yokohama_city_info"
     },
-    "0e4d34eea712356ec9f2": {
-      "fingerprint": "a104c56285188d3c99b64767f296a398b715a3c19e6fdb8eb8ac1c3b7421471c",
-      "source_id": "yokohama_city_info"
-    },
     "7fef7788b76eacf8956d": {
       "fingerprint": "b2ebdc5af8a8053eae713180f4c713bee9df6c41afaec7a2c05204a28b3619b2",
       "source_id": "yokohama_city_info"
@@ -333,10 +393,6 @@
     },
     "5415c5f0dec7cd22fb16": {
       "fingerprint": "5de379e77d21a6e563fb1399607bc69adad2937c0a025c8a45fedce609aceb90",
-      "source_id": "yokohama_city_info"
-    },
-    "8637443befa2ad956422": {
-      "fingerprint": "43e56bf788a05e5739655df5aea9780fa13c4a136eee10c207e46e77aef462ee",
       "source_id": "yokohama_city_info"
     },
     "616d3823c6401b006796": {
@@ -747,68 +803,20 @@
       "fingerprint": "20cde6609e73bdb6ce29cdf717fe305547d5598bb21db2c6ae9f353e456d3927",
       "source_id": "yokohama_city_info"
     },
-    "6fad228bd86d45cd5d82": {
-      "fingerprint": "76014cbe7fe0f82948aaee5d8b989d2bb07c26db8941bee033dfb4a0ffb4ab89",
-      "source_id": "yokohama_city_info"
+    "7ac0eac5dd8712cefe26": {
+      "fingerprint": "94c329619804a89e3d739d48cb2c586cb52cf2fbb439f2f92d85f80141654c2c",
+      "source_id": "yokohama_procurement"
     },
-    "7aa8899408198f0b4718": {
-      "fingerprint": "9ddd418000ff7b53890a2ff0f7baa402191876741f8e9c9bcd6bb296900ea02d",
-      "source_id": "yokohama_city_info"
+    "cf4de2ad9c4e928452a5": {
+      "fingerprint": "729b92d321dd9c3bc7ef3d6c9e6bf05a47323c853e5fd476b98cd6538207bb77",
+      "source_id": "yokohama_procurement"
     },
-    "2daf90d4d4bc6dfbe8bf": {
-      "fingerprint": "4ff0653a581a1faf0b71eee50f2bd9fce29b8ec968cf12bd1fc52428be06eae9",
-      "source_id": "yokohama_city_info"
-    },
-    "5a00fd9b866ecef31c32": {
-      "fingerprint": "68d4dbbf6f93b2cabcc0e0480632bd34c22e65911f76cad3f6acedcbe9854620",
-      "source_id": "yokohama_city_info"
-    },
-    "e18c8c2a4abe9e5af1a3": {
-      "fingerprint": "f50c601f5eb03bc3a953c619cfb09044d0fc0c4784af26413f7df98b9fa45048",
-      "source_id": "yokohama_city_info"
-    },
-    "8b8c2059221f5c8d2cee": {
-      "fingerprint": "5d2e9e23722b3043f2d405f0480a828b2041bfe7436c54974d91d2a545c95944",
-      "source_id": "yokohama_city_info"
-    },
-    "067bd8298c55f8ef7c96": {
-      "fingerprint": "8f454ffe32ff7682021eb9796866c7baa1421cd33c077f8d4d0361079833deef",
-      "source_id": "yokohama_city_info"
-    },
-    "a67ced8149eb307e6adb": {
-      "fingerprint": "6e2290bb8bce46c8ebe98de38ccc8785f973fe22f3ff76174a8093847cec12bf",
-      "source_id": "yokohama_city_info"
-    },
-    "1c1d130e97dedc9e9a2f": {
-      "fingerprint": "30e820feab6f59c20c3d82ec5eba2d2d50812487f13b84f8428ef6c0e235ea0f",
-      "source_id": "yokohama_city_info"
-    },
-    "a53ea6bb40d4f25d8bc7": {
-      "fingerprint": "af9c19e7ed3a3ddf88091c81f3b30832307a1e458c6812d075f52984e76b81f8",
-      "source_id": "yokohama_city_info"
-    },
-    "ed7613f40e82fc748892": {
-      "fingerprint": "8645ecdd0281146e89e1ee3984ce3aaa4cf6a429377627dff70c52d30669ac48",
-      "source_id": "yokohama_city_info"
-    },
-    "dcf470e8820d8e4ca146": {
-      "fingerprint": "39a786f0f580b5685cdd6addefc854f32ab309eff75b1ca1e2f1502a6229fa2e",
-      "source_id": "yokohama_city_info"
-    },
-    "a6ed1a57e9a3172a2b8c": {
-      "fingerprint": "0cc32d4de6ee9ad69a63fca412afb39595d9df57bcb4131c3fcd140ddb1425d9",
-      "source_id": "yokohama_city_info"
-    },
-    "3622badc67dc8334f033": {
-      "fingerprint": "bc53319b4b0ea1755912e26179eb449842a25506be63f98227c23988b7f43e0a",
-      "source_id": "yokohama_city_info"
+    "9ec5c2a908057771494e": {
+      "fingerprint": "64444cfe7303a66421d6b98b5c2ff2e58a0b230732cf4408735d95c299ed035a",
+      "source_id": "yokohama_procurement"
     },
     "040e871bfb1f9a68d716": {
       "fingerprint": "ecc62fdebf7ace41aae43558ef0ca62feb24ce258923c2fdd16b6c24923f9956",
-      "source_id": "yokohama_procurement"
-    },
-    "beb7080b41c3ccb2291f": {
-      "fingerprint": "9211f65ee6f8a73fd40b67cc34d68319f8abd2bb18793d5b220aa14335bf6719",
       "source_id": "yokohama_procurement"
     },
     "b71c8cb093681cdf6c41": {
@@ -851,10 +859,6 @@
       "fingerprint": "2b28509ca9e50d8ed1faa5ab97e3417f2f47f38fa26ebcb48a96060f75bc4184",
       "source_id": "yokohama_procurement"
     },
-    "7ac0eac5dd8712cefe26": {
-      "fingerprint": "bd64079e9c24f36b27a7c7ed8e3b27c18b37bacb3f58481fcd2ce4fe442d57af",
-      "source_id": "yokohama_procurement"
-    },
     "881eff68a390f4ba8b70": {
       "fingerprint": "c4aeeffa9e60173ff96c62c4eff4f1088b7384d1e1991b3cf6e4a9c0e2e8da7b",
       "source_id": "yokohama_procurement"
@@ -863,12 +867,12 @@
       "fingerprint": "0552991da9128309bb1af9f780d161a7a930a7f46bbebcb4558f26ecfb6703f0",
       "source_id": "yokohama_procurement"
     },
-    "deeda46d43be0e372a1b": {
-      "fingerprint": "3f074ea59da658226c6a3d59f4e7497d5a5839b7c8320ecd5c1da5ef6fbed207",
-      "source_id": "yokohama_procurement"
-    },
     "bad261af66c16ac3836c": {
       "fingerprint": "2cea06b30f95b79ababe70307fe1c1c18b2f1c3f3e54cd47b9aec512715b4396",
+      "source_id": "yokohama_procurement"
+    },
+    "deeda46d43be0e372a1b": {
+      "fingerprint": "3f074ea59da658226c6a3d59f4e7497d5a5839b7c8320ecd5c1da5ef6fbed207",
       "source_id": "yokohama_procurement"
     },
     "fb5c71fce31d0c25640d": {
@@ -1015,6 +1019,58 @@
       "fingerprint": "9e5103c9e53aa553691142ee68217d3ca3db676977082155096c5189053ca1d5",
       "source_id": "yokohama_business_sector"
     },
+    "5cf84a94fbb10f3df827": {
+      "fingerprint": "92abe492740ce712ffbdafd835da20d63336ebb95524b33ca7f414f7df0b7145",
+      "source_id": "yokohama_open_data"
+    },
+    "41fa6953958d66e09dde": {
+      "fingerprint": "df1e8d0bce10d4d29f2c892431c0d61f93328a89ece5ba4c34082565d294ddb7",
+      "source_id": "yokohama_open_data"
+    },
+    "da377ca56d628e79749a": {
+      "fingerprint": "41c18216dc652073bf00cd74f9ee0086115696a1cd069a49ee18451efbcfb06e",
+      "source_id": "yokohama_open_data"
+    },
+    "9a00a647337b673e2054": {
+      "fingerprint": "bca347777242b0b7a68ea7d6354b05e02b8b23ca133ee7266e75a1f15d11e6f2",
+      "source_id": "yokohama_open_data"
+    },
+    "7ccbaca8f367c3b0b553": {
+      "fingerprint": "8678bd2832d9afe4e7ae8b6123456f041f39fb347e8dd78a17c98483ff2d765e",
+      "source_id": "yokohama_open_data"
+    },
+    "df9de88bc33048a68f87": {
+      "fingerprint": "1949cdb25018809990822fa28e5e529c9cde39c55afdea4b852a8f3fdd3fc2bb",
+      "source_id": "yokohama_open_data"
+    },
+    "f78b9f19e30c58716d42": {
+      "fingerprint": "5a62c26fb3ade572312074e68ff4693bf4ffe2d4957ce8110f71b19a5ea367ac",
+      "source_id": "yokohama_open_data"
+    },
+    "75c572e947a61f052cac": {
+      "fingerprint": "f80c8b55dc04cc37f71f4b0e1aacbdbb548b577932000b6f025c2be8982a56d2",
+      "source_id": "yokohama_open_data"
+    },
+    "f808e20137455814fb8e": {
+      "fingerprint": "44bbdcd9e788f56f020c1a33d580bb950df462d494230dfbd716f3ee5d08b737",
+      "source_id": "yokohama_open_data"
+    },
+    "4b8857a2f8d6b9881560": {
+      "fingerprint": "8718646e06e16abbe78413b3f9e5c548c69e34ce99eba460498cd86df57fd284",
+      "source_id": "yokohama_open_data"
+    },
+    "a697ab10f2d437d800d2": {
+      "fingerprint": "7a192146009e4a37583332ee929bd8492d244faadef20888bedcc987eb99b2be",
+      "source_id": "yokohama_open_data"
+    },
+    "eefefddb5acd16afdc2a": {
+      "fingerprint": "6397d0637dd2184582144c704b398af8f0f4117209ba47edfb93c31ccffe5996",
+      "source_id": "yokohama_open_data"
+    },
+    "43bbd71029c3a7231f9a": {
+      "fingerprint": "71b053242d9962d2287225da646356853f20be089c6702f4b7f1421ea0c7f357",
+      "source_id": "yokohama_open_data"
+    },
     "c6c8c0ef1a4649f48c12": {
       "fingerprint": "c9d4239b144b2d34488924705507a2c21103cbffeb1550bccc6b5c463e214e99",
       "source_id": "yokohama_open_data"
@@ -1127,10 +1183,6 @@
       "fingerprint": "babc47803d8c7ef539a6396db9c343502da22c8ed76896ac812f6ae6a26dbcf6",
       "source_id": "yokohama_open_data"
     },
-    "df9de88bc33048a68f87": {
-      "fingerprint": "8928c0675ce38f2b95cfaa05e739957fed5bbf6d0566586f9f59e1573c9b4559",
-      "source_id": "yokohama_open_data"
-    },
     "a13278a689b5520ee3c9": {
       "fingerprint": "b5c30c18765ff074fbfd073b718940634d1bca345a57dba5a6eee5a576208a89",
       "source_id": "yokohama_open_data"
@@ -1211,10 +1263,6 @@
       "fingerprint": "521294670dbc369fc4590d865ed008c2f73f58abd33e72cfb462379402a38e8a",
       "source_id": "yokohama_open_data"
     },
-    "f808e20137455814fb8e": {
-      "fingerprint": "5d579ffe16300d80b6dcba381a4d4a5823658876e3d7aa33adc0d6ccc1dd378e",
-      "source_id": "yokohama_open_data"
-    },
     "03bb416aa63cfb5bbe9d": {
       "fingerprint": "c1e3dbe59171e67cd585f2a17dce54b4e8cfa2e271bb9d62a44ade28a8b9ac65",
       "source_id": "yokohama_open_data"
@@ -1235,14 +1283,6 @@
       "fingerprint": "7d1405a090504529adffaa1f243c73ba46f2408c8782b08f70d9d695552497de",
       "source_id": "yokohama_open_data"
     },
-    "5cf84a94fbb10f3df827": {
-      "fingerprint": "e72782213dca1f44344e807ea26f9221f869a8dbd09777d4bb82476ca948b9f4",
-      "source_id": "yokohama_open_data"
-    },
-    "75c572e947a61f052cac": {
-      "fingerprint": "c8496165ab95f51d8fc7e079162a44f24f4d72890ed876a9ebc04812f0c6645d",
-      "source_id": "yokohama_open_data"
-    },
     "c21954afffecfcd15ba8": {
       "fingerprint": "d2eff8d2a7a7017553b829251c743f0f412af58a981baa1f85c16f23b15fb264",
       "source_id": "yokohama_open_data"
@@ -1253,34 +1293,6 @@
     },
     "c7d6a3d59bff11b7f0f1": {
       "fingerprint": "f40d21c3284f98156d30a92e55f1667868d3a67899ea33c6b339610a983a8111",
-      "source_id": "yokohama_open_data"
-    },
-    "9a00a647337b673e2054": {
-      "fingerprint": "492fe4b2081cc81c629690056b9670134354182f4ba71cb3fe4084e7d1acba5d",
-      "source_id": "yokohama_open_data"
-    },
-    "7ccbaca8f367c3b0b553": {
-      "fingerprint": "04f308e41f0c5210abc66529c3e7a68fbf4887dd57a708e5b5a83e2a858fd35f",
-      "source_id": "yokohama_open_data"
-    },
-    "f78b9f19e30c58716d42": {
-      "fingerprint": "b4eeca4384dcd8d044f8edb284e255712c309a29adc78ef0476a66bd88f88f09",
-      "source_id": "yokohama_open_data"
-    },
-    "4b8857a2f8d6b9881560": {
-      "fingerprint": "8f4e6f56463bcd18bad552aea83475a0c426b4f0bc06b612c93cdb2003f603af",
-      "source_id": "yokohama_open_data"
-    },
-    "a697ab10f2d437d800d2": {
-      "fingerprint": "e81bacef6d46c0720e9ac08a7186df679dcf11e39fed344f6a588592c8a9f03a",
-      "source_id": "yokohama_open_data"
-    },
-    "43bbd71029c3a7231f9a": {
-      "fingerprint": "d4ff9d5ab661dd6f8f01ab87ae9945d1b36fedb02293f5189d3213c4d7d1e3c8",
-      "source_id": "yokohama_open_data"
-    },
-    "eefefddb5acd16afdc2a": {
-      "fingerprint": "8e976c75256740307498b2fec44697f15345b82a38b955abe4deedc97aed77f1",
       "source_id": "yokohama_open_data"
     },
     "ac34faf8696f336ba611": {
@@ -1361,10 +1373,6 @@
     },
     "f211147950f5d5259ee6": {
       "fingerprint": "a551edc5467fdb5b5cfbc65d2d7a81bbb924be43e7d27ca7e08f1f3f67d11a26",
-      "source_id": "yokohama_open_data"
-    },
-    "9eab52c58a7cbfe96933": {
-      "fingerprint": "7086103a85395f69e32c5386f720b34421c9cf654f11c5584f44ac1cc5cbe3da",
       "source_id": "yokohama_open_data"
     },
     "70f82614108bd125b1c6": {
@@ -1665,10 +1673,6 @@
     },
     "999135aaefe3e83d8651": {
       "fingerprint": "122a7ce601b59385e875ce9fd9b1730ad73604aa4abe9c1e20d12e7b4321ce11",
-      "source_id": "yokohama_open_data"
-    },
-    "da377ca56d628e79749a": {
-      "fingerprint": "750d4ec241f794863ab7e8a1a4a38e6dd7b195c436a45de2bfad8ad285c2a9d0",
       "source_id": "yokohama_open_data"
     },
     "f83a8fb51f53911d2b83": {
@@ -2659,10 +2663,6 @@
       "fingerprint": "dc99b1899e364ab9f5930a3b191b02a203862103ba85d7ca97af7ac91cba14cd",
       "source_id": "yokohama_open_data"
     },
-    "3fb033ed420e5da08ac5": {
-      "fingerprint": "2c3fc321873a8e8ca5865c8ffbc1ece6c024124f3a40391df7bca5f8316c6b13",
-      "source_id": "yokohama_open_data"
-    },
     "38ada5895895c2bd89d3": {
       "fingerprint": "a396421f7d342dd8d90df3f2464e3882feb9a5a2a9d23a262403040a33acdd94",
       "source_id": "yokohama_open_data"
@@ -2877,10 +2877,6 @@
     },
     "2a5069e94ffbac90de54": {
       "fingerprint": "80258e75c261f15c7c634ef1f410076d62ad464f9c25693bab9dd7b35c924607",
-      "source_id": "yokohama_open_data"
-    },
-    "8fb84208226df3a8056f": {
-      "fingerprint": "b7e5138060e7e043123a5ebf52025b1c51cc58742b8879c0677a42c2d0ac6186",
       "source_id": "yokohama_open_data"
     },
     "7ec5cb944ebd61c742f3": {
@@ -3607,6 +3603,150 @@
       "fingerprint": "f08d31cf0707c6ae9b4b70dcf8ea4704c26fc7dfdf85ebcb7cf46127070d176d",
       "source_id": "yokohama_open_data"
     },
+    "5ed2812e86c9d1ff1ad1": {
+      "fingerprint": "f7f1f0ccfa5d96e255215179d4621b25cdda57d00dcf460646b6bcfaa8d7023d",
+      "source_id": "kanagawa_pref_news"
+    },
+    "efdf026ab76db9f2308b": {
+      "fingerprint": "a343b245cfdab5c2b228c18b16db07a0cddeb7b5a00ed2753bff5452b3946db2",
+      "source_id": "kanagawa_pref_news"
+    },
+    "afd9816ba38baeea5ada": {
+      "fingerprint": "e33542118f0f95e83fa0fb4098085d2d683ea8beae9dfec5cee961bf7391f7b3",
+      "source_id": "kanagawa_pref_news"
+    },
+    "77f4242925d8943b1be4": {
+      "fingerprint": "2dcb6d15918ed4edbabbe4b79f1fa98b16e02d96d645af4a0521e636bc0a36b9",
+      "source_id": "kanagawa_pref_news"
+    },
+    "417a5bda40ed723cff5b": {
+      "fingerprint": "a1786134ce7242fa15f7a93409fc751257191efa11b39cfb2d4b89249df5f6b8",
+      "source_id": "kanagawa_pref_news"
+    },
+    "476d589183591d21b6e5": {
+      "fingerprint": "3bfb1c58884dfc67a1d77cec6294d64012050b1ede9d373e05217308fdbafe89",
+      "source_id": "kanagawa_pref_news"
+    },
+    "d7594c724bde92ed76eb": {
+      "fingerprint": "0c022e0121cc3fb485f82a0f5343fd342deb678b29073267953bfa4c6f535d2b",
+      "source_id": "kanagawa_pref_news"
+    },
+    "1d28edcd516bbd5ef331": {
+      "fingerprint": "2d3925c07859b61f633761f05988e4b88bbbbafd369c6d2d662aa851ea0c2f37",
+      "source_id": "kanagawa_pref_news"
+    },
+    "893b05b4cfe65e6dc5fa": {
+      "fingerprint": "d3515b2d021587cf6a62ae8c7680f4c795ed6469d765530bc6a12faea36c172e",
+      "source_id": "kanagawa_pref_news"
+    },
+    "24244b3d2805428f7655": {
+      "fingerprint": "2514e12aaa844b864cecc7390a60b7a29a0eb783828afaeb15f249246e258c1e",
+      "source_id": "kanagawa_pref_news"
+    },
+    "21cc48c24d0a2b786ba3": {
+      "fingerprint": "7652341b93a16ba9abd68e0cf4a139011bd57cf92a2d0bfaf8cec3cafafce2ab",
+      "source_id": "kanagawa_pref_news"
+    },
+    "83b94dce26da6a4343b8": {
+      "fingerprint": "a0ad077aa633063b35fc05ba8901b3d58495b2b0a48ebee0108b4da149df3666",
+      "source_id": "kanagawa_pref_news"
+    },
+    "86c9f412344f921454e6": {
+      "fingerprint": "d2bfb607812de2c3e023dd1eb48d4a97632989e2445c4e5453f09580b6361eb2",
+      "source_id": "kanagawa_pref_news"
+    },
+    "7edf17a29892ebc3a4eb": {
+      "fingerprint": "1c5daa4edd754b42944b25e63cd7c21b8dfc78197c090da319a21d17e37f1b70",
+      "source_id": "kanagawa_pref_news"
+    },
+    "e4bec5c930d692dcd808": {
+      "fingerprint": "a0005e31720d55a9143c1c75bc798e19dfee7adc365cf74aad3ecf43982e0cf0",
+      "source_id": "kanagawa_pref_news"
+    },
+    "37861851dd0129075011": {
+      "fingerprint": "795b275a681b481b787cd88cee0f0f8baaff30893514006f7e0cbc4db7290a9f",
+      "source_id": "kanagawa_pref_news"
+    },
+    "8dca1bface8654186c0e": {
+      "fingerprint": "d0438aafd6eb5b177efae401a37139e2824dc4603198644bfc1b2b36b5ce06ff",
+      "source_id": "kanagawa_pref_news"
+    },
+    "96814de8b88ead297a20": {
+      "fingerprint": "2944d22fbc932926318c6b53bc99ede00f42b04f40e23f554d4e0590cdd7c6ab",
+      "source_id": "kanagawa_pref_news"
+    },
+    "77f9e875a900e313479c": {
+      "fingerprint": "e74aeaec60362dccf51bb3660c6e597b8e03bfcb0d0438ead5986116ed9672de",
+      "source_id": "kanagawa_pref_news"
+    },
+    "310389eefa6284b6a60f": {
+      "fingerprint": "1a6c93f6b82f719e295371e086b2bca901a153d28cbe724f9bf667417b7e15b2",
+      "source_id": "kanagawa_pref_news"
+    },
+    "8b28136ce9208c9163a1": {
+      "fingerprint": "9e9ac79726b1a8f288aca13bda4416892e6c74d5d5603b6e803c1c60688b4968",
+      "source_id": "kanagawa_pref_news"
+    },
+    "287d969d991e1cdaf1c6": {
+      "fingerprint": "7df8933aa7d77b17dc92e1300768a64b22bb902e0b6620055254f47fa1868cd0",
+      "source_id": "kanagawa_pref_news"
+    },
+    "08056ed0f1da56fceec5": {
+      "fingerprint": "3e5bf14415167abf5141c4ab0f3d75b48b4650aac3968b7e93b3d926e98ffe2e",
+      "source_id": "kanagawa_pref_news"
+    },
+    "9444aba40fd4f8f95f14": {
+      "fingerprint": "a3180cb840e11978f4d57c85ee286e095db7fd4ed4612b080000a0915ce8f4f6",
+      "source_id": "kanagawa_pref_news"
+    },
+    "6739628d139a1c0cadea": {
+      "fingerprint": "0071f77119fde47bc9fa40e414b814f9376a46e9af65ee5a00d495e166bca2fd",
+      "source_id": "kanagawa_pref_news"
+    },
+    "bf497fa77c13c912ab88": {
+      "fingerprint": "313832c970c06c0771488e8b2fb43ee69eabaea9c3aa4c0d8d49f10b0affbbe5",
+      "source_id": "kanagawa_pref_news"
+    },
+    "6ad0ba053f9f7dc2a368": {
+      "fingerprint": "6eec380a10349a89883186bf7721207e19a5e96edca38bbf89cfc0e0003cc374",
+      "source_id": "kanagawa_pref_news"
+    },
+    "b77dc96f86483531178d": {
+      "fingerprint": "b497c694c5af05191f8ceddce271fd848e313529d919a802527e5a1bffbc105c",
+      "source_id": "kanagawa_pref_news"
+    },
+    "7d26cfcaa421f99cdaaf": {
+      "fingerprint": "e5d1179cf9a3b64e3580c595c9e25cab7d702b89e925c4f7e8d3b72ed061a146",
+      "source_id": "kanagawa_pref_news"
+    },
+    "c9e51a401b4855b36139": {
+      "fingerprint": "118b89f2748ffe7c0319b5d27f9f26f90496fbc5919bac5b147a3cb2f76deeb8",
+      "source_id": "kanagawa_pref_news"
+    },
+    "2faf7cd29557e6f17cca": {
+      "fingerprint": "d54012aff79ca1b48771b20ca6a1c9523ce50a52b1b1b01799bf92e250df7cec",
+      "source_id": "kanagawa_pref_news"
+    },
+    "ad4b70744bb280599e67": {
+      "fingerprint": "bee1e6b5201eaf948a83ab68a64e05ce27356b6f28586dbbfa91e3e31c25c64e",
+      "source_id": "kanagawa_pref_news"
+    },
+    "2c8fca45e8f81af25a52": {
+      "fingerprint": "087f41b97d765b736f136831a46a5fd544ee517bfb261ff5065da0515a70cb7f",
+      "source_id": "kanagawa_pref_news"
+    },
+    "e439ab1c9a43c796e790": {
+      "fingerprint": "e822a9151262605d2e115b4af958d915d1701926a3b330edb7fb67985bc12eb5",
+      "source_id": "kanagawa_pref_news"
+    },
+    "dc49411077716a548cb2": {
+      "fingerprint": "4e58b90bd71266a1247a246fb401821df2a11f1a5aa13f6e49de5d78ba54b853",
+      "source_id": "kanagawa_pref_news"
+    },
+    "c6fd7d67eef2628a1c55": {
+      "fingerprint": "09c3c7d414cb85365ee61c450ed3c9ed46e586e279e827b152327ef8148b207c",
+      "source_id": "kanagawa_pref_news"
+    },
     "594980aa990e1d6fe3b4": {
       "fingerprint": "2cb7fd0d52f56cca15dc60a9b23a24686468dd41de400cda9c8c9fc22d2da7da",
       "source_id": "kanagawa_pref_news"
@@ -3863,150 +4003,6 @@
       "fingerprint": "237c6b7755b5332d9f0e7d6098d855d3eefcc8b2087a1dab6ef334943858ef86",
       "source_id": "kanagawa_pref_news"
     },
-    "84588890a6b9369e6d71": {
-      "fingerprint": "e119730062720c1a6cb0bf4c79840b531deb6b48c8ac965227de062823eb4f64",
-      "source_id": "kanagawa_pref_news"
-    },
-    "948b76a2c38a76ffa55b": {
-      "fingerprint": "c9df9f3ac97a7a376943bbbab173ecfe3f3896f327c511729da1fd1fae6d9d16",
-      "source_id": "kanagawa_pref_news"
-    },
-    "3969caef0947b101bdef": {
-      "fingerprint": "3560e00880554a9fb53e21fa40448921faaf8eea028f07fee21ea3c9d8fb4890",
-      "source_id": "kanagawa_pref_news"
-    },
-    "2688bb24ba5d0f2c3dd0": {
-      "fingerprint": "3601f339b591559a563a4918002f23ddce20ce02ff53b657352c1721884d2979",
-      "source_id": "kanagawa_pref_news"
-    },
-    "508af0fad220531bb225": {
-      "fingerprint": "41e4a9e034d4f72e52add941772d2c2547c06a797e95dfef4c3bcf196c6bca6c",
-      "source_id": "kanagawa_pref_news"
-    },
-    "dbeaa763689accc54cc4": {
-      "fingerprint": "47435540327b864e044698f6d935a2792fc331b74dd49d923d18fb75e052d031",
-      "source_id": "kanagawa_pref_news"
-    },
-    "919ff247f1b8475ef73e": {
-      "fingerprint": "b223e7d181308943c351cdd8b881c7cb33024e0a0477507c939dcce600d31266",
-      "source_id": "kanagawa_pref_news"
-    },
-    "00b2f8aa81476342416d": {
-      "fingerprint": "a85aaab750e3e4c1aa997919793e3961b4cfb5163bc9ba3276971f5bc9c2949e",
-      "source_id": "kanagawa_pref_news"
-    },
-    "42763e8979599cb4be74": {
-      "fingerprint": "4c32e5fa7912876b2f426cf8e84eea14a6f705cb542ce674603396edab13845e",
-      "source_id": "kanagawa_pref_news"
-    },
-    "1e7294424ec8c332d93e": {
-      "fingerprint": "3a30cfef7f485e2e9c98b9d0d8fbe3bc185deea0350672d6c218a16ee20f12f2",
-      "source_id": "kanagawa_pref_news"
-    },
-    "5aa61a240016b9fba3d3": {
-      "fingerprint": "95a548524a9f5d90904cebff19ade98bd7268878a2acdd0561835c51d9616d00",
-      "source_id": "kanagawa_pref_news"
-    },
-    "4e4ceff941d4d46b411f": {
-      "fingerprint": "58de1e0adb94a89082f100c2b02ea5118e3c4d4f4fc2985bd24949134bcd5e40",
-      "source_id": "kanagawa_pref_news"
-    },
-    "3d8a3e93eadc88f8b741": {
-      "fingerprint": "11485493dfb458c99b5fedfa3d30ac555e39632233a4d6dd67bb4e050b44e9f2",
-      "source_id": "kanagawa_pref_news"
-    },
-    "2a3bd92061306b0dc8b3": {
-      "fingerprint": "89acc6deceb837c9704eb09ff7ac4331213a223764def7d6c9085f992b1e464c",
-      "source_id": "kanagawa_pref_news"
-    },
-    "190c273b427a1b6e427d": {
-      "fingerprint": "9d5ef79831db6264294e85b0270481b6bf6a1e8b3d24fc0b4f08ecd92d5c2479",
-      "source_id": "kanagawa_pref_news"
-    },
-    "e96b427b1cbdd891c321": {
-      "fingerprint": "f19a6ab72821cfe2fccafd87b1c0ae8544f279e12e5c204d073a2053a5e35d8d",
-      "source_id": "kanagawa_pref_news"
-    },
-    "e3eec6a5bb4090859215": {
-      "fingerprint": "2d7c0574d87256fbb960b5c44ca1785025518107e9782afcdce1e9b6979ec654",
-      "source_id": "kanagawa_pref_news"
-    },
-    "1a4975f277832ca29936": {
-      "fingerprint": "1c5dce914d3766b04357113b82829487e59104bc88e36283effd625673af5aa7",
-      "source_id": "kanagawa_pref_news"
-    },
-    "2378811510af49677462": {
-      "fingerprint": "e705db80deb8afea7b1bf1f1a0505cf39ee45ed3bf8265be87f4ee913ea7330e",
-      "source_id": "kanagawa_pref_news"
-    },
-    "ad7d89d37089f3fdc197": {
-      "fingerprint": "a816560b54250e5d7f351704e0fc90e6831bcc9a816513e0665f2712b264b0a0",
-      "source_id": "kanagawa_pref_news"
-    },
-    "0f5c7dbe33df3da029cc": {
-      "fingerprint": "10bf89216f590f5dd63119b3352290f82189d5ec697b6cbd4234755f94f55a35",
-      "source_id": "kanagawa_pref_news"
-    },
-    "a89b3fd58279d0300ce6": {
-      "fingerprint": "db6dc009ed76f85e4397032da4e58550827ea8459eea2a38310c8f172ef63ff8",
-      "source_id": "kanagawa_pref_news"
-    },
-    "1b6feabe969ff77b954c": {
-      "fingerprint": "7afdc0b1e90495dec819aaf195de7003ae9df4514eeb0ae37dc7fec56d1a17a2",
-      "source_id": "kanagawa_pref_news"
-    },
-    "2f60dd3e28a89de27f04": {
-      "fingerprint": "94f8231cf922d49604ee7446d494414b84b96a8d08506429f24dd6443c9209d2",
-      "source_id": "kanagawa_pref_news"
-    },
-    "47608d9251534b54a56d": {
-      "fingerprint": "4976ffbbeff8d8aae936c22fe4969ede1153a9af871387367e5ee97b8c5c91aa",
-      "source_id": "kanagawa_pref_news"
-    },
-    "2768dd9a550e7f5a8e36": {
-      "fingerprint": "7f7777537729cf6df33a306e776bda24e7f8e549c5b93b34aa76ed5d7e478ea6",
-      "source_id": "kanagawa_pref_news"
-    },
-    "2edc40c7a10b57d96ac4": {
-      "fingerprint": "413367e20ca43243d25b2ad72931bddaf9ed69171b4451342f9352525e7ccaea",
-      "source_id": "kanagawa_pref_news"
-    },
-    "93e3df8756fa1d391212": {
-      "fingerprint": "2834d21f164849004ed07ed49e82cf9bb83f28aaa58a63e7fda123dc5cab2a22",
-      "source_id": "kanagawa_pref_news"
-    },
-    "e6feaeb4059e2ec8e6b1": {
-      "fingerprint": "3fd9c39bd7c0c4480a41e99623a314c543dbef114fa871d3cbe1c8c9db2a6221",
-      "source_id": "kanagawa_pref_news"
-    },
-    "694117e76e5bbc57ae67": {
-      "fingerprint": "cd0e0e280fe5859cbf61df68fe90ea9a0b47fe44bb260872afdbb12e4e42dc56",
-      "source_id": "kanagawa_pref_news"
-    },
-    "ffb49f49d658d6b03530": {
-      "fingerprint": "f40b882e2efec66671f3dbea5c578dbba5f00b41eeff26b340fc777f53583b98",
-      "source_id": "kanagawa_pref_news"
-    },
-    "f0b848e200fe9ad955aa": {
-      "fingerprint": "4f4af89cad2e324fb1a35545abc7106d88de0f2cbd539bc38ef1e4b5f077a04d",
-      "source_id": "kanagawa_pref_news"
-    },
-    "5532b84ba76f938d9581": {
-      "fingerprint": "906722e597975eaa4f599bf0fd76f9c3d4f9197b7d00e88ec3fc220567c87e70",
-      "source_id": "kanagawa_pref_news"
-    },
-    "356e2df93aefd350e640": {
-      "fingerprint": "9cd123195f07386d77c73b1ab995129d9dffc86b1fd721742e3208d37b8fc7f1",
-      "source_id": "kanagawa_pref_news"
-    },
-    "868cd568d735a6ed4753": {
-      "fingerprint": "beaab301967bc0d8dc4dce4fed98c39342af1447a150c621b987b531e396fb54",
-      "source_id": "kanagawa_pref_news"
-    },
-    "624c6821b4251fbabf33": {
-      "fingerprint": "d7236418801928bd5a1d715b83b5990402c302e9e246ce9389e500f2e9212f6f",
-      "source_id": "kanagawa_pref_news"
-    },
     "9cf907ca7f78d6ead003": {
       "fingerprint": "a5e91f2401755e3f4a3ded33a8b1405a5437a6a73d97745224a1afc3ff51249b",
       "source_id": "kawasaki_business"
@@ -4123,6 +4119,210 @@
       "fingerprint": "f55f391f62d7aa60cc2698b99c2764b35256bf13c65eae799eb97eba95df3c67",
       "source_id": "kawasaki_business"
     },
+    "be16a5e44414981b4dfb": {
+      "fingerprint": "398f8c91e971f506d0acb807e916f9d5e36c81b7facd97d410825d3d75eb8567",
+      "source_id": "sagamihara_news"
+    },
+    "664bb2698824f49d534f": {
+      "fingerprint": "58b2a8e4fe4527f8c931c180bc9a56fb288acf7c209b8c22ba781b886076a759",
+      "source_id": "sagamihara_news"
+    },
+    "8b946df2d30970a1e084": {
+      "fingerprint": "833420620bd7aa669d3fa21d2181cbdf3da8699611f4b88029830e5e4254433f",
+      "source_id": "sagamihara_news"
+    },
+    "ecdb2617579fc5663cb6": {
+      "fingerprint": "25ecc1de73477b2a8fe075f3021e371affbbf0efe7404e725890ae3ab178c849",
+      "source_id": "sagamihara_news"
+    },
+    "0c1ead37d486bfe05fb1": {
+      "fingerprint": "30d49f248ce5ae7fc5fc66a65690ac3343a2de1c360ddec08d2515b8dfff144d",
+      "source_id": "sagamihara_news"
+    },
+    "8f5e210c16f6156040b6": {
+      "fingerprint": "0e257f838e869cb3162ade937f94d312dff87a35fc5e92c0a652c413f3c6fd55",
+      "source_id": "sagamihara_news"
+    },
+    "41bb023f61f9b0aabc11": {
+      "fingerprint": "e7faf62f45bcc6987fde3caf9429314418b754068ea83f8dd464597f7f119bf4",
+      "source_id": "sagamihara_news"
+    },
+    "9588645deeea90bdbf01": {
+      "fingerprint": "70ca85f9b362b906db031b70a28d3aa66fae95552b2f8cfa0efc29d52612ee2a",
+      "source_id": "sagamihara_news"
+    },
+    "42b03dae95e5889f9c85": {
+      "fingerprint": "0ac991538cf61031becdd986513846a92f50a2cb6dfd3c1f7e17bed7ab61a3e8",
+      "source_id": "sagamihara_news"
+    },
+    "dba2c986f25f1517cebd": {
+      "fingerprint": "d327efb76752e7f84878298e9996cb8ff022528e2cdb6e851058d7db56bfa1ea",
+      "source_id": "sagamihara_news"
+    },
+    "c35dd44d99158901d40b": {
+      "fingerprint": "77f4bdaf5fdf8fc5301feef7ce4fd0da96865e8d90c54277b7c21c18ad103605",
+      "source_id": "sagamihara_news"
+    },
+    "1c5d678204577909334f": {
+      "fingerprint": "40966adce6a35da93befc61383f412a3ed3afb142c9216d2288d54c5ad3d7446",
+      "source_id": "sagamihara_news"
+    },
+    "81f31a6bb08cea5e2b6a": {
+      "fingerprint": "d0b2ea29f9e285d20bdc4d9c9cad17ae158fb36c07c793f97b9573bd5ddd8e86",
+      "source_id": "sagamihara_news"
+    },
+    "7bd45e3cf9cf6bcb7221": {
+      "fingerprint": "255600f2d8c837fef2b3204b68f93a98f500bb50ae5dad0a4d888a799273003d",
+      "source_id": "sagamihara_news"
+    },
+    "c5e4dc99978bc695b631": {
+      "fingerprint": "54dfe133ab9b3ca24d0bbd426e8e3a877c6ed6add376d1592acdb28f5dd5392f",
+      "source_id": "sagamihara_news"
+    },
+    "2d306e9b6036f9f212cf": {
+      "fingerprint": "db59c90061478a5e4010fd7b42d16670fe78ca5e35a4f8f88674b124aa3882bd",
+      "source_id": "sagamihara_news"
+    },
+    "e9b94051a276272324c8": {
+      "fingerprint": "04dc33ed0b481f0ed5c35e3cb04eb54dbd3a00eccfc055b8fa021b1a060c4051",
+      "source_id": "sagamihara_news"
+    },
+    "35b8d4e544193d0ffac1": {
+      "fingerprint": "2f72d97a88ff154da1db5c9aa3aa271a52768a8a9e18120e6b18c7355ea6f13a",
+      "source_id": "sagamihara_news"
+    },
+    "336d48a20987dd6873cf": {
+      "fingerprint": "8c3e148273280f67b077cb33a4f9531d501265467b65cb2ed056abfbf42f61b2",
+      "source_id": "sagamihara_news"
+    },
+    "9c95a58ff4da0ef29d1d": {
+      "fingerprint": "4ce1f45577059bd2c8e4d7596582e9862c8dbc936215ef3534f6cee0e3ca0e60",
+      "source_id": "sagamihara_news"
+    },
+    "94a11d88080bcf6d08b0": {
+      "fingerprint": "702c2e8ae2bde93fed3869df3c4ba69beec6d51b4af142f1b523ceec7043bc11",
+      "source_id": "sagamihara_news"
+    },
+    "9f61d3df95bd2f2a8c0c": {
+      "fingerprint": "73adf05b841b4aea6b4e61715994c9c5762db7c8d33e6e45adc41edc4472a695",
+      "source_id": "sagamihara_news"
+    },
+    "509ea6952f4a12f12760": {
+      "fingerprint": "b0cb63bdf8b07ceebba45de1e554431543632ca0179a96aba18db08ca19db218",
+      "source_id": "sagamihara_news"
+    },
+    "97c530f39c9bf0740885": {
+      "fingerprint": "ceac13631c2519fac798d47f3d0f7f3c9ab8d4c51f22fe7ebbec37c9e55cf632",
+      "source_id": "sagamihara_news"
+    },
+    "dabd7674848ee40397c0": {
+      "fingerprint": "b1d7f20ff7cb4b48c25a5ffae7fa5f4333a8ea838527580895bfb59f0947eb99",
+      "source_id": "sagamihara_news"
+    },
+    "1c002aa90a44492c41a2": {
+      "fingerprint": "4b12db62787d8d59f3925fedd7364ee258c36489786e6cbb2af72c84b86666dd",
+      "source_id": "sagamihara_news"
+    },
+    "706a3ade4f322eec9368": {
+      "fingerprint": "1db26116f7e72b1946029c7c4fae82c99e948a055328dceb87142066f042b740",
+      "source_id": "sagamihara_news"
+    },
+    "cd4099f16ff64bc5268f": {
+      "fingerprint": "728a4218bf73e6ec47fe5fa8ca8adae977bf531f57a96c263a54cc20098c391d",
+      "source_id": "sagamihara_news"
+    },
+    "95df65a34c18693ac936": {
+      "fingerprint": "f012693aba75e2640f4805c035fc2c029a7abac524985daada0c574bc469af77",
+      "source_id": "sagamihara_news"
+    },
+    "fb2bd966d9241cbab36a": {
+      "fingerprint": "5c1a7dce3abc99def59cffb61e74db7ab8c11912a8f567ff01e8e0bba738d60c",
+      "source_id": "sagamihara_news"
+    },
+    "87668ccd268f9cb82827": {
+      "fingerprint": "6c21057b5019307aca97526c98c796133fafc91fed8182477931b0200a896e43",
+      "source_id": "sagamihara_news"
+    },
+    "b63a441a94afbdf203e5": {
+      "fingerprint": "7d8d86f35feefcef11da39ddabf22c5dd2f777f5cc2516474121c7a90c5018f2",
+      "source_id": "sagamihara_news"
+    },
+    "45017d1fc5f2e587cb70": {
+      "fingerprint": "56f7ca2af95f27295c54ea3c994944e782916712afa71ed68bf8f5f30d98bf8c",
+      "source_id": "sagamihara_news"
+    },
+    "905a4ff7e6453f3d90dc": {
+      "fingerprint": "2f759e616dfb57e0aec2fad4870b1c83ece2a3021de329e044f06cde5ebf3755",
+      "source_id": "sagamihara_news"
+    },
+    "b26161544b0182eb80a3": {
+      "fingerprint": "9676e43fa315a5aa19a0e1960e664c6c64675b2a482f7d30b75fc1aae11312d1",
+      "source_id": "sagamihara_news"
+    },
+    "58406ba44e0c8e112abb": {
+      "fingerprint": "6782994e5baf0b966a95f4c3d57a777627ca00d9a6c2d277cccac0a7196c45d4",
+      "source_id": "sagamihara_news"
+    },
+    "b06eec035c5e10c4fae5": {
+      "fingerprint": "756d5378d9ab76be53fc61ffb9e343a8dfa97ede8438e8d5931fd5739d117b30",
+      "source_id": "sagamihara_news"
+    },
+    "87beb602beb432efb1da": {
+      "fingerprint": "806fba6bb3cab84e2229f12d772d058de07238417712e759cd8668a4b10c685d",
+      "source_id": "sagamihara_news"
+    },
+    "b7af4b73e8579d2332c7": {
+      "fingerprint": "cf169d9fe47a99e438ad82dbfdb3890b21393379770c306cb5b988da36fe56c3",
+      "source_id": "sagamihara_news"
+    },
+    "dce4048ca6d7345838d0": {
+      "fingerprint": "5b0404506dbe90c5298522f1f6f1fc068f00c9f5afd02a759addb191bcaf03a5",
+      "source_id": "sagamihara_news"
+    },
+    "55949504f05423fe9c43": {
+      "fingerprint": "6afe1eb930393c4230704a885641a2348ac0adc7f89c7f1b658ab90fc50e434a",
+      "source_id": "sagamihara_news"
+    },
+    "af1894e8c54ab92ea844": {
+      "fingerprint": "45ae6fb53025c4c373c7220c09d4a1a69d786f120ff81bb2a8d4aa5ddf378847",
+      "source_id": "sagamihara_news"
+    },
+    "0ce872d2163648b7ec99": {
+      "fingerprint": "cbc14be51e4bd6a275a561a01e1cc37f9a3ee227352370c5f7dc8466ff027012",
+      "source_id": "sagamihara_news"
+    },
+    "085670fd2d4bd5cc5fcf": {
+      "fingerprint": "c73cae95f789179578dd5640dd18d65347b3110c8de308abc68dd7b46b0e7ddf",
+      "source_id": "sagamihara_news"
+    },
+    "1937945c32620e606dd8": {
+      "fingerprint": "7582ecffb4495fa8eecbafb57bf26662006ac41b17b8d68f9838be05bfaff3af",
+      "source_id": "sagamihara_news"
+    },
+    "fe79fe3efd9266476638": {
+      "fingerprint": "cfea3922656efb9f97d728f63f10ebedb94e22be5000f46d7da85c12045ade58",
+      "source_id": "sagamihara_news"
+    },
+    "e2365b581531805338cc": {
+      "fingerprint": "106f73c3ff3379ffac4c5e0e80b711895affbedcceb1265e7dd7afffd4e96cd5",
+      "source_id": "sagamihara_news"
+    },
+    "54c21080db9bb3a03c14": {
+      "fingerprint": "da2e2456a796b315a49842e436d8a66f67d84b16d104013f29bb80fc7317691b",
+      "source_id": "sagamihara_news"
+    },
+    "02bd9228b3c37b2ee202": {
+      "fingerprint": "9f842a26d3f03431ce3a5ebcd08ed0b87042be7431836fc563947f739eb61cfb",
+      "source_id": "sagamihara_news"
+    },
+    "2df8756d5d1ab74c69de": {
+      "fingerprint": "4cdcf630d25e968844687727bc12c452e77ffeb2319ba41868855a88f4b38c71",
+      "source_id": "sagamihara_news"
+    },
+    "87d837232c3048cb5673": {
+      "fingerprint": "887ca6a29cfefe348c51ce13992a3591e7f5170a9af28604254a9d0227a80293",
+      "source_id": "sagamihara_news"
+    },
     "25165ba49bf42cff12eb": {
       "fingerprint": "08291a429891f0d953117af0be4f6d1d5ea4c251998b0051deb1d370f29100f0",
       "source_id": "sagamihara_news"
@@ -4183,10 +4383,6 @@
       "fingerprint": "78d6dba10f4dc0cb3acf0d337cd49d7d8ddf539091e35708c575106bc1fcb2b9",
       "source_id": "sagamihara_news"
     },
-    "02bd9228b3c37b2ee202": {
-      "fingerprint": "c4bb0dd8564833e358bbec3ee8e2d7839e37695575b72f49d80abd1a037a9da4",
-      "source_id": "sagamihara_news"
-    },
     "b79a7270fe25011ff45d": {
       "fingerprint": "d5cf026d3f936708944a3a3d50b12891d4fe645709328c0ca4a6b72b8d281f3f",
       "source_id": "sagamihara_news"
@@ -4197,10 +4393,6 @@
     },
     "7a47dc91d6d22dbdc298": {
       "fingerprint": "9da677426cb83141f65a716a653a8fc4d5941dfb9ad70b5f5be05f2df95939ae",
-      "source_id": "sagamihara_news"
-    },
-    "664bb2698824f49d534f": {
-      "fingerprint": "dfba4efeb58548845e9106a021339e79ede5d408eb7152fffd5dda5946aa49a1",
       "source_id": "sagamihara_news"
     },
     "da25eb43670c3f8c5552": {
@@ -4261,14 +4453,6 @@
     },
     "c5801a04665eaf0f18f6": {
       "fingerprint": "9d02ae6268392fed9b8db780c6514731a937f47c6ac70901f686fb1ebac37699",
-      "source_id": "sagamihara_news"
-    },
-    "e2365b581531805338cc": {
-      "fingerprint": "aace8449aab9bbb84c10fb3582d4da821210d1f6e4705adb651c04ad1950355b",
-      "source_id": "sagamihara_news"
-    },
-    "8b946df2d30970a1e084": {
-      "fingerprint": "af16e99377ae7ebb235c28df65200e09798aaffddb5469dcd59ee7687c8466fb",
       "source_id": "sagamihara_news"
     },
     "cb21be6fdd36aadb14b0": {
@@ -4367,10 +4551,6 @@
       "fingerprint": "ec0769cd28f9c76fc215f13ecfdeaee2f85db5335123b3fc2dbb3b269e9aa568",
       "source_id": "sagamihara_news"
     },
-    "97c530f39c9bf0740885": {
-      "fingerprint": "39d4021739dfcb961b271ea65da0c706479823804758cc6da5e8de8a2b8c7b94",
-      "source_id": "sagamihara_news"
-    },
     "50c43278e22bf95678b7": {
       "fingerprint": "5e786267789e9657e5c8be9df89976736f011e7e024f298a1603e797cfe913cb",
       "source_id": "sagamihara_news"
@@ -4417,10 +4597,6 @@
     },
     "100cea845a330d98ff24": {
       "fingerprint": "8d4027f02c6910387e83027b6e67708a426209abe86db316166f40a46afeefab",
-      "source_id": "sagamihara_news"
-    },
-    "95df65a34c18693ac936": {
-      "fingerprint": "5299a2bb7ebce7c8a8ebac0e352bd426b4f98a05fb2812436e6ae60f3c0d0d8a",
       "source_id": "sagamihara_news"
     },
     "8b1599d1d0cb297b34a7": {
@@ -4505,10 +4681,6 @@
     },
     "0cc2ada12233d51fe608": {
       "fingerprint": "f7af2839637b4fd650de638f4d0698a98a69af11f7e8340f51be4c28f16b48e6",
-      "source_id": "sagamihara_news"
-    },
-    "87d837232c3048cb5673": {
-      "fingerprint": "d42d2503716c03db6217f98da8172badd9302f42e28c55c61eaff1c2b11b2bc8",
       "source_id": "sagamihara_news"
     },
     "25ec444198e9c4eae1c0": {
@@ -4609,10 +4781,6 @@
     },
     "27b79f0ce2028dd8068e": {
       "fingerprint": "2cb8898f723bcfd20e3256e0d5c15c217ffd28f0726d24ee3093b6e7f163bcdc",
-      "source_id": "sagamihara_news"
-    },
-    "b26161544b0182eb80a3": {
-      "fingerprint": "0032ea100beee982530c0c65753c8f0c8581ee9366d198094c0751c88ce1d442",
       "source_id": "sagamihara_news"
     },
     "727fa274ec118a241c60": {
@@ -4787,10 +4955,6 @@
       "fingerprint": "336adf7d47fdd03d8bcdf42cc418ea2ed9e44c11d2338f622faf8b3947f110dd",
       "source_id": "sagamihara_news"
     },
-    "fb2bd966d9241cbab36a": {
-      "fingerprint": "c0e7f3762184e27be1412a2ffc75a33e7d97ba1cfd4ba70e3d104567528c025a",
-      "source_id": "sagamihara_news"
-    },
     "4354edf00f7be5eab30e": {
       "fingerprint": "916f84d3f68d1fb5e4077de29659d9486ab4be91f3bc6b739d8435d79cebf83c",
       "source_id": "sagamihara_news"
@@ -4923,10 +5087,6 @@
       "fingerprint": "db591c391ce3fd274f69e5bf546fddbea175b3cc2089dd39d1b0d29ac4828619",
       "source_id": "sagamihara_news"
     },
-    "1c002aa90a44492c41a2": {
-      "fingerprint": "aaea7ff3c9199b4849a0eca9f87753e32d959f6e734256e168654e194078c06e",
-      "source_id": "sagamihara_news"
-    },
     "aee15860bd195bdec2ff": {
       "fingerprint": "5ffbf8f0d316bb8c79bee481eb6848d4a185fd1a91bfa68265f8ccb883fedba1",
       "source_id": "sagamihara_news"
@@ -4979,169 +5139,33 @@
       "fingerprint": "603ae4cc62d21bf7f4503b12a30ae630c1995f16a73b7f56c75bc1a6f7de5915",
       "source_id": "sagamihara_news"
     },
-    "42ffb8331f26feb7c420": {
-      "fingerprint": "e61c06a7b0c6d551d959da0e19abdf8973367b6f08ef1643961a8eab2dac0c04",
-      "source_id": "sagamihara_news"
+    "783bd1a31a4219a7c548": {
+      "fingerprint": "c9a77ff0879e9487c5636f7b9bd6baed662003fbe5ac9e0cf9234afc1d69fc76",
+      "source_id": "fujisawa_news"
     },
-    "8fd6c8e83974177ac096": {
-      "fingerprint": "ae68ca55899e25d5c704d9cb43ebf11083049b881343415b7f98de87667c5ae7",
-      "source_id": "sagamihara_news"
+    "27d290c1c4e85ec8683a": {
+      "fingerprint": "eb93cafa90cbc6c19a3865dbba63a6b2ac7167a4e5b5dffc62e0df54033a0c7d",
+      "source_id": "fujisawa_news"
     },
-    "e51f3e7a886cd1f19c99": {
-      "fingerprint": "81c7b0bff42b461579f98bc8ac50ca84769cd15030040dae8121a69d75afba7b",
-      "source_id": "sagamihara_news"
+    "32413277ab7c31600f5a": {
+      "fingerprint": "3399d3b277afb9e6fea82c9f2ca051c3238cd6df23c56f0e17a34426a52e3ef7",
+      "source_id": "fujisawa_news"
     },
-    "4fd564c207e958b455e8": {
-      "fingerprint": "1fedb4ee09d4c464702e28181df9bc47dad707a3c2ffbeabdd2db1e56ed06b84",
-      "source_id": "sagamihara_news"
+    "1f51ae08889073c150be": {
+      "fingerprint": "3448228ae59b45bdf8f920121929c369c8f6f97a5ee45907c097eba5084e0279",
+      "source_id": "fujisawa_news"
     },
-    "f2b24d73dda83da14b07": {
-      "fingerprint": "f5b02a7ce377d155848270db43960c8ee8169deddd08a2adee7759a6e9881ec8",
-      "source_id": "sagamihara_news"
+    "419d8eb63a7a5b8fb011": {
+      "fingerprint": "7a4baf59b099c76edc94919301aedaab95d4a30c12a94a07db8fb9b0cfdfe3de",
+      "source_id": "fujisawa_news"
     },
-    "6de61f56db7e302bd8f8": {
-      "fingerprint": "e763652f1252f7cbfd6ce906009bab47613a3d75531dbc0aeef3bd20c04ba05d",
-      "source_id": "sagamihara_news"
+    "29af07bb99e32692a315": {
+      "fingerprint": "817af0d188d8d088253b97753779afd3d3c4939d3871a810240200728b659faa",
+      "source_id": "fujisawa_news"
     },
-    "2e7290bff2284ad30a6c": {
-      "fingerprint": "1db846d09594b02322fdea6c1636ac9cbda2be82b5613f39751cf6c62dcb8fde",
-      "source_id": "sagamihara_news"
-    },
-    "20361aa5bc4af6eea682": {
-      "fingerprint": "99ff10e86b2cabc1298d93b6e0106e987d26b617a0530137077d673991db5000",
-      "source_id": "sagamihara_news"
-    },
-    "585160e597dedd923331": {
-      "fingerprint": "2eb2489a1e735ffd1e5e8407fb8adf305478eb26a8482120320ca4f61d10ccef",
-      "source_id": "sagamihara_news"
-    },
-    "ef2d025eab30ddb43741": {
-      "fingerprint": "0a5a80e7954bdc3a5a1f481bb56ecfd51024f61ba24b2f0d413979b62e1c36ed",
-      "source_id": "sagamihara_news"
-    },
-    "48c4948fa59b7b4c70d5": {
-      "fingerprint": "9ee90b4653d65c71f71c75e02d94557cf5e15e24db08f1cff3f97ab066f74afe",
-      "source_id": "sagamihara_news"
-    },
-    "49a664c53b007b9f2dc5": {
-      "fingerprint": "d7cb9efed6d70a4cb9061c6016c33cc2d8f21fc8d14a0ce79d72e6269b76c5e8",
-      "source_id": "sagamihara_news"
-    },
-    "390cfa322f58892697d2": {
-      "fingerprint": "8c24712a57aa45510f6893868fe38246ccacf8c2b2e34f0bd426eeb31b1faf2c",
-      "source_id": "sagamihara_news"
-    },
-    "430d3f2ad9b780cbfd84": {
-      "fingerprint": "5e28f4aa5aa17ab51762ee997e50a3fd9c66b3de2e326683c08babe58c0cf5c6",
-      "source_id": "sagamihara_news"
-    },
-    "8eed2513cfdfca1d2757": {
-      "fingerprint": "a8c563694ddeb541d9e2799ff6f85024039303df98009acb65439d2d5b263d88",
-      "source_id": "sagamihara_news"
-    },
-    "8db8b06ddd5c3a5ded52": {
-      "fingerprint": "383181d95c79c6ecac7a6d6f795633d49a11d8b71a007662e91fb10a591bb75a",
-      "source_id": "sagamihara_news"
-    },
-    "13a8fc4daf4618fddc7f": {
-      "fingerprint": "4563d9f4f5e8fcdbb562b9eebdceb218b6da683d586c36e94e7a6f369f6cc3f6",
-      "source_id": "sagamihara_news"
-    },
-    "2c74c6fb216f78fa0a50": {
-      "fingerprint": "fb5af3c50a7804dc13d26b63e86e0bee5b6e1858bf3251589b247efbfba6e618",
-      "source_id": "sagamihara_news"
-    },
-    "2ab35fc7925b30d9c805": {
-      "fingerprint": "94668cf25266302d61ec339a046c4d8e97eff380b3a8e39f7ae00b2ffd710600",
-      "source_id": "sagamihara_news"
-    },
-    "07979bd59416db64609c": {
-      "fingerprint": "1ff616add76d89e049d785ff04494de671208580ef37f4b7bdac595c47cc9448",
-      "source_id": "sagamihara_news"
-    },
-    "f5c112656ad34aa580f2": {
-      "fingerprint": "28ead865307ed51e95932df668c9e0d8fd6317a8734a1edbc40f1d8c738e645f",
-      "source_id": "sagamihara_news"
-    },
-    "9f61d3df95bd2f2a8c0c": {
-      "fingerprint": "406c5c89f94942a09af3a3865294f54b7eafc1c87e9c4daa4dd475785249540d",
-      "source_id": "sagamihara_news"
-    },
-    "68e81027c9c3da820787": {
-      "fingerprint": "e66710941e13009fcfbb60e38d6482e932564cecd54d0b10971fd113fc5f9985",
-      "source_id": "sagamihara_news"
-    },
-    "dabd7674848ee40397c0": {
-      "fingerprint": "7000cb4655f2dd05de637dd8d64cb6a28e87f3e693783db02363c7ebb780d64a",
-      "source_id": "sagamihara_news"
-    },
-    "4e8f1005d013191b81da": {
-      "fingerprint": "f4e362a63cba49e4491226a79e47e86c1647701d1ae7ebca15d15c7fc13f1c90",
-      "source_id": "sagamihara_news"
-    },
-    "fc2d8472b139b3d5742b": {
-      "fingerprint": "465645ae84954fd38c029d56f83290f0ceceea3bc1e98520a1c91e475da31cb3",
-      "source_id": "sagamihara_news"
-    },
-    "30ba9e78df47ff4ca965": {
-      "fingerprint": "eac062638d15b57545080fa53b97f10b6f00199a21cae90d464f3927251bcab2",
-      "source_id": "sagamihara_news"
-    },
-    "adedf33677507d23c802": {
-      "fingerprint": "c00d370f41af5905641c6eb540b6a122d2101837769ed99755161aa784836dd3",
-      "source_id": "sagamihara_news"
-    },
-    "0db504b25fe227e93f25": {
-      "fingerprint": "f39e7183d8581aa949ca2379320640326fedb37c2521008012f9e873ea6b48b0",
-      "source_id": "sagamihara_news"
-    },
-    "c8893fdf374d5ce3de29": {
-      "fingerprint": "336dfdcc4d1654c8b4a9159a12438dca73875c357abd7a5dba08bd1d222d4f96",
-      "source_id": "sagamihara_news"
-    },
-    "4c6eda55f0f7b6cc540c": {
-      "fingerprint": "91425ccc4b2d5bc290478f1a0942c96d64c2efa8c2c4026c2b33b43ae111c890",
-      "source_id": "sagamihara_news"
-    },
-    "9d62d00883eeccc7f657": {
-      "fingerprint": "d10370ea970a7013c86bd024fcb13fe4bcf4f79a8e40e9cb9729a6a54d8642ea",
-      "source_id": "sagamihara_news"
-    },
-    "8698a2524b6414759854": {
-      "fingerprint": "b74ec7536c0b0c3619c6d860e0b173e340e6c3e269ad9425699f6a676f4c78bc",
-      "source_id": "sagamihara_news"
-    },
-    "18812deb73f0868784e4": {
-      "fingerprint": "defc1d630e04e0a4bc18ca309f0995a11c83e3720658b28a392f8085f7dfe4b5",
-      "source_id": "sagamihara_news"
-    },
-    "bb2dfeffac46d993644d": {
-      "fingerprint": "08c7f623e0621d163d5f3f222d45804bca5674ce4854398775227a33391dde68",
-      "source_id": "sagamihara_news"
-    },
-    "a2b49457f94fa6923bdf": {
-      "fingerprint": "8509310ed7e9399a9e3818e1b5b6d58995466b569def2e1ee1795447dfc16d97",
-      "source_id": "sagamihara_news"
-    },
-    "b53b23dd0918f479e418": {
-      "fingerprint": "9a388937f1f07ab40ddf60027a7664c059ce673b21dad3943a1d13b4bcfc8d7d",
-      "source_id": "sagamihara_news"
-    },
-    "3c5c6ee17998ce42f748": {
-      "fingerprint": "e3672e1d4aa37940c1d2bdbcf890758e215a3954bdaecc909e64c9f1da933acb",
-      "source_id": "sagamihara_news"
-    },
-    "881160a3d5e6c500130a": {
-      "fingerprint": "8c99437c5e091ca314fa3a8c02a4851eaed74a1857b2fed14b6d51c23c7e10b5",
-      "source_id": "sagamihara_news"
-    },
-    "b10dc45e3eaa0670c756": {
-      "fingerprint": "1eab065fa872909b440e8195f7a9d52d45eb399507149642428a6a3057b70087",
-      "source_id": "sagamihara_news"
-    },
-    "17f4b9e023ceed4436ec": {
-      "fingerprint": "fb13fb5679a3ec9dac1e6f72e24a0849f99321a14c0479bb214abad0378d519d",
-      "source_id": "sagamihara_news"
+    "b6c55b7a548b53f1c2a0": {
+      "fingerprint": "df273a225f77921e6f420a35fc016b5f06d026dd421cd3b87cbff9646a1d4d83",
+      "source_id": "fujisawa_news"
     },
     "95606586906d3a8df564": {
       "fingerprint": "09476ebf9a197ff7e043dcf3c9d456c76b3a226e79aee655b6ff97f75f7a3a34",
@@ -5155,33 +5179,133 @@
       "fingerprint": "b7e660d49c214969efea3de4a25101d0f7a833bd3c74fc7d7ebe894de2e341a8",
       "source_id": "fujisawa_news"
     },
-    "f9963f9fab249ad06dea": {
-      "fingerprint": "59a6c2b380006332d335fbb44e4d888f538bc3b65e357d4479a582ad2f52a581",
-      "source_id": "fujisawa_news"
+    "f6f27ea0b021cdf02238": {
+      "fingerprint": "c88629ba41f811d14650e5428a573a5ddbb06eea60febd575ebbeca60a296c2e",
+      "source_id": "chigasaki_news"
     },
-    "aaa7649d20dd04465d64": {
-      "fingerprint": "7c51ca4572db786b56d6305330d1030d55595c5e26b650b0ff7bbb7a586f5353",
-      "source_id": "fujisawa_news"
+    "5e8ca21805bc82988cd7": {
+      "fingerprint": "bef0626b18ed69a7ef49843280934cf9fd2aae99950538cd855b28a133944d44",
+      "source_id": "chigasaki_news"
     },
-    "783bd1a31a4219a7c548": {
-      "fingerprint": "4a9cefef9a21d907d63b83ed700092b0bff6f48fceab70294e540bfdf95c1ba4",
-      "source_id": "fujisawa_news"
+    "89485ad9d8ac9182f24b": {
+      "fingerprint": "a8caaeb76660d2d62affa013adbd16e2916640ab4abbdd42c02c6d581792cf50",
+      "source_id": "chigasaki_news"
     },
-    "385d118a633ca7ce2522": {
-      "fingerprint": "f71cc6ff007961de1ab7057ef5fbdf4e7fbbfb44fdf159fd98c7d7962983e267",
-      "source_id": "fujisawa_news"
+    "be4768443c60bb3027ca": {
+      "fingerprint": "a3f0543fa81ce3b6d1de5e52d19bd126633da65b31c1f619ebca3a4fe2d970de",
+      "source_id": "chigasaki_news"
     },
-    "520592aaaf14821c6931": {
-      "fingerprint": "398ad4e75bb4ddc6108928da738be29d157b5b0580d9ccd4a849aff364cba154",
-      "source_id": "fujisawa_news"
+    "c0427944fe71dc30f46b": {
+      "fingerprint": "4f0739ba531b173fd3112678b897487636b20dbf0b2acb5cbbe894a1a2caf0b8",
+      "source_id": "chigasaki_news"
     },
-    "eddb0a2c15be95771b9b": {
-      "fingerprint": "cea390972daab14c71d910e94f08214aa355ee5ed224dad7ef042f2ebd854afa",
-      "source_id": "fujisawa_news"
+    "8cab6b185520032b0ac9": {
+      "fingerprint": "aee9df2a5a9bb0a454f8784113807a7164a1ead713663901545d3fe889b3af24",
+      "source_id": "chigasaki_news"
     },
-    "03880952d7245c8b2192": {
-      "fingerprint": "671cb833b3dda55430e2ba847029ed06a82c9146920c4147fd9bbd43184b3282",
-      "source_id": "fujisawa_news"
+    "30979c7f6d55a75dba87": {
+      "fingerprint": "c127075edf29f81127c201f379b0cb7f4bdd46b0fa5bbd6c5276705dd668d5d5",
+      "source_id": "chigasaki_news"
+    },
+    "9220603e798d0759e229": {
+      "fingerprint": "b64c82300f301968f785e55f6cdbcdbec7f9a4dc9d83c7d6dc13b7be10049b4f",
+      "source_id": "chigasaki_news"
+    },
+    "37909f89ff6a8815eefa": {
+      "fingerprint": "a0b5e547d3ec833e74da12f210704054449351634010166213350a9c70619ce8",
+      "source_id": "chigasaki_news"
+    },
+    "a2294a0865291ea0f640": {
+      "fingerprint": "63328b912a03cea2778a21eb73f41f3fce51974130c536a1eb4c3b6954fef1f9",
+      "source_id": "chigasaki_news"
+    },
+    "6984fb42b3b863c73572": {
+      "fingerprint": "87fa25eb934f5273b07c742ae2ef0ca746d64764712fb41b9b3b93aba7314732",
+      "source_id": "chigasaki_news"
+    },
+    "56c46c376c9e4f6b5aed": {
+      "fingerprint": "6b34b046f523780296db35a272d63cf18d5a13b135fcf6c747b107c0036b5168",
+      "source_id": "chigasaki_news"
+    },
+    "c93c9e090417ac65f435": {
+      "fingerprint": "d7b19066e90865479667d76d865f35d69489093a6c3931292e039178daf653b8",
+      "source_id": "chigasaki_news"
+    },
+    "dd78bb016cf5ffc054e6": {
+      "fingerprint": "5c5688274596640111c6479856aebae71b927345873729d40a070e96fa36e92a",
+      "source_id": "chigasaki_news"
+    },
+    "4ba7151d68f290955ecb": {
+      "fingerprint": "231da2a20b14c2e2665b84c1592db31e40d070da90278687a6a5528a74f47954",
+      "source_id": "chigasaki_news"
+    },
+    "12f082b93b23603c27c5": {
+      "fingerprint": "0134bccf31aa7fb2b359dbf00b0ab91841deb877b7e00077eb60b3f2104d9e1e",
+      "source_id": "chigasaki_news"
+    },
+    "a9828a0694810c84ed4c": {
+      "fingerprint": "c9b39f72a027b8e2af1a96cfd16d4f048dba83846c969c4e1607cf585def482c",
+      "source_id": "chigasaki_news"
+    },
+    "cd5d2a350b57d6b4e70a": {
+      "fingerprint": "aaa8e10457c558eaf653fb3f2727e9a4d786032b1f4f5185e51bf568781c6657",
+      "source_id": "chigasaki_news"
+    },
+    "1edc4bd2687bbedf2feb": {
+      "fingerprint": "aeb64875ab739128322db6a602a081838c7c9aed20124b45f254106b9fe09b74",
+      "source_id": "chigasaki_news"
+    },
+    "da1345a7e389984a2935": {
+      "fingerprint": "bcf6cb56ba9977b3dd55fd42d1bdbe3085273a3c3302be3a6698645f0526447b",
+      "source_id": "chigasaki_news"
+    },
+    "cffa24958f86dd02b29a": {
+      "fingerprint": "77dbaffc25635b8d83f94019c605a0553cd82a1b900be87baab53ed5f67d7f90",
+      "source_id": "chigasaki_news"
+    },
+    "60c50c9f2bfd4b2d3bf3": {
+      "fingerprint": "aa45c5ce8ab2a051aba219dd9fae3423d8784529e87c8f7ddc0148a32f1a77fe",
+      "source_id": "chigasaki_news"
+    },
+    "f0fa142dfe32d0902a40": {
+      "fingerprint": "1345f0b69daeff7fd52f091249683794583dbb490ce1e66f878ad745ea919f45",
+      "source_id": "chigasaki_news"
+    },
+    "071486984245f67b0514": {
+      "fingerprint": "e7ab6433fe9dc451234447f1d006013ddd4c1c28234e4fd0622051c1c07e953e",
+      "source_id": "chigasaki_news"
+    },
+    "c1966de1f06bfaf6970c": {
+      "fingerprint": "213f22de74b02704df128f94eb29d85689af30bba68a5a65660805bcdec8c5ce",
+      "source_id": "chigasaki_news"
+    },
+    "fad29bbca89ef047f28a": {
+      "fingerprint": "b2fb685a72d9edb125f5a834e6e3b7e22d26d2286605b64bb80b1acc1e4307f7",
+      "source_id": "chigasaki_news"
+    },
+    "c09762e49addbb9b26e7": {
+      "fingerprint": "0346f39e97c0dbd2fef562116c8c4251e498e8e33cd729521135df96a80344df",
+      "source_id": "chigasaki_news"
+    },
+    "1a722bacc9da14ce7883": {
+      "fingerprint": "fcad9f4542509bc957f4e385e052591d25dcf16c8abf0dbb8f3fcac891983dce",
+      "source_id": "chigasaki_news"
+    },
+    "c23fa399e198a8f13842": {
+      "fingerprint": "b2df0b64ce66edb7ca7acbe3c575896026faa4b238c36befcf0613b8e7efb90b",
+      "source_id": "chigasaki_news"
+    },
+    "a29e9b57f9a08de21b68": {
+      "fingerprint": "aab182d9be5342d97f2dd84955a89ef15e40dcac7e85394f01793e0c8ff0fd6d",
+      "source_id": "chigasaki_news"
+    },
+    "86a6b48a1b53d3308995": {
+      "fingerprint": "a19176152a58464c9dedc97099d724e40633c3960ee9768f6b03b70b36ae4ea6",
+      "source_id": "chigasaki_news"
+    },
+    "7cf20c7e702c7b0ffd1b": {
+      "fingerprint": "e85840482247a58b0cea10adb92077714eae1e92be6701c4fa9e082205061ea2",
+      "source_id": "chigasaki_news"
     },
     "1a74bf9492169f141d63": {
       "fingerprint": "01f75e220d09c55aab1605a63394e22d971026f7396d668984a49b5c26658728",
@@ -5243,7 +5367,7 @@
       "fingerprint": "052cef16e7688d2118005bac7982b97950941e57dbfd8f3a2380a4945a6cb2bb",
       "source_id": "chigasaki_news"
     },
-    "77ee9efbc032b10ce8c4": {
+    "39ea4e702d5770bc29fa": {
       "fingerprint": "0778c6480ba868828e64a2586c339f411c5727b80f0816d473c6d1a0003bb2d9",
       "source_id": "chigasaki_news"
     },
@@ -5253,14 +5377,6 @@
     },
     "adc73801b3aeff37bdb5": {
       "fingerprint": "1f1b09fa7cd8d9577795cf529c236f11de8ac5ed69b06c966b4c524a0046082b",
-      "source_id": "chigasaki_news"
-    },
-    "56c46c376c9e4f6b5aed": {
-      "fingerprint": "b93600e1c68afca9b4f607f3ee1becd455d699af4d1325e23c9b6d08bf7d19bc",
-      "source_id": "chigasaki_news"
-    },
-    "c0427944fe71dc30f46b": {
-      "fingerprint": "2853275757dac84eec71f232be2fee60e76b489d19190da875d7a72aacde2098",
       "source_id": "chigasaki_news"
     },
     "df6588928bec6ab88d17": {
@@ -5333,10 +5449,6 @@
     },
     "d6ab79753d3675e1e1a8": {
       "fingerprint": "c464cce77119ddc9019abdb853f720af80c6eba5caddebb6a36350c734b712e6",
-      "source_id": "chigasaki_news"
-    },
-    "fad29bbca89ef047f28a": {
-      "fingerprint": "e8157d9508d909bf0972f894870ba149969f5a8ee7b38b7bca1066fc0407ec95",
       "source_id": "chigasaki_news"
     },
     "fe4d2b1e2ffcf9d91b31": {
@@ -5611,10 +5723,6 @@
       "fingerprint": "677d56dd237085eaf7f4dead18112aa8ed36af5675ae25584e0c0cefd5a62d96",
       "source_id": "chigasaki_news"
     },
-    "c09762e49addbb9b26e7": {
-      "fingerprint": "b938700ddec6d4ed51310bc25b1426c0f65be093ac067e906985c878b7cfe506",
-      "source_id": "chigasaki_news"
-    },
     "e28540f88cb2e59b7850": {
       "fingerprint": "41cb65c1fdf5edbb833a2f7a5e38d59392332f8cd213311856f96d524198d9c3",
       "source_id": "chigasaki_news"
@@ -5655,20 +5763,12 @@
       "fingerprint": "ce27d6938e4da25f7657ae21f6ac515b3fdd619bb95bbed2dd952aed888ccf14",
       "source_id": "chigasaki_news"
     },
-    "cffa24958f86dd02b29a": {
-      "fingerprint": "dc5803aea7f2ac739099ce57661f249ce7809cd7058b7f9527581384d04f83e0",
-      "source_id": "chigasaki_news"
-    },
     "aa51e6cbbeadb5b87b5c": {
       "fingerprint": "d1a7e5ffbfd7c045cb4fa4490b9f13528d97e531edca948e425de7bc8b9c3b90",
       "source_id": "chigasaki_news"
     },
     "c2f7f0ecfddfe05b3993": {
       "fingerprint": "5a26051a206564ceb900ae2edfa540008121c4317bc3019e67a87ad8538b4d83",
-      "source_id": "chigasaki_news"
-    },
-    "12f082b93b23603c27c5": {
-      "fingerprint": "bc10aad356709ccee46c53fd1c75efe72ddcbdbe65c985643e16bcba7d7bdada",
       "source_id": "chigasaki_news"
     },
     "39da594cbd58f49be1b7": {
@@ -5695,10 +5795,6 @@
       "fingerprint": "7c21b743e1572f859ae8511c78be17edee15650d37aef70c5450b2f240a01c4f",
       "source_id": "chigasaki_news"
     },
-    "8cab6b185520032b0ac9": {
-      "fingerprint": "11fafc4e89df5e57705b18d0e5acd2005cdacbc3696237ac767a2095ea7b22a7",
-      "source_id": "chigasaki_news"
-    },
     "d808aa89e63d77e838f7": {
       "fingerprint": "baa0b7b8b641035308af816d494fdcb1545a71ccaf8059c407a559e83a4595c9",
       "source_id": "chigasaki_news"
@@ -5709,10 +5805,6 @@
     },
     "208e90013d5dc03e04fd": {
       "fingerprint": "f156d5452e12fe1590a4945d15c5f8d3b665d30064ee200910c1b9e1a357bbe9",
-      "source_id": "chigasaki_news"
-    },
-    "f5456d0589725431eb66": {
-      "fingerprint": "095578bddd6c049e138c86c2b3277a4c07bcf1ea1ee17fbbd4bf0bdaad61dc65",
       "source_id": "chigasaki_news"
     },
     "658a3b91a2996836cbe8": {
@@ -6107,101 +6199,17 @@
       "fingerprint": "779da04402f3baf6c77d7bcad3daac843e860c74b844ba863ab205691b40171a",
       "source_id": "chigasaki_news"
     },
-    "dc8947673309c4557cc8": {
-      "fingerprint": "a85857dfcc3c8c75aa77093f83da8f407e3c01d43f5ac0c1690255a685e17283",
-      "source_id": "chigasaki_news"
+    "f275c374402d076be332": {
+      "fingerprint": "5b7360e64dc3e94b70dc3845ea4ff67943043d857839fcc4189e869c3a400e61",
+      "source_id": "yokosuka_business"
     },
-    "4eb38e5618bf87a9c875": {
-      "fingerprint": "3630d2f16d1bb9fce6e71451fc123866d4dd6e6b778060dc1b5c2644e63dca6e",
-      "source_id": "chigasaki_news"
+    "11c3c46a848df3032ce3": {
+      "fingerprint": "df414439118ffe4c98611a9152d90c5c185554975caa354b2a919edfd3d5bac7",
+      "source_id": "yokosuka_business"
     },
-    "c1966de1f06bfaf6970c": {
-      "fingerprint": "1ab0f2783dbc02d8ee168ff12af42666d012248ed2a073b447f56e929f32d32d",
-      "source_id": "chigasaki_news"
-    },
-    "51d01496a7e24a02e02b": {
-      "fingerprint": "9e4083ca6f0e8bcc856adf7c605addbb5719de01bac30e280436a2ff80b79eb9",
-      "source_id": "chigasaki_news"
-    },
-    "071486984245f67b0514": {
-      "fingerprint": "9f19dad7d6cd1abb637f18d3aab51cecc9b5988068cc1bad8623489ec7093c0d",
-      "source_id": "chigasaki_news"
-    },
-    "38b3e56ffc6c3950fad6": {
-      "fingerprint": "f3fce75a949538975d88482af0243630d7bb163842cb8ec7c0df34bf622bf464",
-      "source_id": "chigasaki_news"
-    },
-    "4907243b9e4ae2381ddf": {
-      "fingerprint": "3f6a99500c3b20b5215e1664637c9a41a5d4d401f81c66f40c3a3fd0a4d0c5ac",
-      "source_id": "chigasaki_news"
-    },
-    "f4fcb64e215866ee94c6": {
-      "fingerprint": "9c260529e1e229d94a815dbc69cbfcfcfee4246c71563bbac3744924417cea70",
-      "source_id": "chigasaki_news"
-    },
-    "a6116c34efea9f08498e": {
-      "fingerprint": "9c077126fb90b2ae84c3ea0b178d26eb3b4d794b1dd7e3953e6d51abf3a44aec",
-      "source_id": "chigasaki_news"
-    },
-    "629d15eecdebee2dab13": {
-      "fingerprint": "64c97f6d118eb1593ddca8bdecaab221741fb972d2f14fd9535d6aebac7fd845",
-      "source_id": "chigasaki_news"
-    },
-    "1578267cecc137620a0e": {
-      "fingerprint": "5923031fe4b854ae29340d91e1843562524eec64c72effdb646e015f479d1fa3",
-      "source_id": "chigasaki_news"
-    },
-    "90ece635255179e90c07": {
-      "fingerprint": "daf54c047970af03e8e3ede2d61e592b22bf94e640deff3761680afe7fb058b5",
-      "source_id": "chigasaki_news"
-    },
-    "08c29b7540973c719edd": {
-      "fingerprint": "ebcca384476840569755f4246de8d3064f58dbbf78213261a31fd59c00ea3095",
-      "source_id": "chigasaki_news"
-    },
-    "810c82e5c9052d98be2e": {
-      "fingerprint": "9964e835eea77ba1fd3178d495a1107ab31fff68b9aea43ce7c3943007eac0e9",
-      "source_id": "chigasaki_news"
-    },
-    "3619f6e6bf00e5a96ef2": {
-      "fingerprint": "049adbd6ae14be231e77f15dcb7f7f9512098f9eacb87bcc12e72eeaf8f932a5",
-      "source_id": "chigasaki_news"
-    },
-    "8ee062d8ab3d7cbc1f86": {
-      "fingerprint": "1fcd124703ad7aea56b8fae44eda22d123cf6e402f9c048cbc8543a5f93da31a",
-      "source_id": "chigasaki_news"
-    },
-    "86a6b48a1b53d3308995": {
-      "fingerprint": "c05acd707a61880c9edfbc51cf6fbb644762c95c8efb6e29b01a7e516e8aed01",
-      "source_id": "chigasaki_news"
-    },
-    "fb63cb7b3e519d55d5bc": {
-      "fingerprint": "aac9165220bfd2360f4d56460cfc8f6f3dac41b993181a291b22f17d65f6816b",
-      "source_id": "chigasaki_news"
-    },
-    "b14fba44324d42115452": {
-      "fingerprint": "f75cf8052143eb54489f0fdf2b7f77a547396aded4fcf21981bfeb2770eff482",
-      "source_id": "chigasaki_news"
-    },
-    "7cf20c7e702c7b0ffd1b": {
-      "fingerprint": "36d19ceb1a054d233bd22238b519d3fb922d75f1d234cc99d71e5ac822f49e5d",
-      "source_id": "chigasaki_news"
-    },
-    "4fa86f206572d0b6bc9a": {
-      "fingerprint": "b4c3c8d32426791ca3ce976ae886312713c37b90658d5f89912ea182bb4f8d99",
-      "source_id": "chigasaki_news"
-    },
-    "723b824125cbbdc708e0": {
-      "fingerprint": "20c18b505519b9d3212cb8440d8d5f76ed92a86db4996d18ce6614b6da207704",
-      "source_id": "chigasaki_news"
-    },
-    "44bf8b8e5c4c39e5d260": {
-      "fingerprint": "b63fa5172e7a56ec51c6936ad0c3f73f002bb8bf733207bb5454a47ee197d271",
-      "source_id": "chigasaki_news"
-    },
-    "20f1f1359a33ce247fad": {
-      "fingerprint": "f41d3aaa9cc57d6dc97d2d746cf14224e8d37026a900b8be5332aac5f0f53567",
-      "source_id": "chigasaki_news"
+    "f3d47bea7bc31d659ae3": {
+      "fingerprint": "3f301e1be1eab2ba95cef786a705fda184acb415aa813d17dbd6d3d9398c8c0a",
+      "source_id": "yokosuka_business"
     },
     "a819ec5c409b2a9db17c": {
       "fingerprint": "cb8dc37decd350027dae5391d6cded712a97ea824ae456f52a1b080948b3835c",
@@ -6209,6 +6217,18 @@
     },
     "34f0fb82f9c5f081f1f7": {
       "fingerprint": "2cf9d8ed6e9225e525bcdb2c3e9dfaa6e8bf65adc45e622a85688e367173669e",
+      "source_id": "yokosuka_business"
+    },
+    "1fa3fc728e7986197808": {
+      "fingerprint": "a665783e9aa039652ba6245b80cc69f98488f037725f293c7a58562bf97e8d8d",
+      "source_id": "yokosuka_business"
+    },
+    "d4de7e524726fdd5cb68": {
+      "fingerprint": "5e0508705976bc55a5a3efb879f85ffa0bd778d7ef751fc36ec899eba8483d9f",
+      "source_id": "yokosuka_business"
+    },
+    "0810229b5839628b7d51": {
+      "fingerprint": "433984517f9555498b5d4f6c397a9881e069ea5091d8271398a6bc755d82b4d0",
       "source_id": "yokosuka_business"
     },
     "a8b9698650c78e89f06d": {
@@ -6219,29 +6239,13 @@
       "fingerprint": "a705f5d927fcc3f84beed46d1fcc99580a912b099d3dcc04d36410f600fa567b",
       "source_id": "yokosuka_business"
     },
-    "0d0cc82dc78adac73f0f": {
-      "fingerprint": "a28ef17b1a6ba49a8938ea57ccd7efe4d1a6816248a592496e775fee960e5cdf",
-      "source_id": "yokosuka_business"
+    "aeb712cbe3357b5754da": {
+      "fingerprint": "f255baf5b839823236210088dd3587f7224757cb13957d2193fae964da8b76a7",
+      "source_id": "kamakura_news"
     },
-    "ab24f784d060ec859a6b": {
-      "fingerprint": "47bddd70307a5d905b9ec9d5f53d1cb7aff6fc0694a0eebef396cbe8cbb4f840",
-      "source_id": "yokosuka_business"
-    },
-    "5933f866e856342ed9ac": {
-      "fingerprint": "1ef5143d4d522bcb19ec6424fb384765972d253009952c1847940e79cb398fc6",
-      "source_id": "yokosuka_business"
-    },
-    "60c740b776ffa5100c74": {
-      "fingerprint": "d3e2d2d21513391e79de8a2c5f44f798fc83d4fe324f88b6884cbc0a785915ad",
-      "source_id": "yokosuka_business"
-    },
-    "d7c17f3c5cde81ce1b12": {
-      "fingerprint": "b958e5e6d5827478821cc3133f5c7f5c8feb542839dd81fbd85076178babba01",
-      "source_id": "yokosuka_business"
-    },
-    "85012435b5707babdf74": {
-      "fingerprint": "7934ee91e136d00d76cfd1b645c7a0b463efe77272be1f1d2238cec589c1696a",
-      "source_id": "yokosuka_business"
+    "13f6b25208431d5febbd": {
+      "fingerprint": "c99c9385bfc0d6202e1d7fb20e53d8a4add4c18bfa3fa7b08f833980298663b1",
+      "source_id": "kamakura_news"
     },
     "0eae53dc3ead0c0e4de5": {
       "fingerprint": "d7d1179129a64373f2d4d1424feda8ec59893d4e0a8dd3dcb0b4c4a48f8cd8aa",
@@ -6252,7 +6256,7 @@
       "source_id": "kamakura_news"
     },
     "1368fe5da3e22af2a995": {
-      "fingerprint": "872d78a3b4a57036654f582265498bb527fee1c01cc3501473ac26a550aad868",
+      "fingerprint": "93165bf9b22c2ad40fc180191fd04d2615f4d3f8a1dd02cb22eb4195d86833ac",
       "source_id": "kamakura_news"
     },
     "8a3364e2e1f2247189d8": {
@@ -6275,13 +6279,9 @@
       "fingerprint": "79922fa8d369528c49ea5f6486a03a9a5982bed9fad9fe5fa74decb4171622fb",
       "source_id": "kamakura_news"
     },
-    "a0a4959a1bedef158263": {
-      "fingerprint": "a5610d19e7cedce8d337304dcc8e85f99030aa47b09b9ecc85739f3756f19b05",
-      "source_id": "kamakura_news"
-    },
-    "15584c0f6d2f1b11c815": {
-      "fingerprint": "e13e865d16f6a6a11e4aa4e77a9fe879f204d7606834774f67d6cd4327743445",
-      "source_id": "kamakura_news"
+    "2e7a5204144eacfe0db4": {
+      "fingerprint": "f4df7ae2a712f67fbb4ed1b65da955cfda514768b55da84eef35c7556ee30c84",
+      "source_id": "hiratsuka_business"
     },
     "4eec0cf2f21b23a05988": {
       "fingerprint": "277b2d24bfc10628e6d9e6981822ed5e301f634fc67fda287990cb7b2e2f2219",
@@ -6399,9 +6399,49 @@
       "fingerprint": "cbe618804b6de65f438e9035a318fcd9f3ca3490e899d9be8465fa10121085cd",
       "source_id": "hiratsuka_business"
     },
-    "b5359a5056a04011be7f": {
-      "fingerprint": "7e27ddab6ceca54a0082c8b5ba635912f72de7b6b6bc35a08101ac108c360c35",
-      "source_id": "hiratsuka_business"
+    "5bc0ccf3eac95e969cee": {
+      "fingerprint": "4b4f17ac8a19a6631507894f76954f83dce4d2c8350633538c423c05c9c2b80e",
+      "source_id": "odawara_topics"
+    },
+    "0807b22ac52614c242b2": {
+      "fingerprint": "5b53c4a1a001f1eab5491c7c3f79170a0505ebdfbbb14f39400c6a767d946caa",
+      "source_id": "odawara_topics"
+    },
+    "2ab303754918c47d45e0": {
+      "fingerprint": "4ea17a01d6e12cd5d7dfdaaec8631d0b0f4125b97a16c4e89a1f143ab20e2bed",
+      "source_id": "odawara_topics"
+    },
+    "3b360f1f71f1791ec36f": {
+      "fingerprint": "695273e506c2cac5655216be8d61b1a96759ef03f2127d40ef0ddedd65956b7a",
+      "source_id": "odawara_topics"
+    },
+    "5f9769ea562fc61bbd17": {
+      "fingerprint": "cdea7666cab781d3c892641bfa197335bfc5f8383afd9bf14f1a80b2a72454dd",
+      "source_id": "odawara_topics"
+    },
+    "4b6cc2b3884345393ce2": {
+      "fingerprint": "1a2cac84b3f92e2397379b87dfb8ed7992d0ac91a90134ef227f59b02d9e15e0",
+      "source_id": "odawara_topics"
+    },
+    "3105ab9f1b9cfc58f05b": {
+      "fingerprint": "0323738b5e412f995d9f42927ca3b3aecfdf6c2ba69bcb2a4dc1887208084279",
+      "source_id": "odawara_topics"
+    },
+    "5c4a0b5c11be98751bc9": {
+      "fingerprint": "0c8f5189a54baacb88ee130581864ebead21e05771c98a0cc802a4bd9492c6c1",
+      "source_id": "odawara_topics"
+    },
+    "deffdc1da0d5bc0f9702": {
+      "fingerprint": "4d8e9bcdb46ac9f47e34dda9f7a4fd2c392c0748e023e8e8453fba09f2b57c6e",
+      "source_id": "odawara_topics"
+    },
+    "504652fa28c69c5de9b1": {
+      "fingerprint": "8ae7f8b7d295006ddfdb47a25099d25c5c70f4f3f5de2aa285e73f789d5d8d61",
+      "source_id": "odawara_topics"
+    },
+    "6c04b870aad7f9eb6274": {
+      "fingerprint": "c2c84c3f740ba6b1384a8ad74702e9aad27a7ee74086546d100f633ccd14341f",
+      "source_id": "odawara_topics"
     },
     "932ac0103cb8fbddb260": {
       "fingerprint": "d4c951a92bfa7898949a98a0f35dd7473be41f7bfced0d2b2930d57943acab92",
@@ -6411,12 +6451,12 @@
       "fingerprint": "053678bedc80261c994d1d5d6b37ae5a0272610d5c96e2e37f0d024ad81ae2d6",
       "source_id": "odawara_topics"
     },
-    "0f3532986edf967078b6": {
-      "fingerprint": "9ae619973c66d138de7ec2de8bd0a928c92a43db7bac59d285b23cc067ec9d3c",
+    "8393f41d3dff8233e27a": {
+      "fingerprint": "76b4a62f28151320b548994227b371c684929456b9e7947ba633cd0a7b4a8e80",
       "source_id": "odawara_topics"
     },
-    "07e01484409659580646": {
-      "fingerprint": "70e89dc8e057cd945467d7dcc586de441f8c270304678b69024d8a2efff1fe9f",
+    "0f3532986edf967078b6": {
+      "fingerprint": "9ae619973c66d138de7ec2de8bd0a928c92a43db7bac59d285b23cc067ec9d3c",
       "source_id": "odawara_topics"
     },
     "184ab440372c6643cf4b": {
@@ -6437,50 +6477,6 @@
     },
     "9282c029f649df76db38": {
       "fingerprint": "8874dad52dfa68f65f0cda08da596e64603600b5cb02366ff4cfa6993910e5fc",
-      "source_id": "odawara_topics"
-    },
-    "66a7e5b6bb3f45bbcf9e": {
-      "fingerprint": "7ede8af19dc24ca8a6ca41fe1cfc109a4f4c75b1880aab7b50972d5cc3ef8198",
-      "source_id": "odawara_topics"
-    },
-    "edeeb46b52246cd1a9cb": {
-      "fingerprint": "d39fe8b2ce89e993db20021c3dfd5e59b7ea30844218417084a42ab9994eb755",
-      "source_id": "odawara_topics"
-    },
-    "b09b66f8ba3f53eda21a": {
-      "fingerprint": "8702fb615a1e740e179f3b029e38e4c14883b86ab7b87ae84c31c57548959ad0",
-      "source_id": "odawara_topics"
-    },
-    "7db42bedf30e65763de5": {
-      "fingerprint": "e26f4736bc5806caa78d09c9aeee41bb2bf5a8ecab288430ce80120efe082bf6",
-      "source_id": "odawara_topics"
-    },
-    "05c5e39705edd4b44699": {
-      "fingerprint": "1daa9de5ae647ab9e88201a6fd3489f792358bd035a49488af0740cbad0f7a03",
-      "source_id": "odawara_topics"
-    },
-    "4c0176050b8c070594d4": {
-      "fingerprint": "68f5beee7eff8a74d08d5de0726b0d2e3a601a6731f95675b8901a82cac205a8",
-      "source_id": "odawara_topics"
-    },
-    "72881aa5b36cd34bc8ce": {
-      "fingerprint": "a0f3babc5c248773ddece2cf419dbf380249aefc3651838c0aad7ee4112bc429",
-      "source_id": "odawara_topics"
-    },
-    "02c88db0d4d9dda477e4": {
-      "fingerprint": "0218db735873b5000250f7c82fb6a10531dcebdc1416473718b31b65c7342eee",
-      "source_id": "odawara_topics"
-    },
-    "4059dd44d88c02179b3f": {
-      "fingerprint": "e3a94197c33e014fdf83c6018fac06af00cf40beeab8ea4ee64ec9c602a35049",
-      "source_id": "odawara_topics"
-    },
-    "4fab58f6969535c322d9": {
-      "fingerprint": "3ea7ec422f9d0eee2a534ebb65cf09f9f726a168c89c63b5ee979115a143f4f3",
-      "source_id": "odawara_topics"
-    },
-    "f545b48d3b75a95a5202": {
-      "fingerprint": "305d41a248fe4cd2438f05fb195e3dc4c08245a8f73e154f2ad03e784ce45a0b",
       "source_id": "odawara_topics"
     },
     "ae61e1b70b0b2f2190bd": {
@@ -6563,16 +6559,24 @@
       "fingerprint": "71347d116c8745f785618011398271c5f74b442a34a69802bde78dbbcc177d7b",
       "source_id": "miura_business"
     },
+    "c5159f4b092f8098f0d7": {
+      "fingerprint": "d490cb3facc2be5a88ac7b4cc6224aacce06c6e3ad02ae200ca7b629c28f581e",
+      "source_id": "zushi_news"
+    },
+    "60bc3bcee265445b1090": {
+      "fingerprint": "d462dc4621bc80d97dc45a84811c8fb06b2e849edd4c17ce754af0c0885060ad",
+      "source_id": "zushi_news"
+    },
+    "c19b0e28471d39b8c407": {
+      "fingerprint": "0bdb8a02e8616afdf4ea87d3c71f12ddb290204452f616cd97649e81012f02b1",
+      "source_id": "zushi_news"
+    },
     "82e8897d80f1ec095173": {
       "fingerprint": "99b2a259d62a6f1d80657feaccadc7d8a70fe794e44b5324480c1083e085d06f",
       "source_id": "zushi_news"
     },
     "c0b47065360ffbb7cadb": {
       "fingerprint": "75237f8ef887d1879158c57d18158c1b9fb0cf587ef1b2bccfeda0ca04b2ad69",
-      "source_id": "zushi_news"
-    },
-    "c19b0e28471d39b8c407": {
-      "fingerprint": "fe9b6c24aa8d4e1367f401097c005bd58a1ba42a21d7d27f15e5b1eda449dba5",
       "source_id": "zushi_news"
     },
     "16c4dd1a572e390afacc": {
@@ -6605,10 +6609,6 @@
     },
     "48f5e10e2dcc3fa48b36": {
       "fingerprint": "5bf700601f465599c4bf7c36afbb60c37d72f36417c058f590a510153345d12d",
-      "source_id": "zushi_news"
-    },
-    "60bc3bcee265445b1090": {
-      "fingerprint": "bc2a05fa7dcb17ad87882056318fe1c154579bb0dea19e75c763e2b433149c09",
       "source_id": "zushi_news"
     },
     "d5e8b992849ebe6ce57e": {
@@ -6671,6 +6671,34 @@
       "fingerprint": "726b04d177ea7c1b4f319b81c02d115f1d1427a58054f0ee17b0b9220b4cee56",
       "source_id": "zushi_news"
     },
+    "a84c99b74d1e6bc1bb39": {
+      "fingerprint": "e70c398c8140e41845d2912f52df8cf24539ac875f1ddf6659a88d840648653d",
+      "source_id": "ebina_news"
+    },
+    "11e96b204812894d463f": {
+      "fingerprint": "597ad54b36bd415df4d072497f1cbf19003946bfe6f612ec72cc94db9aeff12c",
+      "source_id": "ebina_news"
+    },
+    "762bbe4abe504598435e": {
+      "fingerprint": "19aee41a8355b0fa1b3d4835a8a61a7c368a3a05e274ea56d6429e0b17cff83a",
+      "source_id": "ebina_news"
+    },
+    "533e15ac0bd04c9f14a0": {
+      "fingerprint": "880a8effefc510ccbe5800c9cf90cec6e5fa64803d715a9265f0c9a1392d9b34",
+      "source_id": "ebina_news"
+    },
+    "c5884b5624df116aed6b": {
+      "fingerprint": "1186c3c608283101ed3288824778933cd2e0748382e4cd2e7859701c89392946",
+      "source_id": "ebina_news"
+    },
+    "0001c4f193215b731f1b": {
+      "fingerprint": "e5cd0ea4721c7ce9f90cd9604ed9e9aa64edf13aedf251ff7f6e375bf2108697",
+      "source_id": "ebina_news"
+    },
+    "6525cf7687ba6c7ec00e": {
+      "fingerprint": "cd9bdeefb26880898c44c100d34f8cc3c04a0f6460b24e2b89f7daeefb28a1c2",
+      "source_id": "ebina_news"
+    },
     "104a5030e12f79971bb0": {
       "fingerprint": "55f62fcde48b12e59762cd6df04abbfd72de9b4429e783c4109f8ebe844c459b",
       "source_id": "ebina_news"
@@ -6701,10 +6729,6 @@
     },
     "44f12449a4e645e3fdcf": {
       "fingerprint": "c378670971bbaaa8f3da7f72b1efbf8b869a040ba9b07c240da2bf596bee4707",
-      "source_id": "ebina_news"
-    },
-    "11e96b204812894d463f": {
-      "fingerprint": "1f15c40d1451df9c053b6f3bb43ee11be1e1b4719f7e8f578d8a19994bc94616",
       "source_id": "ebina_news"
     },
     "1eca77afba1bb9193dc5": {
@@ -6887,57 +6911,97 @@
       "fingerprint": "a586a6e636f6ec136ca88aa0c53ff760c82758c5fb56686cca331e8893b93f22",
       "source_id": "ebina_news"
     },
-    "eb9b810eff7ba08f5ac2": {
-      "fingerprint": "9c1d42f4e17fb58c3cf62c0b886522bd5211b8c2118c4bf25b95ed201ae3cdee",
-      "source_id": "ebina_news"
-    },
-    "c4436716ed829bfe535a": {
-      "fingerprint": "96c5414a8ccf0bc795a04effe5313f25fdb2338448bff89f9a88920f0055ea49",
-      "source_id": "ebina_news"
-    },
-    "b6654af0c06ae4d5e4de": {
-      "fingerprint": "1820c931c5228199d1966c3bfb33a259d1fe49615344618cab43b1fb51f0d60a",
-      "source_id": "ebina_news"
-    },
-    "afdd8aef73caef2aaada": {
-      "fingerprint": "ef7b8cdcd1c24131ccb7fb444a6d81d222721c5aa8dbbd42756ec0166bf3bec3",
+    "8168961652afcd5b13ca": {
+      "fingerprint": "1b1ad8359daa248c8882107540d36d436c99095e84662ca002d712997d1f5279",
       "source_id": "isehara_news"
     },
-    "0f405b0381f8a7fb198e": {
-      "fingerprint": "3e24583cbf4f97b9392a344ac0adb175d78ef76d120fc638f460d84f845ca98d",
+    "de02b50e2db96e89adc9": {
+      "fingerprint": "1b8e24d1737f82ec0d899f6643885c4319ba7d89f8bcd02015c73e3d7a7913f2",
       "source_id": "isehara_news"
     },
-    "f715625caca328ea7c89": {
-      "fingerprint": "f762d75789d3a02ee9014e31142856dc9f35988158f0b1a849819221383123e5",
+    "3d975afe56d71b66ef63": {
+      "fingerprint": "55089f1894ea762fec9fd40e93737890bc87a2bbda5359554223d2306da11189",
       "source_id": "isehara_news"
     },
-    "22579e00049c298bdb20": {
-      "fingerprint": "b30c0f2eca8f2b203ec81632c2ad5922146ff45035134462dd96b75b8640e6e5",
+    "b2b117e650eab0b8e31a": {
+      "fingerprint": "df2b20b211e5790d1f917beb8faa08a90a869600ff09e0b16bfa542723c832d0",
       "source_id": "isehara_news"
     },
-    "708e52c24df6cea554b3": {
-      "fingerprint": "3e6c33c94cb27bf204df8425ee2f7287123145f5b2c5385b1a5a0e12133e5227",
+    "d8650c3fdefb1ba4c24e": {
+      "fingerprint": "a4d3f7b77b5235aa01b283665ddf30ff208f782a54b14bbe6e4dfd20dbbd5f0c",
       "source_id": "isehara_news"
     },
-    "9879cf52e7f05322adde": {
-      "fingerprint": "135773b235f6f1a242492dc3f70a302961fb9da29e67df4b1d552146a45bf429",
+    "d353cf23de63ebb1e6e1": {
+      "fingerprint": "89478ab52c28910aed3b7a7c714a89167cf682f41a3996547aaa2423de882167",
       "source_id": "isehara_news"
     },
-    "0478b63868b064fa80c0": {
-      "fingerprint": "4a3255c2bd1606a9ad1de45f9180ddbd5c76a886e2145aa2f155e912974951a5",
+    "2ee97127773358ecf048": {
+      "fingerprint": "da58395ffdc76ff5097722f1177183c7ac6c0726d6f383b87b1ccb5e55ebd6e3",
       "source_id": "isehara_news"
     },
-    "5c5514c89eaade3e7e75": {
-      "fingerprint": "37d5ead7f3d21a6769eec531929f5ff88f0d40bd49c10fe654fe56f2bf570a25",
+    "383992d53ca31a13bd56": {
+      "fingerprint": "63a1a79cbf2a6cb60738d6936d901c37b76e391329b7840507b794e9ecb313bd",
       "source_id": "isehara_news"
     },
-    "e5ce4303a3be38ed2bed": {
-      "fingerprint": "2d6279b24a951946c0b3466e10d404a0c3e1018cdeb7f0e3ff4dd0d36275a9b9",
+    "7edbf88a9db0a4121ba7": {
+      "fingerprint": "fc1ec99cda11be06600d6dc1c452b1013909afc5007e22f4693f49716737b582",
       "source_id": "isehara_news"
     },
-    "ae02bf2d53a3e2c8a6a2": {
-      "fingerprint": "14e35c514fdede75f65187194c2bd8227efbb110f278dfc6ac0bde9274ab03d8",
+    "7504ae66709736201bd5": {
+      "fingerprint": "9ebcd179ac19f47825e9d88831ba2ce250934343bfa0e0ddfdef65c458b82d48",
       "source_id": "isehara_news"
+    },
+    "29d80b04b1afef98955e": {
+      "fingerprint": "a3f4071000b36ca9e857f2e18f5b3e2ba51d1aee22a3ba29b80715f931c556e4",
+      "source_id": "zama_news"
+    },
+    "255dfa2f514f12932ce2": {
+      "fingerprint": "38e37b56c9bf953fd22e0abe848b374f60f6b09356722c82d08b50a4f3195bd1",
+      "source_id": "zama_news"
+    },
+    "05870058796366093921": {
+      "fingerprint": "b9d79b9c96d6b85ed99622a77ef2a3f5551ff21cef3eba73b98d0c212f33be7b",
+      "source_id": "zama_news"
+    },
+    "31fc4e8dcc7255a36a7d": {
+      "fingerprint": "c1e44c6f26ce15a97d71bf571f58b6d587e65c941c36a5eab5fe663ee33cc6cc",
+      "source_id": "zama_news"
+    },
+    "d020ed458a6c71a6929c": {
+      "fingerprint": "50b8ee027648a20f4c6e9e184bdb8359c2d4c446db6533ee76dcb5536c9162b8",
+      "source_id": "zama_news"
+    },
+    "a7f2deb17ce978bb3a0e": {
+      "fingerprint": "acb3b3d15db122eb49ed552414ebf052696241f1e660a768d7cef0af4088850d",
+      "source_id": "zama_news"
+    },
+    "9e99275e551aaecf1815": {
+      "fingerprint": "b61eb34087149c72688f60a038c273e3bd7c50e5f8b0e93807734d813b353291",
+      "source_id": "zama_news"
+    },
+    "22fcd53d996feef32dc6": {
+      "fingerprint": "41cb526e11e27cf5b864d620d4d37af47e58d5658e1477a889ad84b99130ffb3",
+      "source_id": "zama_news"
+    },
+    "2dbc4498e9dffe9f967f": {
+      "fingerprint": "4620e40533639a70122557ff3f9fadae29c4ad2768ce10bce4d610107b7371fe",
+      "source_id": "zama_news"
+    },
+    "4a786e1887f99f37d259": {
+      "fingerprint": "363f3b522e692ffa9982bb729a33d8c30e16c219cfb8896df887b8dd5d19455d",
+      "source_id": "zama_news"
+    },
+    "bdd004ae5369891a7f36": {
+      "fingerprint": "885889b70a1e109f3c71db4cbac8ebd436dc8f0fba0f9951edb886b28e595ed2",
+      "source_id": "zama_news"
+    },
+    "eed4c3f10b550521a0a6": {
+      "fingerprint": "abe18f4c68b35980f379d9a0a3c04cdbf47ab9fce71e1d4f38c59ac6baaee029",
+      "source_id": "zama_news"
+    },
+    "866fc7d53c43da1bbd94": {
+      "fingerprint": "1971acaffa22cf69a138666d6cce5d57da5a146bf3af290a932c0cded23e2f06",
+      "source_id": "zama_news"
     },
     "855fefd30ea31fe686c5": {
       "fingerprint": "0a335fcea06c5d4c0bde15419551d1b250444407298b178c381c583c606e2604",
@@ -7159,10 +7223,6 @@
       "fingerprint": "7a7946359ddbf00be6667c2390972fa4c05a518cd75cdabab0d7bd7b394dee92",
       "source_id": "zama_news"
     },
-    "40244ebb2e8c6d1aa300": {
-      "fingerprint": "1900c7e9b86fd13f76c6d1acb68aaa4f1f8add0f74214ad3e44459cda0d3f0bf",
-      "source_id": "zama_news"
-    },
     "554f7c2f36ab80b4509f": {
       "fingerprint": "10aa07df5858a641788e229605356ece7001ceb3a81cba230adcfbe170971b58",
       "source_id": "zama_news"
@@ -7183,80 +7243,24 @@
       "fingerprint": "5c7db605a9a3cac25172745f95a15d302b51b30b42e6b5a2ecd168f6b4ce143c",
       "source_id": "zama_news"
     },
-    "0cdea9417fffdcdd7101": {
-      "fingerprint": "b8d7774ad35735ef2e242cf56652633ec5bcb7aac04022fc0190039acf69ab7e",
-      "source_id": "zama_news"
+    "60c354e9920ee89f4e64": {
+      "fingerprint": "5c98fbc12e3bda79514e3c83be893fad2ef7a821f28c40f59de3fe0cae44e760",
+      "source_id": "oiso_news"
     },
-    "80c043e1c0068ac2122a": {
-      "fingerprint": "f88da8e24a5b43270a02228878d976e9499e1c3991c1d4e2f661f5f257febe97",
-      "source_id": "zama_news"
+    "89dce447981395ff5dbe": {
+      "fingerprint": "f7757189387ec848dc2c2cb4bf7e375cad9818a543d63330db1e4e46f69e85df",
+      "source_id": "oiso_news"
     },
-    "34bf76432c315f1b02a3": {
-      "fingerprint": "71308018b08020ec5c4f71bc6dc6b9f440184231b99ac6fb806decb920e492b8",
-      "source_id": "zama_news"
-    },
-    "9dcfc3a2fd7b1e6a88e7": {
-      "fingerprint": "10ce0d05cea070efff0c8f412585e9ffd037e8dbe18214c6e4ba835baee0934a",
-      "source_id": "zama_news"
-    },
-    "305dec446e4b280b16db": {
-      "fingerprint": "757c1c61854f15ad9c57802a3ab11a482bcfa806323e9b75bc35a9d48d825807",
-      "source_id": "zama_news"
-    },
-    "8492baf93fb05f4385e4": {
-      "fingerprint": "53687b08e65677ea7576dec198a23c1af77a0cb6a6efabfa10d1b9ec70422712",
-      "source_id": "zama_news"
-    },
-    "70314d20b374fdff9452": {
-      "fingerprint": "f8247ba321cc40c2c86bf8e0aac37ddf64b3440b936fd2482c14ceda6540d461",
-      "source_id": "zama_news"
-    },
-    "bdd004ae5369891a7f36": {
-      "fingerprint": "7f2609ce4741af9abd2c77d22f0565d55e917d3c2f17c7cf7eaad17a12b19e56",
-      "source_id": "zama_news"
-    },
-    "866fc7d53c43da1bbd94": {
-      "fingerprint": "32bc25e5bf76f4b1295193a7fae0528b591e13c9920204b2c823d6c5cdfb3831",
-      "source_id": "zama_news"
-    },
-    "eed4c3f10b550521a0a6": {
-      "fingerprint": "368da4769118c2033f2c3b5df7933a197a4288a21a35a24b6eb47be7f370c641",
-      "source_id": "zama_news"
-    },
-    "6f57f3c66641add6c189": {
-      "fingerprint": "bbc1b01c594bb6665a51bb000c5276450bdb7a6edf008d090988a8c3a6a31af3",
-      "source_id": "zama_news"
-    },
-    "bb6a407444d598e27fb1": {
-      "fingerprint": "d94263ceae15fc29ac35ae86842a6dfc95d8fcd446bdec9079faf4e0c29e037a",
-      "source_id": "zama_news"
-    },
-    "ec2e75c83b1165191b09": {
-      "fingerprint": "34a8b0575c48529c0ea490f68995d95acf901a1e8f03de423d716701046c575b",
-      "source_id": "zama_news"
-    },
-    "3122fda03919e2d490fb": {
-      "fingerprint": "85a7c265e792bcb34832e6d10f12a2257c0e1ecf5a99bfb53cb1160ae3b33953",
-      "source_id": "zama_news"
-    },
-    "ab409a1ce36de0517371": {
-      "fingerprint": "404885ab5a2263da1fbbce7f99683b51c78349f340b55909d35e3db1a1c05b1d",
-      "source_id": "zama_news"
-    },
-    "821b744ff1ddb8686b78": {
-      "fingerprint": "11cc561b3bc00f0bd114d180c166d0810abe80f421c7912853508436082357d9",
-      "source_id": "zama_news"
-    },
-    "b9918680f8dc64a4488d": {
-      "fingerprint": "e9f3c66c8b66181d5b07046350589a2e0dcad5dbf30487041d2399499d98801e",
-      "source_id": "zama_news"
-    },
-    "5392197531d2a8965035": {
-      "fingerprint": "e33b7dde9b66ecff3fa56f0f32f53f46cb54015ef8e22d203f693a2465f844ca",
-      "source_id": "zama_news"
+    "9abe07d9607419d9bcea": {
+      "fingerprint": "ee0c64f63561245c407cb95a0b255a278324e098b2bc1417cbc7668797b90eb3",
+      "source_id": "oiso_news"
     },
     "f12b0a8470fce9a47790": {
       "fingerprint": "87a7a1e9135ebdeacafb5b70fb71d1e619a3f804b76e9ac7daff1f88fb71717c",
+      "source_id": "oiso_news"
+    },
+    "c1383bb26c300ea9a928": {
+      "fingerprint": "cedf062b43322994baf837c87b5cca12244c84208288e26fefe61d934e35f23f",
       "source_id": "oiso_news"
     },
     "0f64baa49b489a4b0356": {
@@ -7311,29 +7315,65 @@
       "fingerprint": "4c0f8f45507047f76eb50073dcfbb8ae01f04f81fbb27019c16531f519e14895",
       "source_id": "oiso_news"
     },
-    "89dce447981395ff5dbe": {
-      "fingerprint": "1e00e0508b99f53bf96c81c32505a3e75bc208dc625f34ddd70ac886aa44dae6",
+    "733ce221bcbbb7a5a22f": {
+      "fingerprint": "0b0d2e468ef687a2526d02edf57daf9e9f893b9e05f4f93dc1ca9940baae472d",
       "source_id": "oiso_news"
     },
     "1187691cd2e768cd05fc": {
       "fingerprint": "1ad42801b709274b3b73f96ba135df15deaa7b0507d9dc50c24e6b89602b46ad",
       "source_id": "oiso_news"
     },
-    "0ebdbed612095ce005bf": {
-      "fingerprint": "64f38eaa04c62a01d6322153cefb2a8eac2f264a121d9e25acf62ec2ee628e4a",
-      "source_id": "oiso_news"
+    "e37dee62a325bce01623": {
+      "fingerprint": "01a9b8a3b71cb07f9347b958fcb4b71f9bd828f4e01c8e42590b884670e88e27",
+      "source_id": "ninomiya_news"
     },
-    "bec0841e5a5c892852a2": {
-      "fingerprint": "8164fc2f5e20d9b2df302ab9d1ccf3a0c1fa71961379429573dda16630e4fca1",
-      "source_id": "oiso_news"
+    "38101d2881fbe19283e3": {
+      "fingerprint": "d7de5d2243042ab4c6974e1ce836fb219c6a5982e80ef779e5d2477d6dfcd7e1",
+      "source_id": "ninomiya_news"
     },
-    "4b88c2744a0382af00db": {
-      "fingerprint": "d7f20d2331897f2dfadc9e07051bef096a60fd588dc151677b228056e9df9c55",
-      "source_id": "oiso_news"
+    "f32c522cea9c9a130279": {
+      "fingerprint": "b0aa610d8aaa700ddf77e73d91c958cfc65ba48a43f0be25c1222e5ccb56ebb8",
+      "source_id": "ninomiya_news"
     },
-    "6d5507ac9442d52df309": {
-      "fingerprint": "d9e27e162cf8c722643c716e80652440001627fe8f065e3aef5db832171b8265",
-      "source_id": "oiso_news"
+    "427ae420c675d196430f": {
+      "fingerprint": "c3241be2059dc4e086158de67aae3551a80a6197cbbdfefca8e34e38f9b656ab",
+      "source_id": "ninomiya_news"
+    },
+    "9f2d2755cabb4e086ace": {
+      "fingerprint": "76ab52ad725a0d8184c6cecf6b6fe83376dd1b800b0b29a48baf539edcbd72de",
+      "source_id": "ninomiya_news"
+    },
+    "a4bb038ec8522c090d9f": {
+      "fingerprint": "d4b1fc024f95925971fd7a747887a36695d3d9abc91759afa7b93f466e237bb7",
+      "source_id": "ninomiya_news"
+    },
+    "65f887a971640b326a67": {
+      "fingerprint": "b4bb830d34daf3e2b4552210ecdf10a9ce0b53dd3c11bb81033b1c52bed7e21d",
+      "source_id": "ninomiya_news"
+    },
+    "ddf3d051b941f5417e17": {
+      "fingerprint": "cde9d05e1bddf2e01f1d6084b40ef882b390b7d31b6f905ac711f2c055452488",
+      "source_id": "ninomiya_news"
+    },
+    "9436dea797a60fefd802": {
+      "fingerprint": "e02863f4c1205acc95f9baf966a8905805544b930f7d4e1369dcad5ab02c134a",
+      "source_id": "ninomiya_news"
+    },
+    "2b45f8a58e12d4609fad": {
+      "fingerprint": "fab4804f90683db82235fdbb8febf29493a2391b16246beab309cd05d0d6a17b",
+      "source_id": "ninomiya_news"
+    },
+    "3f8080546a34305adc03": {
+      "fingerprint": "5ef3f3a9c032a29b34b3a8954f6eccdcf58dbd0db0902d3089b8512bcb6656be",
+      "source_id": "ninomiya_news"
+    },
+    "28a8c3fc8927d33fbda0": {
+      "fingerprint": "5f2825eb759cf0bc899d2cb4e39b44ab22c385ca136713597441a4cc7a0b5aea",
+      "source_id": "ninomiya_news"
+    },
+    "34bfb2b6d7a7f666bb73": {
+      "fingerprint": "60e269d125055452378c21e2a4636de38d85f3adc6df4c9150e7a767ddeed9c6",
+      "source_id": "ninomiya_news"
     },
     "3f95a44e51d0ec67ef36": {
       "fingerprint": "af736053d0d66497fe0e0b2ea4d3bd9cc860eaf339308cd8594d272b248357cf",
@@ -7401,58 +7441,6 @@
     },
     "4e1bf8397f0ed97b27a0": {
       "fingerprint": "f5e83d589d2e81a6e2d6a60a3ea91197d45d051dec574723e651b99a5aac2414",
-      "source_id": "ninomiya_news"
-    },
-    "d0a438d3a364e8e3512c": {
-      "fingerprint": "a80d358a0ca29dfbd393841da5ec62bb4efe3887da44a3a28651228eb5fe9297",
-      "source_id": "ninomiya_news"
-    },
-    "4701a778fc0691f5f6d0": {
-      "fingerprint": "5c3a325511409c0c74c59cf107b12bfa515f3f0652027e910c78c7f09769e733",
-      "source_id": "ninomiya_news"
-    },
-    "a45a955bf3d999bfaa26": {
-      "fingerprint": "78017b6ae56fc8b3d9e4ca1efd1d7bccad334b09f3e543e57bf044aaf32aeab4",
-      "source_id": "ninomiya_news"
-    },
-    "0e807c8f97e71d0bbff8": {
-      "fingerprint": "507e94f3a5b0e851187ab115de20c748ba5aaf90818d039d3ca5c4c67118bddc",
-      "source_id": "ninomiya_news"
-    },
-    "8f745e52683d0728d0c6": {
-      "fingerprint": "a2a114572baacebdfc7ee1a97f60588a371a192a5df920d0e11660379b24c3d1",
-      "source_id": "ninomiya_news"
-    },
-    "a4b217db2f656cc023f0": {
-      "fingerprint": "a9faeaff104372a00423b3b490e5d44453fab6af7f4a401a7a9ca7fc92679536",
-      "source_id": "ninomiya_news"
-    },
-    "79a7680e9772c1d227cf": {
-      "fingerprint": "bee481f33f529ae4acedf183f65502f4ca393b84925845fcbca44852cfea6c75",
-      "source_id": "ninomiya_news"
-    },
-    "f2e6b2eabd20fe2432cf": {
-      "fingerprint": "ecab814c223e8815f7eef1b023957c02ae5c4315c6aa721c35090c3227494c98",
-      "source_id": "ninomiya_news"
-    },
-    "32a3921db4fe20928058": {
-      "fingerprint": "560958131fef4062131712031e3cf324d270b943b104b285991f969c46d4ba72",
-      "source_id": "ninomiya_news"
-    },
-    "bb123a3f57f05618bddb": {
-      "fingerprint": "1986090d0f563779e095d4ad35e9311d938eed3a261b4c80f6b71935d792f67e",
-      "source_id": "ninomiya_news"
-    },
-    "0fa68c5c8e863d629a0c": {
-      "fingerprint": "f4b076159181ef690ddc9d9faa8c615b24a7699901430a038d18ac864d2c5e1e",
-      "source_id": "ninomiya_news"
-    },
-    "2fdbc18d201e53665e37": {
-      "fingerprint": "ecc4ea22718bf5664897ce5e8a99ff2b51bf46d703b4eec3b2ddc327af6146d7",
-      "source_id": "ninomiya_news"
-    },
-    "aa17593f1ba1c34e2cbf": {
-      "fingerprint": "394ac1e4137b26130e4105f4323c879a5b1370d008e4d78be2464e8650528f72",
       "source_id": "ninomiya_news"
     }
   }
