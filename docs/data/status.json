@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T16:02:13+00:00",
+  "generated_at": "2026-12-02T15:06:46+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1860,
-  "changes_this_run": 232,
+  "items_seen": 1862,
+  "changes_this_run": 157,
   "errors": [],
   "state_preserved": false,
-  "public_items": 427,
-  "public_duplicate_revisions_removed": 0,
+  "public_items": 432,
+  "public_duplicate_revisions_removed": 1,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-01T16:02:35+00:00",
-  "application_status_candidates": 126,
-  "application_status_open_now": 23,
-  "application_status_fetches": 28,
+  "application_status_checked_at": "2026-12-02T15:07:02+00:00",
+  "application_status_candidates": 129,
+  "application_status_open_now": 20,
+  "application_status_fetches": 31,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -29,7 +29,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 16,
+  "employment_notices_excluded": 13,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -58,6 +58,7 @@
     "伊勢原市",
     "大磯町",
     "小田原市",
+    "川崎市",
     "平塚市",
     "座間市",
     "横浜市",
@@ -67,14 +68,13 @@
     "神奈川県",
     "茅ヶ崎市",
     "藤沢市",
-    "逗子市",
     "鎌倉市"
   ],
   "open_now_by_region": {
     "神奈川県": 3,
-    "横浜市": 7,
+    "横浜市": 8,
     "川崎市": 0,
-    "相模原市": 9,
+    "相模原市": 5,
     "藤沢市": 1,
     "茅ヶ崎市": 1,
     "横須賀市": 0,
@@ -95,8 +95,8 @@
   "preparation_due_now_high_value": 7,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261130",
-    "to": "20261202"
+    "from": "20261201",
+    "to": "20261203"
   },
   "gbiz_items_seen": 6,
   "gbiz_errors": [

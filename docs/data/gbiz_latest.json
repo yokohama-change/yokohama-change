@@ -3,8 +3,8 @@
   "enabled": true,
   "stale": true,
   "period": {
-    "from": "20261130",
-    "to": "20261202"
+    "from": "20261201",
+    "to": "20261203"
   },
   "count": 6,
   "items": [
@@ -72,5 +72,5 @@
   "endpoint_mode": "v2-period-corporate-update-only",
   "note": "gBizINFO更新取得に失敗したため、直前データを保持しています。現在募集中の案件とは分離されています。",
   "signal_semantics": "営業先探索の補助情報。応募可能案件は YOKOHAMA CHANGE の受付中フィードを参照してください。",
-  "last_attempt_at": "2026-12-01T16:02:37+00:00"
+  "last_attempt_at": "2026-12-02T15:07:03+00:00"
 }
