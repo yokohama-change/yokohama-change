@@ -1,23 +1,27 @@
 {
-  "generated_at": "2026-12-02T15:06:46+00:00",
+  "generated_at": "2026-12-03T17:17:18+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1862,
-  "changes_this_run": 157,
+  "items_seen": 1861,
+  "changes_this_run": 301,
   "errors": [],
   "state_preserved": false,
-  "public_items": 432,
-  "public_duplicate_revisions_removed": 1,
+  "public_items": 437,
+  "public_duplicate_revisions_removed": 0,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-02T15:07:02+00:00",
-  "application_status_candidates": 129,
-  "application_status_open_now": 20,
-  "application_status_fetches": 31,
+  "application_status_checked_at": "2026-12-03T17:17:45+00:00",
+  "application_status_candidates": 133,
+  "application_status_open_now": 26,
+  "application_status_fetches": 39,
   "application_status_errors": [],
   "application_status_warnings": [
     {
       "title": "津久井総合事務所公用車賃貸借契約（令和9年3月契約分）に係る条件付一般競争入札の結果について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "療育相談業務支援システムサーバー機器等賃貸借（長期継続契約）に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
     {
@@ -27,9 +31,13 @@
     {
       "title": "相模原市役所周辺危険木伐採業務委託に係る条件付き一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "雨水浸水対策検討業務委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 13,
+  "employment_notices_excluded": 5,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -58,8 +66,6 @@
     "伊勢原市",
     "大磯町",
     "小田原市",
-    "川崎市",
-    "平塚市",
     "座間市",
     "横浜市",
     "横須賀市",
@@ -68,13 +74,14 @@
     "神奈川県",
     "茅ヶ崎市",
     "藤沢市",
+    "逗子市",
     "鎌倉市"
   ],
   "open_now_by_region": {
     "神奈川県": 3,
     "横浜市": 8,
     "川崎市": 0,
-    "相模原市": 5,
+    "相模原市": 11,
     "藤沢市": 1,
     "茅ヶ崎市": 1,
     "横須賀市": 0,
@@ -91,19 +98,14 @@
   },
   "open_now_exact_time": 7,
   "open_now_high_value_exact_time": 4,
-  "preparation_due_now": 12,
-  "preparation_due_now_high_value": 7,
+  "preparation_due_now": 15,
+  "preparation_due_now_high_value": 6,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261201",
-    "to": "20261203"
+    "from": "20261202",
+    "to": "20261204"
   },
-  "gbiz_items_seen": 6,
-  "gbiz_errors": [
-    {
-      "source": "法人情報更新",
-      "error": "HTTPError: HTTP Error 404: "
-    }
-  ],
+  "gbiz_items_seen": 1,
+  "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }

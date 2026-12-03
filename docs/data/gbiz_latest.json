@@ -1,76 +1,25 @@
 {
-  "generated_at": "2026-11-29T07:24:29+00:00",
+  "generated_at": "2026-12-03T17:17:47+00:00",
   "enabled": true,
-  "stale": true,
+  "stale": false,
   "period": {
-    "from": "20261201",
-    "to": "20261203"
+    "from": "20261202",
+    "to": "20261204"
   },
-  "count": 6,
+  "count": 1,
   "items": [
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1011101109694",
-      "name": "ＹｕＦｕｔｕｒｅ株式会社",
-      "location": "神奈川県横浜市中区石川町３丁目１０４番地１ライオンズマンション元町５０６号室",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001038763",
-      "name": "コーヨーメディカル株式会社",
-      "location": "神奈川県横浜市保土ケ谷区新桜ケ丘２丁目２４番２５号",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001041197",
-      "name": "獅子王株式会社",
-      "location": "神奈川県横浜市保土ケ谷区仏向町１３１６番地２",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001107254",
-      "name": "Ｇシステム株式会社",
-      "location": "神奈川県横浜市南区睦町２丁目２１１番地の２",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020003032236",
-      "name": "合同会社Ａｒｔｉｓａｎ　Ｓｐａｃｅ",
-      "location": "神奈川県横浜市西区北幸２丁目１０番４８号　むつみビル３階",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020005017490",
-      "name": "一般社団法人Ｃｙａｎｏｒｏｏｍ",
-      "location": "神奈川県横浜市港南区日限山１丁目１３番１９号",
+      "corporate_number": "1010401124222",
+      "name": "株式会社ＫＬＡＬＡＮ（閉鎖）",
+      "location": "神奈川県横浜市青葉区新石川１丁目２５番地１０号",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],
-  "errors": [
-    {
-      "source": "法人情報更新",
-      "error": "HTTPError: HTTP Error 404: "
-    }
-  ],
+  "errors": [],
   "endpoint_mode": "v2-period-corporate-update-only",
-  "note": "gBizINFO更新取得に失敗したため、直前データを保持しています。現在募集中の案件とは分離されています。",
-  "signal_semantics": "営業先探索の補助情報。応募可能案件は YOKOHAMA CHANGE の受付中フィードを参照してください。",
-  "last_attempt_at": "2026-12-02T15:07:03+00:00"
+  "note": "法人情報の更新シグナルです。現在募集中の調達・補助金ではありません。",
+  "signal_semantics": "営業先探索の補助情報。応募可能案件は YOKOHAMA CHANGE の受付中フィードを参照してください。"
 }
