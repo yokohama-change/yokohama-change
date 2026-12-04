@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-04T09:40:18+00:00",
+  "generated_at": "2026-12-04T20:48:41+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1869,
-  "changes_this_run": 204,
+  "items_seen": 1867,
+  "changes_this_run": 15,
   "errors": [],
   "state_preserved": false,
-  "public_items": 429,
-  "public_duplicate_revisions_removed": 5,
+  "public_items": 435,
+  "public_duplicate_revisions_removed": 6,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-04T09:40:27+00:00",
+  "application_status_checked_at": "2026-12-04T20:48:54+00:00",
   "application_status_candidates": 131,
-  "application_status_open_now": 27,
-  "application_status_fetches": 13,
+  "application_status_open_now": 25,
+  "application_status_fetches": 25,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -22,6 +22,10 @@
     },
     {
       "title": "療育相談業務支援システムサーバー機器等賃貸借（長期継続契約）に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "相模原麻溝公園展望塔安全対策実施委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
     {
@@ -80,10 +84,10 @@
     "鎌倉市"
   ],
   "open_now_by_region": {
-    "神奈川県": 3,
+    "神奈川県": 2,
     "横浜市": 9,
     "川崎市": 0,
-    "相模原市": 11,
+    "相模原市": 10,
     "藤沢市": 1,
     "茅ヶ崎市": 1,
     "横須賀市": 0,
@@ -104,8 +108,8 @@
   "preparation_due_now_high_value": 8,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261202",
-    "to": "20261204"
+    "from": "20261203",
+    "to": "20261205"
   },
   "gbiz_items_seen": 1,
   "gbiz_errors": [],
