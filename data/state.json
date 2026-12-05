@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "updated_at": "2026-12-04T20:48:41+00:00",
+  "updated_at": "2026-12-05T02:54:32+00:00",
   "items": {
     "31f75f5f39c8d5ef3ee9": {
       "fingerprint": "042124d4871d717564e0bd9b2b0c1b91c1717ef2b3a058a0466412639e124fb0",
@@ -511,14 +511,6 @@
       "fingerprint": "5de379e77d21a6e563fb1399607bc69adad2937c0a025c8a45fedce609aceb90",
       "source_id": "yokohama_city_info"
     },
-    "616d3823c6401b006796": {
-      "fingerprint": "ab64dda51695c306a7e4ac0fe978b9d6a1221a58ce115cafb3f030f75674d6ac",
-      "source_id": "yokohama_city_info"
-    },
-    "8fc6be4ced7995bf1971": {
-      "fingerprint": "53d4ce2ff504bf808a7aacba1e15a5814f916a50e91fd44cc519d49ec0af6444",
-      "source_id": "yokohama_city_info"
-    },
     "b04c9bfa5de9207e64cd": {
       "fingerprint": "c6fd628c8338dc79930362d67e4c617c8eff58a856a7c773f9d7301a33e6a380",
       "source_id": "yokohama_city_info"
@@ -803,6 +795,14 @@
       "fingerprint": "463eb0a0507401f22a8bef6d275a06bc7607000222dab4177ac5114b0cb092c3",
       "source_id": "yokohama_city_info"
     },
+    "57256c1867efbd44c05c": {
+      "fingerprint": "3d808c2529660ad946dfcb8510df1e6f76b26c79a5127b391df00c61bfc2eec8",
+      "source_id": "yokohama_city_info"
+    },
+    "97bfa0ad47790ca30520": {
+      "fingerprint": "a0b5196c678d7f3481e45b7a64d64f95b187cc32071c0b0991128dcc310fe5f5",
+      "source_id": "yokohama_city_info"
+    },
     "61e29eca6ebf4cebf407": {
       "fingerprint": "00964350dfbd3778075cba546f3a1a6eafd2bd7e6e6918df249291755d741e86",
       "source_id": "yokohama_procurement"
@@ -997,10 +997,6 @@
     },
     "c7df71dff7965176ec12": {
       "fingerprint": "1f2add2753a4f764437e999385d658fa0ecdbb0dfe868a5dda3cdc895944bef1",
-      "source_id": "yokohama_procurement"
-    },
-    "b64112d18c01bd955dc1": {
-      "fingerprint": "8aa8762abddfae1c1a72561786cbf4e099c46be3a8e70de9e01e792d47c7b3d9",
       "source_id": "yokohama_procurement"
     },
     "e0833ebb6d40551fc623": {
@@ -3619,6 +3615,10 @@
       "fingerprint": "40801ef5dfd1c2783af84f6a19843e702358d84460f5a2ba061dd41bc2264992",
       "source_id": "kanagawa_pref_news"
     },
+    "f0a89c9df437a4ae10a5": {
+      "fingerprint": "e7095595b7bfa908a7fcdbf0c38d7a3bb88cfb00c66ba91b8505fb138945046c",
+      "source_id": "kanagawa_pref_news"
+    },
     "a566a5abb408cd34c7d0": {
       "fingerprint": "6b30c75fcb7e99e4e86f44bda721d8ea5eeee247d3ecca8a31a9b7aac91efcff",
       "source_id": "kanagawa_pref_news"
@@ -4001,10 +4001,6 @@
     },
     "1a850a4794ced5d5477f": {
       "fingerprint": "e440cdb69685734e0dc9fc76bae29f6d7bf3f71986bd5f6c27625b8a4e379953",
-      "source_id": "kanagawa_pref_news"
-    },
-    "322ea89c801d6d08e613": {
-      "fingerprint": "5b5e6898ab3ed1f2d4b297c130639dff8ef39aa4aefc0491dfc6ffedde2c2e94",
       "source_id": "kanagawa_pref_news"
     },
     "f3fe8663d9497bfb9432": {
@@ -6563,6 +6559,10 @@
       "fingerprint": "71347d116c8745f785618011398271c5f74b442a34a69802bde78dbbcc177d7b",
       "source_id": "miura_business"
     },
+    "dc582557c511af871753": {
+      "fingerprint": "84fe88cae9bbd367ee380ca8c5877450a23451c6914fd090e7078344947aaeb3",
+      "source_id": "zushi_news"
+    },
     "60bc3bcee265445b1090": {
       "fingerprint": "224faf5aba6150291e3a725184474acba274d6b565a59234fa6257ffc9d99b38",
       "source_id": "zushi_news"
@@ -6609,10 +6609,6 @@
     },
     "82200fd43c7b98b7627a": {
       "fingerprint": "decad1e18d3453709037a27d94dc298a35ea7adc828ad45af7f12351fc3872bd",
-      "source_id": "zushi_news"
-    },
-    "dc582557c511af871753": {
-      "fingerprint": "5ab205dacdac52d04558ab6268a5186ef1c33867a9f13b27d985a5b33896b036",
       "source_id": "zushi_news"
     },
     "0c5948d1081d20bc8f0c": {
