@@ -1,20 +1,101 @@
 {
-  "generated_at": "2026-12-06T11:52:02+00:00",
+  "generated_at": "2026-12-06T20:29:36+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261204",
-    "to": "20261206"
+    "from": "20261205",
+    "to": "20261207"
   },
-  "count": 1,
+  "count": 10,
   "items": [
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1010901059918",
-      "name": "株式会社シンシア",
-      "location": "神奈川県横浜市青葉区青葉台１丁目５番４号青葉台サンクスビル３Ｆ",
+      "corporate_number": "1020001025282",
+      "name": "アメリカンターミナルサービス株式会社",
+      "location": "神奈川県横浜市中区本牧ふ頭１番地４３９",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001106801",
+      "name": "株式会社小川はるみ",
+      "location": "神奈川県横浜市青葉区市ケ尾町４３４番地１",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001111553",
+      "name": "株式会社宮田建設",
+      "location": "神奈川県横浜市旭区白根７丁目４番３２－２号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001171432",
+      "name": "ＮＳＫ管理株式会社",
+      "location": "神奈川県横浜市都筑区牛久保１丁目２２番６８号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020002042112",
+      "name": "有限会社共栄堂いづみ書房",
+      "location": "神奈川県横浜市中区桜木町３丁目９平和と労働会館１階",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020002055089",
+      "name": "有限会社フリーライド",
+      "location": "神奈川県横浜市保土ケ谷区仏向町５１４－４",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020002057341",
+      "name": "有限会社湘南冷熱",
+      "location": "神奈川県横浜市戸塚区矢部町５７７番地２",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020003011495",
+      "name": "合同会社キャリッジプロモーションズ",
+      "location": "神奈川県横浜市磯子区洋光台４丁目６番３３号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020005004729",
+      "name": "特定非営利活動法人きずなの会",
+      "location": "神奈川県横浜市港南区大久保１丁目２０番３９号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020005017508",
+      "name": "弁護士法人横浜ＨＡＲＢＯＲ法律事務所",
+      "location": "神奈川県横浜市西区北幸１丁目１１番５号相鉄ＫＳビル９階",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],
