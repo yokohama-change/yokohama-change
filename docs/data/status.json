@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-08T04:22:09+00:00",
+  "generated_at": "2026-12-08T18:21:33+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1875,
-  "changes_this_run": 140,
+  "items_seen": 1870,
+  "changes_this_run": 138,
   "errors": [],
   "state_preserved": false,
-  "public_items": 438,
+  "public_items": 432,
   "public_duplicate_revisions_removed": 4,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-08T04:22:23+00:00",
-  "application_status_candidates": 143,
-  "application_status_open_now": 28,
-  "application_status_fetches": 21,
+  "application_status_checked_at": "2026-12-08T18:21:52+00:00",
+  "application_status_candidates": 140,
+  "application_status_open_now": 29,
+  "application_status_fetches": 28,
   "application_status_errors": [],
   "application_status_warnings": [
-    {
-      "title": "津久井総合事務所公用車賃貸借契約（令和9年3月契約分）に係る条件付一般競争入札の結果について",
-      "warning": "公式ページ404。受付中にはしません"
-    },
     {
       "title": "療育相談業務支援システムサーバー機器等賃貸借（長期継続契約）に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -33,6 +29,14 @@
       "warning": "公式ページ404。受付中にはしません"
     },
     {
+      "title": "令和8年度自治会掲示板作製及び配送業務委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "旧東清掃事業所解体工事PCB廃棄物処理業務委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
       "title": "相模原市役所周辺危険木伐採業務委託に係る条件付き一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
@@ -41,7 +45,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 14,
+  "employment_notices_excluded": 12,
   "support_period_candidates_checked": 2,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -78,14 +82,13 @@
     "神奈川県",
     "茅ヶ崎市",
     "藤沢市",
-    "逗子市",
     "鎌倉市"
   ],
   "open_now_by_region": {
     "神奈川県": 2,
-    "横浜市": 12,
+    "横浜市": 11,
     "川崎市": 0,
-    "相模原市": 9,
+    "相模原市": 11,
     "藤沢市": 1,
     "茅ヶ崎市": 1,
     "横須賀市": 0,
@@ -102,14 +105,14 @@
   },
   "open_now_exact_time": 10,
   "open_now_high_value_exact_time": 7,
-  "preparation_due_now": 20,
-  "preparation_due_now_high_value": 10,
+  "preparation_due_now": 19,
+  "preparation_due_now_high_value": 9,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261206",
-    "to": "20261208"
+    "from": "20261207",
+    "to": "20261209"
   },
-  "gbiz_items_seen": 10,
+  "gbiz_items_seen": 2,
   "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }
