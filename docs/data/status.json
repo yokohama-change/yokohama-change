@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T18:21:33+00:00",
+  "generated_at": "2026-12-09T05:42:07+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1870,
+  "items_seen": 1878,
   "changes_this_run": 138,
   "errors": [],
   "state_preserved": false,
-  "public_items": 432,
-  "public_duplicate_revisions_removed": 4,
+  "public_items": 428,
+  "public_duplicate_revisions_removed": 9,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-08T18:21:52+00:00",
-  "application_status_candidates": 140,
-  "application_status_open_now": 29,
-  "application_status_fetches": 28,
+  "application_status_checked_at": "2026-12-09T05:42:17+00:00",
+  "application_status_candidates": 142,
+  "application_status_open_now": 28,
+  "application_status_fetches": 14,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -45,7 +45,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 12,
+  "employment_notices_excluded": 9,
   "support_period_candidates_checked": 2,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -74,6 +74,7 @@
     "伊勢原市",
     "大磯町",
     "小田原市",
+    "平塚市",
     "座間市",
     "横浜市",
     "横須賀市",
@@ -82,6 +83,7 @@
     "神奈川県",
     "茅ヶ崎市",
     "藤沢市",
+    "逗子市",
     "鎌倉市"
   ],
   "open_now_by_region": {
@@ -99,12 +101,12 @@
     "逗子市": 0,
     "海老名市": 1,
     "伊勢原市": 0,
-    "座間市": 1,
+    "座間市": 0,
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 10,
-  "open_now_high_value_exact_time": 7,
+  "open_now_exact_time": 9,
+  "open_now_high_value_exact_time": 6,
   "preparation_due_now": 19,
   "preparation_due_now_high_value": 9,
   "gbiz_enabled": true,
