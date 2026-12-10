@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-09T20:55:07+00:00",
+  "updated_at": "2026-12-10T09:33:40+00:00",
   "items": {
     "3e661dcc993e867268c9": {
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/green/2026/0714ppagakko.html",
@@ -6707,6 +6707,28 @@
         "result_hit": false,
         "closed_hit": false,
         "participation_dates": [],
+        "generic_dates": []
+      }
+    },
+    "78f2f2ba4bade0468ec3": {
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/isogo/R9kohoisogoproposal.html",
+      "source_updated": "Thu, 10 Dec 2026 03:00:00 GMT",
+      "fetched_at": "2026-12-10T09:33:37+00:00",
+      "facts": {
+        "participation_deadline": "2026-12-24",
+        "participation_deadline_at": "2026-12-24T23:59+09:00",
+        "participation_source": "申込期限",
+        "downstream_dates": [
+          "2027-01-04",
+          "2027-01-12",
+          "2027-01-15",
+          "2027-01-28"
+        ],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [
+          "2026-12-24"
+        ],
         "generic_dates": []
       }
     }

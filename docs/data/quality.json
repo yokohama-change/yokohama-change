@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-09T20:55:11+00:00",
+  "checked_at": "2026-12-10T09:33:43+00:00",
   "health": "warning",
   "health_label": "注意",
   "errors": [],
   "warnings": [
-    "締切確認注意 8件"
+    "締切確認注意 7件"
   ],
   "freshness_minutes": 0,
   "open_now": 27,
@@ -12,12 +12,12 @@
   "source_inventory": {
     "configured_sources": 21,
     "nonempty_sources": 21,
-    "state_items": 1875,
+    "state_items": 1879,
     "zero_item_source_ids": [],
     "orphan_source_ids": []
   },
   "dedupe": {
-    "duplicate_revisions_removed": 5,
+    "duplicate_revisions_removed": 1,
     "duplicate_urls_removed": 0,
     "remaining_duplicate_urls": 0
   },
