@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-10T09:33:35+00:00",
+  "generated_at": "2026-12-11T05:51:16+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1879,
-  "changes_this_run": 181,
+  "items_seen": 1877,
+  "changes_this_run": 204,
   "errors": [],
   "state_preserved": false,
-  "public_items": 435,
-  "public_duplicate_revisions_removed": 1,
+  "public_items": 433,
+  "public_duplicate_revisions_removed": 2,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-10T09:33:40+00:00",
-  "application_status_candidates": 129,
-  "application_status_open_now": 27,
-  "application_status_fetches": 8,
+  "application_status_checked_at": "2026-12-11T05:51:41+00:00",
+  "application_status_candidates": 127,
+  "application_status_open_now": 28,
+  "application_status_fetches": 35,
   "application_status_errors": [],
   "application_status_warnings": [
-    {
-      "title": "令和9年度小規模多機能型居宅介護事業者の公募",
-      "warning": "公式ページ404。受付中にはしません"
-    },
     {
       "title": "令和8年度自治会掲示板作製及び配送業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -37,6 +33,10 @@
       "warning": "公式ページ404。受付中にはしません"
     },
     {
+      "title": "都市計画道路大西大通り線雨水調整池基本設計修正業務委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
       "title": "小田原競輪開催業務等包括委託事業者選定委員会のお知らせ",
       "warning": "公式ページ404。受付中にはしません"
     },
@@ -45,7 +45,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 8,
+  "employment_notices_excluded": 16,
   "support_period_candidates_checked": 2,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -70,7 +70,6 @@
     "二宮町"
   ],
   "regions_seen": [
-    "三浦市",
     "二宮町",
     "伊勢原市",
     "大磯町",
@@ -102,18 +101,18 @@
     "逗子市": 0,
     "海老名市": 1,
     "伊勢原市": 0,
-    "座間市": 0,
+    "座間市": 1,
     "大磯町": 0,
     "二宮町": 1
   },
   "open_now_exact_time": 8,
   "open_now_high_value_exact_time": 5,
-  "preparation_due_now": 17,
-  "preparation_due_now_high_value": 8,
+  "preparation_due_now": 9,
+  "preparation_due_now_high_value": 4,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261208",
-    "to": "20261210"
+    "from": "20261209",
+    "to": "20261211"
   },
   "gbiz_items_seen": 2,
   "gbiz_errors": [],
