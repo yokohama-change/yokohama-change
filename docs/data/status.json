@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-11T23:26:46+00:00",
+  "generated_at": "2026-12-12T14:46:26+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1876,
-  "changes_this_run": 69,
+  "items_seen": 1875,
+  "changes_this_run": 10,
   "errors": [],
   "state_preserved": false,
-  "public_items": 428,
+  "public_items": 427,
   "public_duplicate_revisions_removed": 5,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-11T23:27:00+00:00",
-  "application_status_candidates": 127,
+  "application_status_checked_at": "2026-12-12T14:46:29+00:00",
+  "application_status_candidates": 126,
   "application_status_open_now": 19,
-  "application_status_fetches": 20,
+  "application_status_fetches": 7,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -45,7 +45,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 15,
+  "employment_notices_excluded": 16,
   "support_period_candidates_checked": 2,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
