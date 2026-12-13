@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:46:26+00:00",
+  "generated_at": "2026-12-13T05:57:21+00:00",
   "commercial_50_plus": 11,
   "commercial_70_plus": 4,
   "commercial_85_plus": 4,
@@ -26,7 +26,7 @@
     "資格者のみ進行中": 22,
     "結果掲載済": 1,
     "判定不可": 56,
-    "案件外": 301
+    "案件外": 300
   },
   "scope": "神奈川 β（県＋16市町の公式情報）",
   "coverage_regions": [
@@ -49,10 +49,10 @@
     "二宮町"
   ],
   "by_region": {
-    "神奈川県": 178,
+    "神奈川県": 174,
     "横浜市": 43,
     "川崎市": 1,
-    "相模原市": 101,
+    "相模原市": 105,
     "藤沢市": 12,
     "茅ヶ崎市": 28,
     "横須賀市": 4,
@@ -62,7 +62,7 @@
     "三浦市": 0,
     "逗子市": 3,
     "海老名市": 10,
-    "伊勢原市": 15,
+    "伊勢原市": 14,
     "座間市": 6,
     "大磯町": 2,
     "二宮町": 12
@@ -88,6 +88,6 @@
   },
   "open_now_exact_time": 6,
   "open_now_high_value_exact_time": 3,
-  "preparation_due_now": 9,
-  "preparation_due_now_high_value": 4
+  "preparation_due_now": 10,
+  "preparation_due_now_high_value": 5
 }
