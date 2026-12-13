@@ -1,20 +1,56 @@
 {
-  "generated_at": "2026-12-13T05:57:27+00:00",
+  "generated_at": "2026-12-13T21:31:36+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261211",
-    "to": "20261213"
+    "from": "20261212",
+    "to": "20261214"
   },
-  "count": 1,
+  "count": 5,
   "items": [
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1010001243934",
-      "name": "株式会社ＭＯＲＩＢＩＴＯ",
-      "location": "神奈川県横浜市中区富士見町一丁目２号セントラルガーデン７０３",
+      "corporate_number": "1020001050850",
+      "name": "株式会社誠測量設計",
+      "location": "神奈川県横浜市泉区和泉中央北２丁目２０番４８号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001086110",
+      "name": "株式会社テイクワン",
+      "location": "神奈川県横浜市鶴見区豊岡町１４番２７号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001171548",
+      "name": "ＫＯＮＲＡＤ　Ａｓｉａ株式会社",
+      "location": "神奈川県横浜市港北区新横浜２丁目３番１２号新横浜スクエアビル１４Ｆ",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020003020570",
+      "name": "株式会社ゴールドマウント",
+      "location": "神奈川県横浜市金沢区並木３丁目６番６－１０２号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020005017516",
+      "name": "医療法人社団Ａｏ",
+      "location": "神奈川県横浜市港北区綱島西２丁目１２番５号ＡＩＬＥＲＯＰＥ２０１",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],

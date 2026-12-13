@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-13T05:57:21+00:00",
+  "generated_at": "2026-12-13T21:31:26+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1869,
-  "changes_this_run": 8,
+  "items_seen": 1861,
+  "changes_this_run": 43,
   "errors": [],
   "state_preserved": false,
-  "public_items": 426,
-  "public_duplicate_revisions_removed": 6,
+  "public_items": 429,
+  "public_duplicate_revisions_removed": 5,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-13T05:57:24+00:00",
+  "application_status_checked_at": "2026-12-13T21:31:33+00:00",
   "application_status_candidates": 126,
   "application_status_open_now": 19,
-  "application_status_fetches": 7,
+  "application_status_fetches": 13,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -107,14 +107,14 @@
   },
   "open_now_exact_time": 6,
   "open_now_high_value_exact_time": 3,
-  "preparation_due_now": 10,
+  "preparation_due_now": 9,
   "preparation_due_now_high_value": 5,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261211",
-    "to": "20261213"
+    "from": "20261212",
+    "to": "20261214"
   },
-  "gbiz_items_seen": 1,
+  "gbiz_items_seen": 5,
   "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }
