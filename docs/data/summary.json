@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-13T21:31:26+00:00",
-  "commercial_50_plus": 9,
-  "commercial_70_plus": 2,
-  "commercial_85_plus": 2,
+  "generated_at": "2026-12-14T14:00:21+00:00",
+  "commercial_50_plus": 13,
+  "commercial_70_plus": 6,
+  "commercial_85_plus": 5,
   "by_buyer_segment": {
+    "士業・補助金支援": 8,
+    "入札・公共調達": 7,
     "不動産・建設": 4,
-    "士業・補助金支援": 4,
-    "入札・公共調達": 3,
-    "地域メディア": 3,
-    "法人営業": 2
+    "地域メディア": 4,
+    "法人営業": 3
   },
   "by_opportunity_type": {
-    "受注機会": 3,
+    "受注機会": 7,
     "資金・支援": 2,
     "開発・不動産": 2,
     "営業シグナル": 1,
     "地域影響": 1
   },
   "status_engine_version": 3,
-  "open_now": 19,
-  "open_now_commercial_70_plus": 7,
+  "open_now": 22,
+  "open_now_commercial_70_plus": 10,
   "application_status_counts": {
-    "受付中": 19,
-    "参加締切済": 28,
-    "資格者のみ進行中": 22,
+    "受付中": 22,
+    "参加締切済": 24,
+    "資格者のみ進行中": 23,
     "結果掲載済": 1,
-    "判定不可": 56,
-    "案件外": 303
+    "判定不可": 55,
+    "案件外": 302
   },
   "scope": "神奈川 β（県＋16市町の公式情報）",
   "coverage_regions": [
@@ -49,27 +49,27 @@
     "二宮町"
   ],
   "by_region": {
-    "神奈川県": 165,
-    "横浜市": 42,
+    "神奈川県": 175,
+    "横浜市": 45,
     "川崎市": 1,
-    "相模原市": 121,
-    "藤沢市": 13,
-    "茅ヶ崎市": 27,
-    "横須賀市": 4,
-    "鎌倉市": 3,
-    "平塚市": 0,
-    "小田原市": 8,
+    "相模原市": 86,
+    "藤沢市": 20,
+    "茅ヶ崎市": 35,
+    "横須賀市": 5,
+    "鎌倉市": 4,
+    "平塚市": 1,
+    "小田原市": 9,
     "三浦市": 0,
-    "逗子市": 1,
+    "逗子市": 2,
     "海老名市": 10,
-    "伊勢原市": 14,
-    "座間市": 6,
-    "大磯町": 3,
-    "二宮町": 11
+    "伊勢原市": 13,
+    "座間市": 7,
+    "大磯町": 6,
+    "二宮町": 8
   },
   "open_now_by_region": {
     "神奈川県": 2,
-    "横浜市": 7,
+    "横浜市": 10,
     "川崎市": 0,
     "相模原市": 5,
     "藤沢市": 1,
@@ -86,8 +86,8 @@
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 6,
-  "open_now_high_value_exact_time": 3,
-  "preparation_due_now": 9,
-  "preparation_due_now_high_value": 5
+  "open_now_exact_time": 8,
+  "open_now_high_value_exact_time": 5,
+  "preparation_due_now": 12,
+  "preparation_due_now_high_value": 8
 }
