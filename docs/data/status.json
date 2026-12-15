@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-14T14:00:21+00:00",
+  "generated_at": "2026-12-15T11:59:55+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1868,
-  "changes_this_run": 165,
+  "items_seen": 1871,
+  "changes_this_run": 292,
   "errors": [],
   "state_preserved": false,
   "public_items": 427,
-  "public_duplicate_revisions_removed": 3,
+  "public_duplicate_revisions_removed": 0,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-14T14:00:34+00:00",
-  "application_status_candidates": 125,
-  "application_status_open_now": 22,
-  "application_status_fetches": 18,
+  "application_status_checked_at": "2026-12-15T12:00:11+00:00",
+  "application_status_candidates": 120,
+  "application_status_open_now": 21,
+  "application_status_fetches": 23,
   "application_status_errors": [],
   "application_status_warnings": [
-    {
-      "title": "本庁舎受変電設備検査業務委託に係る条件付き一般競争入札の実施について",
-      "warning": "公式ページ404。受付中にはしません"
-    },
     {
       "title": "都市計画道路大西大通り線雨水調整池基本設計修正業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -33,7 +29,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 14,
+  "employment_notices_excluded": 10,
   "support_period_candidates_checked": 2,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -60,7 +56,6 @@
   "regions_seen": [
     "二宮町",
     "伊勢原市",
-    "大磯町",
     "小田原市",
     "川崎市",
     "平塚市",
@@ -72,14 +67,13 @@
     "神奈川県",
     "茅ヶ崎市",
     "藤沢市",
-    "逗子市",
     "鎌倉市"
   ],
   "open_now_by_region": {
-    "神奈川県": 2,
-    "横浜市": 10,
+    "神奈川県": 1,
+    "横浜市": 11,
     "川崎市": 0,
-    "相模原市": 5,
+    "相模原市": 4,
     "藤沢市": 1,
     "茅ヶ崎市": 1,
     "横須賀市": 0,
@@ -94,16 +88,16 @@
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 8,
-  "open_now_high_value_exact_time": 5,
-  "preparation_due_now": 12,
-  "preparation_due_now_high_value": 8,
+  "open_now_exact_time": 9,
+  "open_now_high_value_exact_time": 6,
+  "preparation_due_now": 13,
+  "preparation_due_now_high_value": 9,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261212",
-    "to": "20261214"
+    "from": "20261213",
+    "to": "20261215"
   },
-  "gbiz_items_seen": 5,
+  "gbiz_items_seen": 11,
   "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }

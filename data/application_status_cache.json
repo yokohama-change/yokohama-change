@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-14T14:00:34+00:00",
+  "updated_at": "2026-12-15T12:00:11+00:00",
   "items": {
     "3e661dcc993e867268c9": {
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/green/2026/0714ppagakko.html",
@@ -911,7 +911,7 @@
     "0cc2ada12233d51fe608": {
       "url": "https://www.city.sagamihara.kanagawa.jp/shisei/1026766/seido/1026770/1026024/1035934.html",
       "source_updated": "Mon, 30 Nov 2026 11:50:01 +0900",
-      "fetched_at": "2026-12-08T04:22:21+00:00",
+      "fetched_at": "2026-12-15T12:00:04+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -926,7 +926,7 @@
     "ca3a3fcf485ee0a56bcb": {
       "url": "https://www.city.sagamihara.kanagawa.jp/shisei/1026766/seido/1026770/1026024/1035933.html",
       "source_updated": "Mon, 30 Nov 2026 11:50:10 +0900",
-      "fetched_at": "2026-12-08T04:22:22+00:00",
+      "fetched_at": "2026-12-15T12:00:04+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -2234,7 +2234,7 @@
     "83d7b39073495f96934b": {
       "url": "https://www.pref.kanagawa.jp/docs/nf5/cnt/f531594/p858387.html",
       "source_updated": "2026-12-08T00:00:00+09:00",
-      "fetched_at": "2026-12-08T04:22:15+00:00",
+      "fetched_at": "2026-12-15T12:00:10+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -3669,7 +3669,7 @@
     "4208b78ee479b1c018be": {
       "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/keiyaku/1026668/1029388/1003476.html",
       "source_updated": "Tue, 01 Dec 2026 00:05:03 +0900",
-      "fetched_at": "2026-12-08T04:22:22+00:00",
+      "fetched_at": "2026-12-15T12:00:05+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -4597,26 +4597,16 @@
     },
     "6219c5adbccf10b97059": {
       "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036566.html",
-      "source_updated": "Fri, 04 Dec 2026 00:05:03 +0900",
-      "fetched_at": "2026-12-11T05:51:34+00:00",
+      "source_updated": "Tue, 15 Dec 2026 00:05:03 +0900",
+      "fetched_at": "2026-12-15T11:59:58+00:00",
       "facts": {
-        "participation_deadline": "2026-11-20",
-        "participation_deadline_at": "2026-11-20T17:00+09:00",
-        "participation_source": "参加申込",
-        "downstream_dates": [
-          "2026-11-10",
-          "2026-11-20",
-          "2026-11-25",
-          "2026-11-26",
-          "2026-12-03",
-          "2026-12-08",
-          "2026-12-15"
-        ],
+        "participation_deadline": "",
+        "participation_deadline_at": "",
+        "participation_source": "",
+        "downstream_dates": [],
         "result_hit": false,
         "closed_hit": false,
-        "participation_dates": [
-          "2026-11-20"
-        ],
+        "participation_dates": [],
         "generic_dates": []
       }
     },
@@ -5946,7 +5936,7 @@
     "040e871bfb1f9a68d716": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/seisaku/r9citypromo.html",
       "source_updated": "Mon, 30 Nov 2026 07:00:00 GMT",
-      "fetched_at": "2026-12-08T04:22:20+00:00",
+      "fetched_at": "2026-12-15T12:00:02+00:00",
       "facts": {
         "participation_deadline": "2026-12-11",
         "participation_deadline_at": "2026-12-11T23:59+09:00",
@@ -5987,7 +5977,7 @@
     "7a47dc91d6d22dbdc298": {
       "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036665.html",
       "source_updated": "Mon, 07 Dec 2026 17:36:03 +0900",
-      "fetched_at": "2026-12-08T04:22:13+00:00",
+      "fetched_at": "2026-12-15T12:00:03+00:00",
       "facts": {
         "participation_deadline": "2026-12-09",
         "participation_deadline_at": "2026-12-09T23:59+09:00",
@@ -6004,7 +5994,7 @@
     "c075894505797e1b5d58": {
       "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036672.html",
       "source_updated": "Tue, 01 Dec 2026 00:05:03 +0900",
-      "fetched_at": "2026-12-08T04:22:21+00:00",
+      "fetched_at": "2026-12-15T12:00:03+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6019,7 +6009,7 @@
     "f73d3404b2c052d14dd8": {
       "url": "https://www.city.sagamihara.kanagawa.jp/kosodate/kenko/1026630/1007567/1007579/1035099.html",
       "source_updated": "Tue, 01 Dec 2026 00:05:03 +0900",
-      "fetched_at": "2026-12-08T04:22:23+00:00",
+      "fetched_at": "2026-12-15T12:00:05+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6458,7 +6448,7 @@
     "8be14c5477ef4bb82e7e": {
       "url": "https://www.town.ninomiya.kanagawa.jp/0000003583.html",
       "source_updated": "Mon, 07 Dec 2026 12:00:00 +0900",
-      "fetched_at": "2026-12-08T04:22:14+00:00",
+      "fetched_at": "2026-12-15T12:00:06+00:00",
       "facts": {
         "participation_deadline": "2027-01-29",
         "participation_deadline_at": "2027-01-29T23:59+09:00",
@@ -6520,7 +6510,7 @@
     "3d593b95c8bd1eb96342": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/gesui/geten27yokohama.html",
       "source_updated": "Tue, 08 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-08T04:22:11+00:00",
+      "fetched_at": "2026-12-15T12:00:07+00:00",
       "facts": {
         "participation_deadline": "2026-12-18",
         "participation_deadline_at": "2026-12-18T17:00+09:00",
@@ -6543,7 +6533,7 @@
     "98a5797e94f9c6361322": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/byoin/ymchkohoitaku.html",
       "source_updated": "Tue, 08 Dec 2026 04:00:00 GMT",
-      "fetched_at": "2026-12-08T04:22:12+00:00",
+      "fetched_at": "2026-12-15T12:00:08+00:00",
       "facts": {
         "participation_deadline": "2026-12-23",
         "participation_deadline_at": "2026-12-23T17:00+09:00",
@@ -6570,7 +6560,7 @@
     "e0d51b14217982a7ea1f": {
       "url": "https://www.pref.kanagawa.jp/docs/tz5/setsuei.html",
       "source_updated": "2026-12-08T00:00:00+09:00",
-      "fetched_at": "2026-12-08T04:22:12+00:00",
+      "fetched_at": "2026-12-15T12:00:09+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6590,7 +6580,7 @@
     "f06d7c6d1c62558da86c": {
       "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036739.html",
       "source_updated": "Tue, 08 Dec 2026 00:05:03 +0900",
-      "fetched_at": "2026-12-08T04:22:14+00:00",
+      "fetched_at": "2026-12-15T12:00:09+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6605,7 +6595,7 @@
     "3a127903d4cdb314769b": {
       "url": "https://www.pref.kanagawa.jp/docs/yi4/bunka/gaibu/r7gaibu.html",
       "source_updated": "2026-12-08T00:00:00+09:00",
-      "fetched_at": "2026-12-08T04:22:17+00:00",
+      "fetched_at": "2026-12-15T12:00:11+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6866,6 +6856,99 @@
         "participation_dates": [
           "2027-01-06"
         ],
+        "generic_dates": []
+      }
+    },
+    "3007c15bb80827134654": {
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/keizai/kikaku-gekouhou.html",
+      "source_updated": "Tue, 15 Dec 2026 04:00:00 GMT",
+      "fetched_at": "2026-12-15T11:59:56+00:00",
+      "facts": {
+        "participation_deadline": "2026-12-22",
+        "participation_deadline_at": "2026-12-22T15:00+09:00",
+        "participation_source": "申込期限+申込欄:提出期間",
+        "downstream_dates": [
+          "2026-12-22",
+          "2026-12-28",
+          "2027-01-12",
+          "2027-01-18"
+        ],
+        "result_hit": true,
+        "closed_hit": true,
+        "participation_dates": [
+          "2026-12-22"
+        ],
+        "generic_dates": []
+      }
+    },
+    "ec8f2c096c9602aa635b": {
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/green/desk.html",
+      "source_updated": "Tue, 15 Dec 2026 10:00:00 GMT",
+      "fetched_at": "2026-12-15T11:59:57+00:00",
+      "facts": {
+        "participation_deadline": "2026-12-21",
+        "participation_deadline_at": "2026-12-21T17:00+09:00",
+        "participation_source": "申込期限+申込欄:提出期間",
+        "downstream_dates": [
+          "2026-12-23",
+          "2027-01-05",
+          "2027-01-07",
+          "2027-01-18"
+        ],
+        "result_hit": true,
+        "closed_hit": false,
+        "participation_dates": [
+          "2026-12-21"
+        ],
+        "generic_dates": []
+      }
+    },
+    "60bc8c6d9582660d04aa": {
+      "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036800.html",
+      "source_updated": "Tue, 15 Dec 2026 00:05:03 +0900",
+      "fetched_at": "2026-12-15T11:59:58+00:00",
+      "facts": {
+        "participation_deadline": "",
+        "participation_deadline_at": "",
+        "participation_source": "",
+        "downstream_dates": [
+          "2026-12-23",
+          "2027-01-07",
+          "2027-01-08"
+        ],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [],
+        "generic_dates": []
+      }
+    },
+    "e98f245d5bbce0f5e12c": {
+      "url": "https://www.city.isehara.kanagawa.jp/docs/2026120700017/",
+      "source_updated": "Tue, 15 Dec 2026 08:30:00 +0900",
+      "fetched_at": "2026-12-15T11:59:59+00:00",
+      "facts": {
+        "participation_deadline": "",
+        "participation_deadline_at": "",
+        "participation_source": "",
+        "downstream_dates": [],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [],
+        "generic_dates": []
+      }
+    },
+    "1f0480e7f6799d199e68": {
+      "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036801.html",
+      "source_updated": "Tue, 15 Dec 2026 00:05:03 +0900",
+      "fetched_at": "2026-12-15T12:00:00+00:00",
+      "facts": {
+        "participation_deadline": "",
+        "participation_deadline_at": "",
+        "participation_source": "",
+        "downstream_dates": [],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [],
         "generic_dates": []
       }
     }
