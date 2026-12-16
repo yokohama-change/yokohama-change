@@ -1,20 +1,29 @@
 {
-  "generated_at": "2026-12-16T05:56:59+00:00",
+  "generated_at": "2026-12-16T17:13:01+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261214",
-    "to": "20261216"
+    "from": "20261215",
+    "to": "20261217"
   },
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1010902013188",
-      "name": "アンドプラス会計事務所有限会社",
-      "location": "神奈川県横浜市港北区日吉本町１丁目２番２号慶月堂ビル３階",
+      "corporate_number": "1010401188564",
+      "name": "株式会社ＰＴＥホールディングス（閉鎖）",
+      "location": "神奈川県横浜市西区南幸２丁目１５番２０号ＹＢＳ南幸ビル５階",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1010601042934",
+      "name": "株式会社Ｈｙｎｄ",
+      "location": "神奈川県横浜市港北区日吉本町５丁目６番７号",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],
