@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T05:50:14+00:00",
-  "count": 21,
-  "high_value_count": 11,
+  "generated_at": "2026-12-17T13:00:12+00:00",
+  "count": 22,
+  "high_value_count": 12,
   "items": [
     {
       "id": "85b2cd6378fb3c01f0a6",
@@ -344,6 +344,37 @@
       "deadline_time_exact": true,
       "preparation_days": 10,
       "preparation_start_date": "2026-12-27",
+      "preparation_status": "準備開始前",
+      "preparation_note": "YOKOHAMA CHANGE独自の準備目安です。公式期限・応募要件ではありません。"
+    },
+    {
+      "id": "b6dc4c509e888f30d8b7",
+      "title": "令和8年度伊勢原市アイスクリーム類自動販売機設置事業者募集・一般競争入札のご案内",
+      "url": "https://www.city.isehara.kanagawa.jp/docs/2026121700139/",
+      "source_name": "伊勢原市 新着情報",
+      "category": "入札・調達",
+      "opportunity_type": "受注機会",
+      "buyer_segments": [
+        "法人営業",
+        "入札・公共調達"
+      ],
+      "commercial_score": 77,
+      "urgency": 46,
+      "importance": 68,
+      "application_status": "受付中",
+      "participation_deadline": "2027-02-05",
+      "participation_deadline_at": "2027-02-05T10:00+09:00",
+      "days_left": 50,
+      "deadline_label": "残り50日",
+      "priority_tier": "高優先",
+      "status_confidence": "high",
+      "status_reason": "明示された新規参加期限（参加申込）を確認",
+      "detected_at": "2026-12-17T13:00:12+00:00",
+      "source_updated": "Thu, 17 Dec 2026 17:12:00 +0900",
+      "region": "伊勢原市",
+      "deadline_time_exact": true,
+      "preparation_days": 10,
+      "preparation_start_date": "2027-01-26",
       "preparation_status": "準備開始前",
       "preparation_note": "YOKOHAMA CHANGE独自の準備目安です。公式期限・応募要件ではありません。"
     },
