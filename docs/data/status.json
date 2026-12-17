@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T00:03:22+00:00",
+  "generated_at": "2026-12-17T05:50:14+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1879,
-  "changes_this_run": 12,
+  "items_seen": 1884,
+  "changes_this_run": 131,
   "errors": [],
   "state_preserved": false,
-  "public_items": 433,
-  "public_duplicate_revisions_removed": 5,
+  "public_items": 431,
+  "public_duplicate_revisions_removed": 4,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-17T00:03:40+00:00",
-  "application_status_candidates": 124,
-  "application_status_open_now": 22,
-  "application_status_fetches": 22,
+  "application_status_checked_at": "2026-12-17T05:50:17+00:00",
+  "application_status_candidates": 121,
+  "application_status_open_now": 21,
+  "application_status_fetches": 6,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -41,7 +41,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 11,
+  "employment_notices_excluded": 12,
   "support_period_candidates_checked": 2,
   "support_period_open_enriched": 1,
   "support_period_errors": [],
@@ -68,6 +68,7 @@
   "regions_seen": [
     "二宮町",
     "伊勢原市",
+    "大磯町",
     "小田原市",
     "平塚市",
     "座間市",
@@ -86,7 +87,7 @@
     "横浜市": 10,
     "川崎市": 0,
     "相模原市": 6,
-    "藤沢市": 1,
+    "藤沢市": 0,
     "茅ヶ崎市": 0,
     "横須賀市": 0,
     "鎌倉市": 0,
@@ -100,9 +101,9 @@
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 8,
+  "open_now_exact_time": 7,
   "open_now_high_value_exact_time": 6,
-  "preparation_due_now": 13,
+  "preparation_due_now": 12,
   "preparation_due_now_high_value": 9,
   "gbiz_enabled": true,
   "gbiz_period": {
