@@ -1,23 +1,35 @@
 {
-  "generated_at": "2026-12-16T17:12:52+00:00",
+  "generated_at": "2026-12-17T00:03:22+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1878,
-  "changes_this_run": 106,
+  "items_seen": 1879,
+  "changes_this_run": 12,
   "errors": [],
   "state_preserved": false,
   "public_items": 433,
   "public_duplicate_revisions_removed": 5,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-16T17:12:59+00:00",
+  "application_status_checked_at": "2026-12-17T00:03:40+00:00",
   "application_status_candidates": 124,
   "application_status_open_now": 22,
-  "application_status_fetches": 9,
+  "application_status_fetches": 22,
   "application_status_errors": [],
   "application_status_warnings": [
     {
       "title": "一般競争入札のお知らせ（公告期間11月24日～11月30日）",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "市立上溝中学校・市立大野北中学校プール修繕に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "市立旭中学校・市立大野南中学校プール修繕に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "市立清新中学校プール修繕に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
     {
