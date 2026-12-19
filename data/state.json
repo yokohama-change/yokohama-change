@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "updated_at": "2026-12-19T05:08:54+00:00",
+  "updated_at": "2026-12-19T12:01:47+00:00",
   "items": {
     "3addb433001261d91949": {
       "fingerprint": "e187f3dd69110fc7f7236ada81fa8859e8257d4409587ea7e3b159881cdb5129",
@@ -3667,6 +3667,10 @@
       "fingerprint": "ffaef1f8f6f9a38da7fca4aa718e7c4f9bd04ffdf3f7c500659fb0b84ed9a988",
       "source_id": "kanagawa_pref_news"
     },
+    "c39a1ec5ffcbd579317a": {
+      "fingerprint": "b20745e7cae4c99e69f716fede93e69e3d6251940e86c45cd5ab7ac0a7bbda35",
+      "source_id": "kanagawa_pref_news"
+    },
     "147e9785971e9834d5a2": {
       "fingerprint": "3ad6638beb84f3f38d9c4eff8ef638df669e1447cd0b4576eb136c03fee87185",
       "source_id": "kanagawa_pref_news"
@@ -4053,10 +4057,6 @@
     },
     "b415f1a4f538102caa76": {
       "fingerprint": "732abf9aadf81b34451368911d514c106be935f89dacbcd5e89a66e1011b57ff",
-      "source_id": "kanagawa_pref_news"
-    },
-    "54f7d8a17f9c01ff9cb5": {
-      "fingerprint": "9aa6684bc81f00f742e2f0a83bfa58271f2001b046bb7b5316a7d9a1b125f33a",
       "source_id": "kanagawa_pref_news"
     },
     "cda4ed7ae5dcc4858d97": {
@@ -5195,6 +5195,10 @@
       "fingerprint": "974fe4c05f3b971202bcfb650b6406e1b490f5ad24ab8f207ebbf007216d4326",
       "source_id": "sagamihara_news"
     },
+    "a655220601feee355620": {
+      "fingerprint": "ce5e48d749c55a1e3011d5d78439baf51eed153c07ae9938c068fba452fba71f",
+      "source_id": "fujisawa_news"
+    },
     "d39fc029a5de38afcbda": {
       "fingerprint": "a654962386473c50d1a76fcfe4c6b59d2201b6e6020dc956acb8e75cbd144f7f",
       "source_id": "fujisawa_news"
@@ -5231,9 +5235,17 @@
       "fingerprint": "a355f22e6a062aa903a6e641465cd3ede260745e171a7bcd5ac28625f8bdd291",
       "source_id": "fujisawa_news"
     },
-    "3813ff2c1a6ee60462fd": {
-      "fingerprint": "ecab28d79da507642fab4a36d0b7daadb936600915fa441c74d32669bccd0d86",
-      "source_id": "fujisawa_news"
+    "c0bceb58cacbff8aa1bb": {
+      "fingerprint": "bc725dffa1cf920066543488370f9ad378256723e215f023f79c534520d1a5d7",
+      "source_id": "chigasaki_news"
+    },
+    "cd6135fc70b4020f68d6": {
+      "fingerprint": "8f255f63174eb7fc51feca0821e7b8398fcb99a94adc33300a0962cadf591232",
+      "source_id": "chigasaki_news"
+    },
+    "3c2bf21035265a09d01d": {
+      "fingerprint": "54cb71f8fb6a284d096b5f8c644014e313b89ff3fae62e57e8eb0912238849b5",
+      "source_id": "chigasaki_news"
     },
     "5527252d6db6f9dbd736": {
       "fingerprint": "63a87efdc3a9061c7fc24ae3b750a927e7bbc5555f919a39a35a0b4af9d81233",
@@ -5593,10 +5605,6 @@
     },
     "4be4c2deb44ebfba7b1f": {
       "fingerprint": "bdf7111513add12b9767177c9504bdef27ed69b227057d33c8cdee9390d1833f",
-      "source_id": "chigasaki_news"
-    },
-    "c0bceb58cacbff8aa1bb": {
-      "fingerprint": "6582f7a7d3582481a77c51d1d375f1b977efb85159d1c866c129f654631b1764",
       "source_id": "chigasaki_news"
     },
     "132f08bf4a3adfd724b1": {
@@ -6245,14 +6253,6 @@
     },
     "b5e3ee7b38621bade55f": {
       "fingerprint": "57d37fe059c1e1710857684c347a26d1e6903a7b3a37129bd21bd1650459b54f",
-      "source_id": "chigasaki_news"
-    },
-    "4e1e359208bb0ce22f9e": {
-      "fingerprint": "2021ec4d0519d81f28b8984f6127863add2171745df9a48d182c29928f90153c",
-      "source_id": "chigasaki_news"
-    },
-    "7a238bbf9faf2ae807f0": {
-      "fingerprint": "db0f02454480dd1679cd3c4e281e8ab254e563ee9e4fea9ac82bb58e9842f824",
       "source_id": "chigasaki_news"
     },
     "6157a2ef02fc36c815d2": {
@@ -7023,6 +7023,10 @@
       "fingerprint": "9f3827cae4c72d3d27b9430fce87c1e9898309e7ee90ad1d611ee6616b3304b3",
       "source_id": "ebina_news"
     },
+    "27feabc4b4c43fbae236": {
+      "fingerprint": "9c05c304ceea653a9ff0d49cd6fee61fb8dd31c5b958d7730d98aff300c66e12",
+      "source_id": "isehara_news"
+    },
     "2763eefdd1a65d40f014": {
       "fingerprint": "41a0cac8f6f061e1f125415934bdf9bd7a729bf84300e109e36c48a9a91f1045",
       "source_id": "isehara_news"
@@ -7057,10 +7061,6 @@
     },
     "cd1ac0d3cc9310d27b37": {
       "fingerprint": "146257370cf83d0c4ace06a5f95f124624451d60c4af4d78be0fa4021de75db3",
-      "source_id": "isehara_news"
-    },
-    "30bdd07068243e3e2029": {
-      "fingerprint": "0c907846de26a9a3460113bedd1260480751c19187a24cc397766451496517ea",
       "source_id": "isehara_news"
     },
     "7af13af3c7bbff7c6098": {
