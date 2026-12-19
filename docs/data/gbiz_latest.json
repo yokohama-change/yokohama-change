@@ -1,32 +1,13 @@
 {
-  "generated_at": "2026-12-19T12:01:53+00:00",
+  "generated_at": "2026-12-19T17:01:54+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261217",
-    "to": "20261219"
+    "from": "20261218",
+    "to": "20261220"
   },
-  "count": 2,
-  "items": [
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1010401188564",
-      "name": "株式会社ＰＴＥホールディングス（閉鎖）",
-      "location": "神奈川県横浜市西区南幸２丁目１５番２０号ＹＢＳ南幸ビル５階",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1010601042934",
-      "name": "株式会社Ｈｙｎｄ",
-      "location": "神奈川県横浜市港北区日吉本町５丁目６番７号",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    }
-  ],
+  "count": 0,
+  "items": [],
   "errors": [],
   "endpoint_mode": "v2-period-corporate-update-only",
   "note": "法人情報の更新シグナルです。現在募集中の調達・補助金ではありません。",

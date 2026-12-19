@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "updated_at": "2026-12-19T12:01:47+00:00",
+  "updated_at": "2026-12-19T17:01:48+00:00",
   "items": {
     "3addb433001261d91949": {
       "fingerprint": "e187f3dd69110fc7f7236ada81fa8859e8257d4409587ea7e3b159881cdb5129",
@@ -1075,6 +1075,10 @@
       "fingerprint": "e34072231735ae76db2213174693e59b55f2a1addd17d0042dd333b3e496d35a",
       "source_id": "yokohama_business_sector"
     },
+    "41fa6953958d66e09dde": {
+      "fingerprint": "568f6e8f50e955147b8456606ce16c97635b41a3f8ad897c1ba666d6bf730230",
+      "source_id": "yokohama_open_data"
+    },
     "4b62db238647678b19a6": {
       "fingerprint": "9ece453513ae51fb2cd3afc6e74ae9ba8e1c7c0a974fdb6aeea5e73af4d54d5b",
       "source_id": "yokohama_open_data"
@@ -1197,10 +1201,6 @@
     },
     "5cf84a94fbb10f3df827": {
       "fingerprint": "92abe492740ce712ffbdafd835da20d63336ebb95524b33ca7f414f7df0b7145",
-      "source_id": "yokohama_open_data"
-    },
-    "41fa6953958d66e09dde": {
-      "fingerprint": "df1e8d0bce10d4d29f2c892431c0d61f93328a89ece5ba4c34082565d294ddb7",
       "source_id": "yokohama_open_data"
     },
     "da377ca56d628e79749a": {
@@ -6723,14 +6723,6 @@
       "fingerprint": "6ca964cdabd58cc25188428c97cd5ff49ea3e757cba08b70f836debeea45f2af",
       "source_id": "zushi_news"
     },
-    "3024bfa534a0dd756458": {
-      "fingerprint": "7cd3222310575194979df8f371fe26c509dbc6772b98b9176c7a231cabb2acad",
-      "source_id": "zushi_news"
-    },
-    "7eb49709137f2bdaaafb": {
-      "fingerprint": "e7ceda6169813264ef265f0955c7d5769d758c06758a86dc028907d1de11d28a",
-      "source_id": "zushi_news"
-    },
     "4663e6da1095147d18e7": {
       "fingerprint": "192e19a99d0533e6f91b73a01b7468c0c0314e28be8104cb71edfe381ecaecf7",
       "source_id": "ebina_news"
@@ -7385,22 +7377,6 @@
     },
     "c5eb654503359f17e741": {
       "fingerprint": "995772934002a49e0aa446ae0c6b50871e5fb82d2a45efe9684e7923ad804ea7",
-      "source_id": "zama_news"
-    },
-    "4a89945607097162afba": {
-      "fingerprint": "e3be0d10e8beea720806d3a8f609bb37dd465f40d41f183d767c7ee47780c30e",
-      "source_id": "zama_news"
-    },
-    "d5445099de66b2bd58a5": {
-      "fingerprint": "c99198c55c68d3b5ad27cc1521a4e007fe5b32ace59ebbf3e9dd8a8cd578a2ea",
-      "source_id": "zama_news"
-    },
-    "42531dc6bfd9323f0bca": {
-      "fingerprint": "e07cb055876a440ba909078a7f88c517b91663d1cdd6bd7482e7be89a0b31d75",
-      "source_id": "zama_news"
-    },
-    "679a24a2cfeefea12f02": {
-      "fingerprint": "e654e03b651f1ae13c27ab3a6c9040229b5cab482d0d1a05da78dc0db95b6f48",
       "source_id": "zama_news"
     },
     "d26a81507da5492ac11d": {
