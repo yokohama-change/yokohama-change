@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T12:12:22+00:00",
+  "generated_at": "2026-12-20T17:19:40+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1894,
-  "changes_this_run": 7,
+  "items_seen": 1886,
+  "changes_this_run": 58,
   "errors": [],
   "state_preserved": false,
-  "public_items": 429,
-  "public_duplicate_revisions_removed": 10,
+  "public_items": 433,
+  "public_duplicate_revisions_removed": 6,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-20T12:12:26+00:00",
+  "application_status_checked_at": "2026-12-20T17:19:44+00:00",
   "application_status_candidates": 136,
   "application_status_open_now": 23,
   "application_status_fetches": 6,
@@ -66,7 +66,6 @@
     "二宮町"
   ],
   "regions_seen": [
-    "三浦市",
     "二宮町",
     "伊勢原市",
     "大磯町",
@@ -104,14 +103,14 @@
   },
   "open_now_exact_time": 7,
   "open_now_high_value_exact_time": 6,
-  "preparation_due_now": 9,
-  "preparation_due_now_high_value": 7,
+  "preparation_due_now": 7,
+  "preparation_due_now_high_value": 6,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261218",
-    "to": "20261220"
+    "from": "20261219",
+    "to": "20261221"
   },
-  "gbiz_items_seen": 0,
+  "gbiz_items_seen": 10,
   "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }
