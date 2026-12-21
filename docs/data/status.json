@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T15:15:04+00:00",
+  "generated_at": "2026-12-21T22:38:59+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1893,
-  "changes_this_run": 39,
+  "items_seen": 1896,
+  "changes_this_run": 35,
   "errors": [],
   "state_preserved": false,
   "public_items": 444,
   "public_duplicate_revisions_removed": 6,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-21T15:15:12+00:00",
-  "application_status_candidates": 129,
+  "application_status_checked_at": "2026-12-21T22:39:02+00:00",
+  "application_status_candidates": 131,
   "application_status_open_now": 21,
-  "application_status_fetches": 19,
+  "application_status_fetches": 6,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -33,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 17,
+  "employment_notices_excluded": 16,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -104,12 +104,7 @@
     "from": "20261220",
     "to": "20261222"
   },
-  "gbiz_items_seen": 10,
-  "gbiz_errors": [
-    {
-      "source": "法人情報更新",
-      "error": "HTTPError: HTTP Error 404: "
-    }
-  ],
+  "gbiz_items_seen": 5,
+  "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }
