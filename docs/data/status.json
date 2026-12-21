@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T05:37:44+00:00",
+  "generated_at": "2026-12-21T15:15:04+00:00",
   "sources_total": 21,
   "sources_ok": 21,
   "items_seen": 1893,
-  "changes_this_run": 147,
+  "changes_this_run": 39,
   "errors": [],
   "state_preserved": false,
-  "public_items": 442,
-  "public_duplicate_revisions_removed": 8,
+  "public_items": 444,
+  "public_duplicate_revisions_removed": 6,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-21T05:37:49+00:00",
-  "application_status_candidates": 127,
-  "application_status_open_now": 23,
-  "application_status_fetches": 7,
+  "application_status_checked_at": "2026-12-21T15:15:12+00:00",
+  "application_status_candidates": 129,
+  "application_status_open_now": 21,
+  "application_status_fetches": 19,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -33,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 18,
+  "employment_notices_excluded": 17,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -78,9 +78,9 @@
   ],
   "open_now_by_region": {
     "神奈川県": 5,
-    "横浜市": 9,
+    "横浜市": 8,
     "川崎市": 0,
-    "相模原市": 6,
+    "相模原市": 5,
     "藤沢市": 0,
     "茅ヶ崎市": 0,
     "横須賀市": 0,
@@ -95,16 +95,21 @@
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 7,
-  "open_now_high_value_exact_time": 6,
+  "open_now_exact_time": 6,
+  "open_now_high_value_exact_time": 5,
   "preparation_due_now": 7,
   "preparation_due_now_high_value": 6,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261219",
-    "to": "20261221"
+    "from": "20261220",
+    "to": "20261222"
   },
   "gbiz_items_seen": 10,
-  "gbiz_errors": [],
+  "gbiz_errors": [
+    {
+      "source": "法人情報更新",
+      "error": "HTTPError: HTTP Error 404: "
+    }
+  ],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }

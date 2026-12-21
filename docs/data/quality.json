@@ -1,14 +1,16 @@
 {
-  "checked_at": "2026-12-21T05:37:51+00:00",
+  "checked_at": "2026-12-21T15:15:13+00:00",
   "health": "warning",
   "health_label": "注意",
   "errors": [],
   "warnings": [
-    "締切確認注意 4件"
+    "締切確認注意 4件",
+    "gBizINFO注意 1件",
+    "gBizINFOデータがstaleです"
   ],
   "freshness_minutes": 0,
-  "open_now": 23,
-  "open_now_high_value": 12,
+  "open_now": 21,
+  "open_now_high_value": 11,
   "source_inventory": {
     "configured_sources": 21,
     "nonempty_sources": 21,
@@ -17,7 +19,7 @@
     "orphan_source_ids": []
   },
   "dedupe": {
-    "duplicate_revisions_removed": 8,
+    "duplicate_revisions_removed": 6,
     "duplicate_urls_removed": 0,
     "remaining_duplicate_urls": 0
   },
