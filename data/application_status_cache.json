@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-20T21:35:20+00:00",
+  "updated_at": "2026-12-21T05:37:49+00:00",
   "items": {
     "3e661dcc993e867268c9": {
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/green/2026/0714ppagakko.html",
@@ -694,8 +694,8 @@
     },
     "d9c4c723f9df6602c0ab": {
       "url": "https://www.pref.kanagawa.jp/docs/m2w/premiumshien/kanatoku.html",
-      "source_updated": "2026-12-10T00:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:25+00:00",
+      "source_updated": "2026-12-21T00:00:00+09:00",
+      "fetched_at": "2026-12-21T05:37:46+00:00",
       "facts": {
         "participation_deadline": "2026-12-04",
         "participation_deadline_at": "2026-12-04T23:59+09:00",
@@ -3125,8 +3125,8 @@
     },
     "1cc5ea87556b6fe7b54f": {
       "url": "https://www.pref.kanagawa.jp/docs/m2w/premiumshien/kanatoku-dantaiichiran.html",
-      "source_updated": "2026-12-10T00:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:28+00:00",
+      "source_updated": "2026-12-21T00:00:00+09:00",
+      "fetched_at": "2026-12-21T05:37:47+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -7406,6 +7406,28 @@
         "result_hit": false,
         "closed_hit": false,
         "participation_dates": [],
+        "generic_dates": []
+      }
+    },
+    "0e0c8dd0438d6b3d391d": {
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/seihor9.html",
+      "source_updated": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "fetched_at": "2026-12-21T05:37:45+00:00",
+      "facts": {
+        "participation_deadline": "2027-01-13",
+        "participation_deadline_at": "2027-01-13T23:59+09:00",
+        "participation_source": "申込期限",
+        "downstream_dates": [
+          "2026-01-06",
+          "2026-12-25",
+          "2027-01-19",
+          "2027-01-22"
+        ],
+        "result_hit": false,
+        "closed_hit": true,
+        "participation_dates": [
+          "2027-01-13"
+        ],
         "generic_dates": []
       }
     }

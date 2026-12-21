@@ -1,37 +1,21 @@
 {
-  "generated_at": "2026-12-20T21:35:14+00:00",
+  "generated_at": "2026-12-21T05:37:44+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1886,
-  "changes_this_run": 0,
+  "items_seen": 1893,
+  "changes_this_run": 147,
   "errors": [],
   "state_preserved": false,
-  "public_items": 433,
-  "public_duplicate_revisions_removed": 6,
+  "public_items": 442,
+  "public_duplicate_revisions_removed": 8,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-20T21:35:20+00:00",
-  "application_status_candidates": 136,
+  "application_status_checked_at": "2026-12-21T05:37:49+00:00",
+  "application_status_candidates": 127,
   "application_status_open_now": 23,
-  "application_status_fetches": 12,
+  "application_status_fetches": 7,
   "application_status_errors": [],
   "application_status_warnings": [
-    {
-      "title": "市立上溝中学校・市立大野北中学校プール修繕に係る条件付一般競争入札の実施について",
-      "warning": "公式ページ404。受付中にはしません"
-    },
-    {
-      "title": "市立旭中学校・市立大野南中学校プール修繕に係る条件付一般競争入札の実施について",
-      "warning": "公式ページ404。受付中にはしません"
-    },
-    {
-      "title": "市立清新中学校プール修繕に係る条件付一般競争入札の実施について",
-      "warning": "公式ページ404。受付中にはしません"
-    },
-    {
-      "title": "小田原競輪開催業務等包括委託事業者選定委員会のお知らせ",
-      "warning": "公式ページ404。受付中にはしません"
-    },
     {
       "title": "雨水浸水対策検討業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -49,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 15,
+  "employment_notices_excluded": 18,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -74,6 +58,7 @@
     "二宮町"
   ],
   "regions_seen": [
+    "三浦市",
     "二宮町",
     "伊勢原市",
     "大磯町",
@@ -88,6 +73,7 @@
     "神奈川県",
     "茅ヶ崎市",
     "藤沢市",
+    "逗子市",
     "鎌倉市"
   ],
   "open_now_by_region": {
