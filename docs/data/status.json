@@ -1,25 +1,21 @@
 {
-  "generated_at": "2026-12-21T22:38:59+00:00",
+  "generated_at": "2026-12-22T06:42:26+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1896,
-  "changes_this_run": 35,
+  "items_seen": 1902,
+  "changes_this_run": 152,
   "errors": [],
   "state_preserved": false,
-  "public_items": 444,
-  "public_duplicate_revisions_removed": 6,
+  "public_items": 437,
+  "public_duplicate_revisions_removed": 8,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-21T22:39:02+00:00",
-  "application_status_candidates": 131,
+  "application_status_checked_at": "2026-12-22T06:42:32+00:00",
+  "application_status_candidates": 130,
   "application_status_open_now": 21,
-  "application_status_fetches": 6,
+  "application_status_fetches": 8,
   "application_status_errors": [],
   "application_status_warnings": [
-    {
-      "title": "雨水浸水対策検討業務委託に係る条件付一般競争入札の実施について",
-      "warning": "公式ページ404。受付中にはしません"
-    },
     {
       "title": "相模原市公用車賃貸借契約（令和8年度3月契約分 副市長）に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -33,7 +29,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 16,
+  "employment_notices_excluded": 19,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -64,7 +60,6 @@
     "大磯町",
     "小田原市",
     "川崎市",
-    "平塚市",
     "座間市",
     "横浜市",
     "横須賀市",

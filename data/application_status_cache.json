@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-21T22:39:02+00:00",
+  "updated_at": "2026-12-22T06:42:32+00:00",
   "items": {
     "3e661dcc993e867268c9": {
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/green/2026/0714ppagakko.html",
@@ -5319,8 +5319,8 @@
     },
     "61b69f9c305663303ab7": {
       "url": "https://www.city.kamakura.kanagawa.jp/g-shisetsu/daiitisaunding.html",
-      "source_updated": "2026-11-27T08:02:38+09:00",
-      "fetched_at": "2026-12-19T05:08:58+00:00",
+      "source_updated": "2026-12-22T14:03:37+09:00",
+      "fetched_at": "2026-12-22T06:42:27+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6862,12 +6862,12 @@
     },
     "3007c15bb80827134654": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/keizai/kikaku-gekouhou.html",
-      "source_updated": "Tue, 15 Dec 2026 04:00:00 GMT",
-      "fetched_at": "2026-12-15T11:59:56+00:00",
+      "source_updated": "Tue, 22 Dec 2026 06:00:00 GMT",
+      "fetched_at": "2026-12-22T06:42:29+00:00",
       "facts": {
         "participation_deadline": "2026-12-22",
-        "participation_deadline_at": "2026-12-22T15:00+09:00",
-        "participation_source": "申込期限+申込欄:提出期間",
+        "participation_deadline_at": "2026-12-22T23:59+09:00",
+        "participation_source": "申込期限",
         "downstream_dates": [
           "2026-12-22",
           "2026-12-28",
@@ -7142,8 +7142,8 @@
     },
     "866816b94bcdbac1bbc5": {
       "url": "https://www.pref.kanagawa.jp/docs/hy8/cnt/f5586/1231673.html",
-      "source_updated": "2026-12-18T17:00:00+09:00",
-      "fetched_at": "2026-12-18T09:33:23+00:00",
+      "source_updated": "2026-12-22T09:00:00+09:00",
+      "fetched_at": "2026-12-22T06:42:31+00:00",
       "facts": {
         "participation_deadline": "2027-01-29",
         "participation_deadline_at": "2027-01-29T23:59+09:00",
@@ -7428,6 +7428,51 @@
         "closed_hit": true,
         "participation_dates": [
           "2027-01-13"
+        ],
+        "generic_dates": []
+      }
+    },
+    "a986fa8e015459ed7935": {
+      "url": "https://www.pref.kanagawa.jp/docs/u3x/komikare/koubo/komikare_jutakusyaboshu.html",
+      "source_updated": "2026-12-22T00:00:00+09:00",
+      "fetched_at": "2026-12-22T06:42:28+00:00",
+      "facts": {
+        "participation_deadline": "",
+        "participation_deadline_at": "",
+        "participation_source": "",
+        "downstream_dates": [
+          "2027-01-13",
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-30",
+          "2027-04-01",
+          "2028-03-31"
+        ],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [],
+        "generic_dates": []
+      }
+    },
+    "12b0741725c6df9f5395": {
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/iryoken.html",
+      "source_updated": "Tue, 22 Dec 2026 01:00:00 GMT",
+      "fetched_at": "2026-12-22T06:42:29+00:00",
+      "facts": {
+        "participation_deadline": "2027-01-07",
+        "participation_deadline_at": "2027-01-07T17:00+09:00",
+        "participation_source": "申込期限+申込欄:提出期間",
+        "downstream_dates": [
+          "2027-01-15",
+          "2027-01-20",
+          "2027-01-27",
+          "2027-02-04",
+          "2027-03-31"
+        ],
+        "result_hit": false,
+        "closed_hit": true,
+        "participation_dates": [
+          "2027-01-07"
         ],
         "generic_dates": []
       }
