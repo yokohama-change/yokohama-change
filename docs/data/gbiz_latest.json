@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T06:42:34+00:00",
+  "generated_at": "2026-12-22T16:44:35+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261220",
-    "to": "20261222"
+    "from": "20261221",
+    "to": "20261223"
   },
-  "count": 5,
+  "count": 1,
   "items": [
     {
       "signal_type": "法人情報更新",
@@ -15,42 +15,6 @@
       "corporate_number": "1010402011452",
       "name": "有限会社フレンドシップ",
       "location": "神奈川県横浜市青葉区美しが丘３丁目６番地６",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001171622",
-      "name": "株式会社ＧＴＡ",
-      "location": "神奈川県横浜市港北区新横浜３丁目６番地７",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001171655",
-      "name": "旭フーズ株式会社",
-      "location": "神奈川県横浜市中区山下町５１番地１読売横浜ビル２階（旭ロジスティクス株式会社内）",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001171663",
-      "name": "ハマナカダクト株式会社",
-      "location": "神奈川県横浜市港北区日吉本町４丁目８番３５－２１８号",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020003031584",
-      "name": "Ａ‐Ｏｎｅ　Ｍｕｓｉｃ　Ｅｎｔｅｒｔａｉｎｍｅｎｔ　ＪＡＰＡＮ合同会社",
-      "location": "神奈川県横浜市青葉区美しが丘１丁目１３番地１０吉村ビル１０７号",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],

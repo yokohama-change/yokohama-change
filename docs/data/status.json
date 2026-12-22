@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T06:42:26+00:00",
+  "generated_at": "2026-12-22T16:44:18+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1902,
-  "changes_this_run": 152,
+  "items_seen": 1907,
+  "changes_this_run": 66,
   "errors": [],
   "state_preserved": false,
-  "public_items": 437,
-  "public_duplicate_revisions_removed": 8,
+  "public_items": 435,
+  "public_duplicate_revisions_removed": 10,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-22T06:42:32+00:00",
-  "application_status_candidates": 130,
+  "application_status_checked_at": "2026-12-22T16:44:33+00:00",
+  "application_status_candidates": 131,
   "application_status_open_now": 21,
-  "application_status_fetches": 8,
+  "application_status_fetches": 21,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -25,11 +25,15 @@
       "warning": "公式ページ404。受付中にはしません"
     },
     {
+      "title": "第21回統一地方選挙期日前投票所事務一部業務委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
       "title": "さがみはら防災ガイドブック等配布等業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 19,
+  "employment_notices_excluded": 17,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -92,14 +96,14 @@
   },
   "open_now_exact_time": 6,
   "open_now_high_value_exact_time": 5,
-  "preparation_due_now": 7,
-  "preparation_due_now_high_value": 6,
+  "preparation_due_now": 5,
+  "preparation_due_now_high_value": 4,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261220",
-    "to": "20261222"
+    "from": "20261221",
+    "to": "20261223"
   },
-  "gbiz_items_seen": 5,
+  "gbiz_items_seen": 1,
   "gbiz_errors": [],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }
