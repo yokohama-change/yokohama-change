@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T05:58:39+00:00",
+  "generated_at": "2026-12-23T13:45:44+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1914,
-  "changes_this_run": 116,
+  "items_seen": 1916,
+  "changes_this_run": 99,
   "errors": [],
   "state_preserved": false,
-  "public_items": 446,
-  "public_duplicate_revisions_removed": 5,
+  "public_items": 445,
+  "public_duplicate_revisions_removed": 3,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-23T05:58:58+00:00",
-  "application_status_candidates": 131,
-  "application_status_open_now": 21,
-  "application_status_fetches": 25,
+  "application_status_checked_at": "2026-12-23T13:45:50+00:00",
+  "application_status_candidates": 133,
+  "application_status_open_now": 22,
+  "application_status_fetches": 12,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -41,7 +41,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 16,
+  "employment_notices_excluded": 14,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -66,7 +66,6 @@
     "二宮町"
   ],
   "regions_seen": [
-    "三浦市",
     "二宮町",
     "伊勢原市",
     "大磯町",
@@ -86,7 +85,7 @@
   ],
   "open_now_by_region": {
     "神奈川県": 5,
-    "横浜市": 8,
+    "横浜市": 9,
     "川崎市": 0,
     "相模原市": 5,
     "藤沢市": 0,
@@ -103,8 +102,8 @@
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 6,
-  "open_now_high_value_exact_time": 5,
+  "open_now_exact_time": 5,
+  "open_now_high_value_exact_time": 4,
   "preparation_due_now": 5,
   "preparation_due_now_high_value": 4,
   "gbiz_enabled": true,
