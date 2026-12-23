@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T23:04:25+00:00",
+  "generated_at": "2026-12-23T05:58:39+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1907,
-  "changes_this_run": 0,
+  "items_seen": 1914,
+  "changes_this_run": 116,
   "errors": [],
   "state_preserved": false,
-  "public_items": 435,
-  "public_duplicate_revisions_removed": 10,
+  "public_items": 446,
+  "public_duplicate_revisions_removed": 5,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-22T23:04:27+00:00",
+  "application_status_checked_at": "2026-12-23T05:58:58+00:00",
   "application_status_candidates": 131,
   "application_status_open_now": 21,
-  "application_status_fetches": 4,
+  "application_status_fetches": 25,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -31,9 +31,17 @@
     {
       "title": "さがみはら防災ガイドブック等配布等業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "2027年国際園芸博覧会 相模原市屋外庭園維持管理委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "低濃度PCB廃棄物運搬処理業務委託に関する一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 17,
+  "employment_notices_excluded": 16,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -64,6 +72,7 @@
     "大磯町",
     "小田原市",
     "川崎市",
+    "平塚市",
     "座間市",
     "横浜市",
     "横須賀市",
