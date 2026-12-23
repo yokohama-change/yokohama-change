@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T13:45:51+00:00",
+  "generated_at": "2026-12-23T20:40:46+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261221",
-    "to": "20261223"
+    "from": "20261222",
+    "to": "20261224"
   },
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "signal_type": "法人情報更新",
@@ -15,6 +15,15 @@
       "corporate_number": "1010402011452",
       "name": "有限会社フレンドシップ",
       "location": "神奈川県横浜市青葉区美しが丘３丁目６番地６",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1010601043742",
+      "name": "株式会社ネクスト",
+      "location": "神奈川県横浜市港北区新横浜２丁目６番２３号金子第二ビル",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],
