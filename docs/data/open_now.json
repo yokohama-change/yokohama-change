@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T20:40:39+00:00",
-  "count": 21,
-  "high_value_count": 10,
+  "generated_at": "2026-12-24T01:28:05+00:00",
+  "count": 22,
+  "high_value_count": 11,
   "items": [
     {
       "id": "85b2cd6378fb3c01f0a6",
@@ -156,6 +156,37 @@
       "deadline_time_exact": false,
       "preparation_days": 10,
       "preparation_start_date": "2026-12-25",
+      "preparation_status": "準備開始前",
+      "preparation_note": "YOKOHAMA CHANGE独自の準備目安です。公式期限・応募要件ではありません。"
+    },
+    {
+      "id": "ba6a5ca29fc6df156b91",
+      "title": "【公募型プロポーザル】小・中学生を対象とした国際平和学習プログラム業務委託",
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/shimin/heiwa-gakusyu.html",
+      "source_name": "横浜市 入札・契約",
+      "category": "入札・調達",
+      "opportunity_type": "受注機会",
+      "buyer_segments": [
+        "士業・補助金支援",
+        "入札・公共調達"
+      ],
+      "commercial_score": 87,
+      "urgency": 52,
+      "importance": 80,
+      "application_status": "受付中",
+      "participation_deadline": "2027-01-08",
+      "participation_deadline_at": "2027-01-08T17:00+09:00",
+      "days_left": 15,
+      "deadline_label": "残り15日",
+      "priority_tier": "高優先",
+      "status_confidence": "high",
+      "status_reason": "明示された新規参加期限（申込期限+申込欄:提出期間）を確認",
+      "detected_at": "2026-12-24T01:28:05+00:00",
+      "source_updated": "Wed, 23 Dec 2026 22:00:00 GMT",
+      "region": "横浜市",
+      "deadline_time_exact": true,
+      "preparation_days": 10,
+      "preparation_start_date": "2026-12-29",
       "preparation_status": "準備開始前",
       "preparation_note": "YOKOHAMA CHANGE独自の準備目安です。公式期限・応募要件ではありません。"
     },

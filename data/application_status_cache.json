@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-23T20:40:45+00:00",
+  "updated_at": "2026-12-24T01:28:14+00:00",
   "items": {
     "3e661dcc993e867268c9": {
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/green/2026/0714ppagakko.html",
@@ -1743,7 +1743,7 @@
     "5c23b19e4ba7580f9696": {
       "url": "https://www.city.fujisawa.kanagawa.jp/gesui-ka/wppp-proposal.html",
       "source_updated": "2026-12-02T16:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:34+00:00",
+      "fetched_at": "2026-12-24T01:28:09+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -2249,7 +2249,7 @@
     "99984976c5eee103ebef": {
       "url": "https://www.pref.kanagawa.jp/docs/nf5/cnt/f531594/p858388.html",
       "source_updated": "2026-12-09T00:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:38+00:00",
+      "fetched_at": "2026-12-24T01:28:12+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -3171,7 +3171,7 @@
     "6b521a8de1dad434ec29": {
       "url": "https://www.pref.kanagawa.jp/docs/td6/osirase/db2026-2.html",
       "source_updated": "2026-12-02T14:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:37+00:00",
+      "fetched_at": "2026-12-24T01:28:11+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -4857,8 +4857,8 @@
     },
     "02c88db0d4d9dda477e4": {
       "url": "https://www.city.odawara.kanagawa.jp/public-i/facilities/library/liblaryinfo/p43398.html",
-      "source_updated": "Tue, 24 Nov 2026 12:32:24 +0900",
-      "fetched_at": "2026-12-16T05:56:37+00:00",
+      "source_updated": "Wed, 23 Dec 2026 08:59:26 +0900",
+      "fetched_at": "2026-12-24T01:28:07+00:00",
       "facts": {
         "participation_deadline": "2026-12-07",
         "participation_deadline_at": "2026-12-07T23:59+09:00",
@@ -6076,7 +6076,7 @@
     "61e414e6e91e2c0b2e99": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/seisaku/09r_media.html",
       "source_updated": "Wed, 02 Dec 2026 07:00:00 GMT",
-      "fetched_at": "2026-12-17T00:03:36+00:00",
+      "fetched_at": "2026-12-24T01:28:10+00:00",
       "facts": {
         "participation_deadline": "2026-12-16",
         "participation_deadline_at": "2026-12-16T23:59+09:00",
@@ -6104,7 +6104,7 @@
     "ae942fdfab41cd95883b": {
       "url": "https://www.pref.kanagawa.jp/docs/md5/cnt/f190607/npokatsudokiban2026.html",
       "source_updated": "2026-12-02T00:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:36+00:00",
+      "fetched_at": "2026-12-24T01:28:10+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6119,7 +6119,7 @@
     "ea2fa5c152451604dcdd": {
       "url": "https://www.pref.kanagawa.jp/docs/xp8/cnt/f5917/index.html",
       "source_updated": "2026-12-02T00:00:00+09:00",
-      "fetched_at": "2026-12-17T00:03:38+00:00",
+      "fetched_at": "2026-12-24T01:28:11+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -6628,7 +6628,7 @@
     "251c94afd4dc4d7d0942": {
       "url": "https://www.city.sagamihara.kanagawa.jp/sangyo/1026667/1036744.html",
       "source_updated": "Wed, 09 Dec 2026 11:23:40 +0900",
-      "fetched_at": "2026-12-17T00:03:39+00:00",
+      "fetched_at": "2026-12-24T01:28:14+00:00",
       "facts": {
         "participation_deadline": "2027-12-21",
         "participation_deadline_at": "2027-12-21T23:59+09:00",
@@ -7584,6 +7584,30 @@
         "result_hit": false,
         "closed_hit": false,
         "participation_dates": [],
+        "generic_dates": []
+      }
+    },
+    "ba6a5ca29fc6df156b91": {
+      "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/shimin/heiwa-gakusyu.html",
+      "source_updated": "Wed, 23 Dec 2026 22:00:00 GMT",
+      "fetched_at": "2026-12-24T01:28:06+00:00",
+      "facts": {
+        "participation_deadline": "2027-01-08",
+        "participation_deadline_at": "2027-01-08T17:00+09:00",
+        "participation_source": "申込期限+申込欄:提出期間",
+        "downstream_dates": [
+          "2027-01-08",
+          "2027-01-15",
+          "2027-01-25",
+          "2027-01-28",
+          "2027-02-04",
+          "2027-02-16"
+        ],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [
+          "2027-01-08"
+        ],
         "generic_dates": []
       }
     }
