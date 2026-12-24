@@ -1,22 +1,13 @@
 {
-  "generated_at": "2026-12-24T10:19:20+00:00",
+  "generated_at": "2026-12-24T18:43:50+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261222",
-    "to": "20261224"
+    "from": "20261223",
+    "to": "20261225"
   },
-  "count": 2,
+  "count": 1,
   "items": [
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1010402011452",
-      "name": "有限会社フレンドシップ",
-      "location": "神奈川県横浜市青葉区美しが丘３丁目６番地６",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
