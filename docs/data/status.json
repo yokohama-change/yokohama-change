@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-25T10:28:37+00:00",
+  "generated_at": "2026-12-25T18:42:57+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1939,
-  "changes_this_run": 168,
+  "items_seen": 1934,
+  "changes_this_run": 40,
   "errors": [],
   "state_preserved": false,
   "public_items": 446,
   "public_duplicate_revisions_removed": 4,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-25T10:29:01+00:00",
+  "application_status_checked_at": "2026-12-25T18:43:03+00:00",
   "application_status_candidates": 126,
   "application_status_open_now": 16,
-  "application_status_fetches": 35,
+  "application_status_fetches": 8,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -33,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 28,
+  "employment_notices_excluded": 29,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -62,6 +62,7 @@
     "伊勢原市",
     "大磯町",
     "小田原市",
+    "川崎市",
     "座間市",
     "横浜市",
     "横須賀市",
@@ -98,8 +99,8 @@
   "preparation_due_now_high_value": 1,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261223",
-    "to": "20261225"
+    "from": "20261224",
+    "to": "20261226"
   },
   "gbiz_items_seen": 1,
   "gbiz_errors": [],
