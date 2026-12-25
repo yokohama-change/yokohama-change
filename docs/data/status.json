@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T01:19:07+00:00",
+  "generated_at": "2026-12-25T10:28:37+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1935,
-  "changes_this_run": 64,
+  "items_seen": 1939,
+  "changes_this_run": 168,
   "errors": [],
   "state_preserved": false,
-  "public_items": 451,
-  "public_duplicate_revisions_removed": 2,
+  "public_items": 446,
+  "public_duplicate_revisions_removed": 4,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-25T01:19:09+00:00",
-  "application_status_candidates": 130,
-  "application_status_open_now": 17,
-  "application_status_fetches": 4,
+  "application_status_checked_at": "2026-12-25T10:29:01+00:00",
+  "application_status_candidates": 126,
+  "application_status_open_now": 16,
+  "application_status_fetches": 35,
   "application_status_errors": [],
   "application_status_warnings": [
     {
-      "title": "第21回統一地方選挙期日前投票所事務一部業務委託に係る条件付一般競争入札の実施について",
+      "title": "さがみはら防災ガイドブック等配布等業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
     {
-      "title": "さがみはら防災ガイドブック等配布等業務委託に係る条件付一般競争入札の実施について",
+      "title": "第21回統一地方選挙期日前投票所事務一部業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
     {
@@ -33,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 21,
+  "employment_notices_excluded": 28,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -62,7 +62,6 @@
     "伊勢原市",
     "大磯町",
     "小田原市",
-    "平塚市",
     "座間市",
     "横浜市",
     "横須賀市",
@@ -76,7 +75,7 @@
   ],
   "open_now_by_region": {
     "神奈川県": 5,
-    "横浜市": 6,
+    "横浜市": 5,
     "川崎市": 0,
     "相模原市": 3,
     "藤沢市": 0,
@@ -93,8 +92,8 @@
     "大磯町": 0,
     "二宮町": 1
   },
-  "open_now_exact_time": 4,
-  "open_now_high_value_exact_time": 3,
+  "open_now_exact_time": 3,
+  "open_now_high_value_exact_time": 2,
   "preparation_due_now": 2,
   "preparation_due_now_high_value": 1,
   "gbiz_enabled": true,
