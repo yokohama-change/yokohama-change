@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T18:43:42+00:00",
+  "generated_at": "2026-12-25T01:19:07+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1930,
-  "changes_this_run": 87,
+  "items_seen": 1935,
+  "changes_this_run": 64,
   "errors": [],
   "state_preserved": false,
-  "public_items": 450,
+  "public_items": 451,
   "public_duplicate_revisions_removed": 2,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-24T18:43:47+00:00",
-  "application_status_candidates": 132,
+  "application_status_checked_at": "2026-12-25T01:19:09+00:00",
+  "application_status_candidates": 130,
   "application_status_open_now": 17,
-  "application_status_fetches": 7,
+  "application_status_fetches": 4,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -33,7 +33,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 18,
+  "employment_notices_excluded": 21,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -58,7 +58,6 @@
     "二宮町"
   ],
   "regions_seen": [
-    "三浦市",
     "二宮町",
     "伊勢原市",
     "大磯町",
