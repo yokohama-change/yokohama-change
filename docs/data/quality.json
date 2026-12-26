@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-26T01:10:09+00:00",
+  "checked_at": "2026-12-26T09:55:50+00:00",
   "health": "warning",
   "health_label": "注意",
   "errors": [],
   "warnings": [
-    "締切確認注意 4件"
+    "締切確認注意 5件"
   ],
   "freshness_minutes": 0,
   "open_now": 16,
@@ -17,7 +17,7 @@
     "orphan_source_ids": []
   },
   "dedupe": {
-    "duplicate_revisions_removed": 4,
+    "duplicate_revisions_removed": 7,
     "duplicate_urls_removed": 0,
     "remaining_duplicate_urls": 0
   },
