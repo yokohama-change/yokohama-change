@@ -1,13 +1,95 @@
 {
-  "generated_at": "2026-12-27T13:13:52+00:00",
+  "generated_at": "2026-12-27T19:45:16+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261225",
-    "to": "20261227"
+    "from": "20261226",
+    "to": "20261228"
   },
-  "count": 0,
-  "items": [],
+  "count": 9,
+  "items": [
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001049521",
+      "name": "株式会社ホームタウンよこはま",
+      "location": "神奈川県横浜市戸塚区品濃町５１７番地１",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001122583",
+      "name": "日本ライフケア株式会社",
+      "location": "神奈川県横浜市神奈川区沢渡１番地２Ｊプロ高島台ノースビル３－ＣＤ",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001157670",
+      "name": "株式会社Ｍｏｎｔ　Ｄ’ｏｒ",
+      "location": "神奈川県横浜市中区常盤町５丁目６８番地ＳＹＬＡＢＡＳＨＡＭＩＣＨＩ",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020001160030",
+      "name": "株式会社ＥＳＥＮＣＩＡ",
+      "location": "神奈川県横浜市鶴見区下野谷町４丁目１７７番地１ユナイト鶴見ジョアン・ピント１０９",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020002019135",
+      "name": "有限会社タケカワ",
+      "location": "神奈川県横浜市港南区港南５丁目９番７号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020002021025",
+      "name": "有限会社協栄",
+      "location": "神奈川県横浜市旭区上白根２丁目５７番２８号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020002068693",
+      "name": "有限会社野口プランニング",
+      "location": "神奈川県横浜市都筑区加賀原２丁目５番３６号",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020003032376",
+      "name": "合同会社いちについて",
+      "location": "神奈川県横浜市緑区竹山４丁目１番地３",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    },
+    {
+      "signal_type": "法人情報更新",
+      "signal_scope": "営業シグナル",
+      "is_current_opportunity": false,
+      "corporate_number": "1020003032392",
+      "name": "Ｌｉｌｙ　Ｌｉｆｅ合同会社",
+      "location": "神奈川県横浜市港北区綱島西２丁目１１－２－２０３",
+      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
+    }
+  ],
   "errors": [],
   "endpoint_mode": "v2-period-corporate-update-only",
   "note": "法人情報の更新シグナルです。現在募集中の調達・補助金ではありません。",
