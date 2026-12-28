@@ -1,92 +1,38 @@
 {
-  "generated_at": "2026-12-28T11:26:55+00:00",
+  "generated_at": "2026-12-28T22:26:00+00:00",
   "enabled": true,
   "stale": false,
   "period": {
-    "from": "20261226",
-    "to": "20261228"
+    "from": "20261227",
+    "to": "20261229"
   },
-  "count": 9,
+  "count": 3,
   "items": [
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1020001049521",
-      "name": "株式会社ホームタウンよこはま",
-      "location": "神奈川県横浜市戸塚区品濃町５１７番地１",
+      "corporate_number": "1020001088965",
+      "name": "株式会社トラストサポートサービス（閉鎖）",
+      "location": "神奈川県横浜市戸塚区戸塚町１９７５番地２３－９０２号",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     },
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1020001122583",
-      "name": "日本ライフケア株式会社",
-      "location": "神奈川県横浜市神奈川区沢渡１番地２Ｊプロ高島台ノースビル３－ＣＤ",
+      "corporate_number": "1020001171738",
+      "name": "株式会社つぼかわ",
+      "location": "神奈川県横浜市南区睦町２丁目２１０番地５",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     },
     {
       "signal_type": "法人情報更新",
       "signal_scope": "営業シグナル",
       "is_current_opportunity": false,
-      "corporate_number": "1020001157670",
-      "name": "株式会社Ｍｏｎｔ　Ｄ’ｏｒ",
-      "location": "神奈川県横浜市中区常盤町５丁目６８番地ＳＹＬＡＢＡＳＨＡＭＩＣＨＩ",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020001160030",
-      "name": "株式会社ＥＳＥＮＣＩＡ",
-      "location": "神奈川県横浜市鶴見区下野谷町４丁目１７７番地１ユナイト鶴見ジョアン・ピント１０９",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020002019135",
-      "name": "有限会社タケカワ",
-      "location": "神奈川県横浜市港南区港南５丁目９番７号",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020002021025",
-      "name": "有限会社協栄",
-      "location": "神奈川県横浜市旭区上白根２丁目５７番２８号",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020002068693",
-      "name": "有限会社野口プランニング",
-      "location": "神奈川県横浜市都筑区加賀原２丁目５番３６号",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020003032376",
-      "name": "合同会社いちについて",
-      "location": "神奈川県横浜市緑区竹山４丁目１番地３",
-      "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
-    },
-    {
-      "signal_type": "法人情報更新",
-      "signal_scope": "営業シグナル",
-      "is_current_opportunity": false,
-      "corporate_number": "1020003032392",
-      "name": "Ｌｉｌｙ　Ｌｉｆｅ合同会社",
-      "location": "神奈川県横浜市港北区綱島西２丁目１１－２－２０３",
+      "corporate_number": "1020005010009",
+      "name": "特定非営利活動法人クオリティワールド",
+      "location": "神奈川県横浜市磯子区洋光台４丁目４番１５号",
       "note": "法人情報の更新シグナルです。現在募集中の調達・補助金を意味しません。"
     }
   ],
