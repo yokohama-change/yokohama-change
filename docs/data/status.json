@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T19:45:11+00:00",
+  "generated_at": "2026-12-28T01:03:52+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1919,
-  "changes_this_run": 40,
+  "items_seen": 1922,
+  "changes_this_run": 37,
   "errors": [],
   "state_preserved": false,
-  "public_items": 444,
-  "public_duplicate_revisions_removed": 6,
+  "public_items": 442,
+  "public_duplicate_revisions_removed": 9,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-27T19:45:14+00:00",
+  "application_status_checked_at": "2026-12-28T01:03:56+00:00",
   "application_status_candidates": 126,
   "application_status_open_now": 16,
-  "application_status_fetches": 5,
+  "application_status_fetches": 8,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -22,6 +22,10 @@
     },
     {
       "title": "相模原市立ふじのこども園バス運行業務委託に係る条件付一般競争入札の実施について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
+    {
+      "title": "相模原市役所本庁舎（本館及び第一別館）設備劣化調査業務委託に係る条件付き一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
     },
     {
@@ -37,7 +41,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 28,
+  "employment_notices_excluded": 23,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
