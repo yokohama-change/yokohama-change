@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-28T01:03:56+00:00",
+  "updated_at": "2026-12-28T11:26:53+00:00",
   "items": {
     "3e661dcc993e867268c9": {
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/green/2026/0714ppagakko.html",
@@ -694,8 +694,8 @@
     },
     "d9c4c723f9df6602c0ab": {
       "url": "https://www.pref.kanagawa.jp/docs/m2w/premiumshien/kanatoku.html",
-      "source_updated": "2026-12-21T00:00:00+09:00",
-      "fetched_at": "2026-12-21T05:37:46+00:00",
+      "source_updated": "2026-12-28T17:00:00+09:00",
+      "fetched_at": "2026-12-28T11:26:45+00:00",
       "facts": {
         "participation_deadline": "2026-12-04",
         "participation_deadline_at": "2026-12-04T23:59+09:00",
@@ -2049,8 +2049,8 @@
     },
     "194995ccf5332ae2c197": {
       "url": "https://www.pref.kanagawa.jp/osirase/0502/kanagawa-datsutanso-portal/supports/index.html",
-      "source_updated": "2026-09-07T00:00:00+09:00",
-      "fetched_at": "2026-11-12T17:35:10+00:00",
+      "source_updated": "2026-12-28T17:00:00+09:00",
+      "fetched_at": "2026-12-28T11:26:47+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -3123,7 +3123,7 @@
     "1cc5ea87556b6fe7b54f": {
       "url": "https://www.pref.kanagawa.jp/docs/m2w/premiumshien/kanatoku-dantaiichiran.html",
       "source_updated": "2026-12-21T00:00:00+09:00",
-      "fetched_at": "2026-12-21T05:37:47+00:00",
+      "fetched_at": "2026-12-28T11:26:50+00:00",
       "facts": {
         "participation_deadline": "",
         "participation_deadline_at": "",
@@ -3249,18 +3249,16 @@
     },
     "75cb9765f79828ecda79": {
       "url": "https://www.city.fujisawa.kanagawa.jp/seisho/summer_school/r9.html",
-      "source_updated": "2026-11-11T00:00:00+09:00",
-      "fetched_at": "2026-12-02T15:06:53+00:00",
+      "source_updated": "2026-12-28T00:00:00+09:00",
+      "fetched_at": "2026-12-28T11:26:46+00:00",
       "facts": {
-        "participation_deadline": "2026-11-20",
-        "participation_deadline_at": "2026-11-20T23:59+09:00",
-        "participation_source": "受付期間",
+        "participation_deadline": "",
+        "participation_deadline_at": "",
+        "participation_source": "",
         "downstream_dates": [],
         "result_hit": false,
         "closed_hit": false,
-        "participation_dates": [
-          "2026-11-20"
-        ],
+        "participation_dates": [],
         "generic_dates": []
       }
     },
@@ -6857,8 +6855,8 @@
     },
     "3007c15bb80827134654": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/itaku/keizai/kikaku-gekouhou.html",
-      "source_updated": "Tue, 22 Dec 2026 06:00:00 GMT",
-      "fetched_at": "2026-12-22T06:42:29+00:00",
+      "source_updated": "Mon, 28 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-28T11:26:45+00:00",
       "facts": {
         "participation_deadline": "2026-12-22",
         "participation_deadline_at": "2026-12-22T23:59+09:00",
@@ -7407,7 +7405,7 @@
     "0e0c8dd0438d6b3d391d": {
       "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2027/itaku/kenko/seihor9.html",
       "source_updated": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "fetched_at": "2026-12-21T05:37:45+00:00",
+      "fetched_at": "2026-12-28T11:26:53+00:00",
       "facts": {
         "participation_deadline": "2027-01-13",
         "participation_deadline_at": "2027-01-13T23:59+09:00",
@@ -7601,6 +7599,57 @@
         "closed_hit": false,
         "participation_dates": [
           "2027-01-08"
+        ],
+        "generic_dates": []
+      }
+    },
+    "530e7199b526e7fa2b5d": {
+      "url": "https://www.town.oiso.kanagawa.jp/soshiki/kyoiku/gakkoukyouikuka/tantoujyouhou/kyusyoku/25303.html",
+      "source_updated": "2026-12-28T12:00:00+09:00",
+      "fetched_at": "2026-12-28T11:26:44+00:00",
+      "facts": {
+        "participation_deadline": "2026-11-30",
+        "participation_deadline_at": "2026-11-30T23:59+09:00",
+        "participation_source": "受付期間",
+        "downstream_dates": [],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [
+          "2026-11-30"
+        ],
+        "generic_dates": []
+      }
+    },
+    "36d9aad6c2bdf5a4826a": {
+      "url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/quick-charge-r8.html",
+      "source_updated": "2026-12-28T17:00:00+09:00",
+      "fetched_at": "2026-12-28T11:26:48+00:00",
+      "facts": {
+        "participation_deadline": "2026-12-28",
+        "participation_deadline_at": "2026-12-28T17:00+09:00",
+        "participation_source": "受付期間",
+        "downstream_dates": [],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [
+          "2026-12-28"
+        ],
+        "generic_dates": []
+      }
+    },
+    "06e7e6245df82870090e": {
+      "url": "https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/normal-charge_r8.html",
+      "source_updated": "2026-12-28T17:00:00+09:00",
+      "fetched_at": "2026-12-28T11:26:48+00:00",
+      "facts": {
+        "participation_deadline": "2026-12-28",
+        "participation_deadline_at": "2026-12-28T17:00+09:00",
+        "participation_source": "受付期間",
+        "downstream_dates": [],
+        "result_hit": false,
+        "closed_hit": false,
+        "participation_dates": [
+          "2026-12-28"
         ],
         "generic_dates": []
       }
