@@ -1,21 +1,25 @@
 {
-  "generated_at": "2026-12-29T07:03:16+00:00",
+  "generated_at": "2026-12-29T17:15:26+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1922,
-  "changes_this_run": 1,
+  "items_seen": 1921,
+  "changes_this_run": 0,
   "errors": [],
   "state_preserved": false,
   "public_items": 443,
   "public_duplicate_revisions_removed": 3,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-29T07:03:23+00:00",
+  "application_status_checked_at": "2026-12-29T17:15:38+00:00",
   "application_status_candidates": 126,
   "application_status_open_now": 17,
-  "application_status_fetches": 11,
+  "application_status_fetches": 18,
   "application_status_errors": [],
   "application_status_warnings": [
+    {
+      "title": "令和8年度相模原市自動運転実証運行業務委託に係る公募型プロポーザルの結果について",
+      "warning": "公式ページ404。受付中にはしません"
+    },
     {
       "title": "さがみはら防災ガイドブック等配布等業務委託に係る条件付一般競争入札の実施について",
       "warning": "公式ページ404。受付中にはしません"
@@ -107,8 +111,8 @@
   "preparation_due_now_high_value": 4,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261227",
-    "to": "20261229"
+    "from": "20261228",
+    "to": "20261230"
   },
   "gbiz_items_seen": 3,
   "gbiz_errors": [],
