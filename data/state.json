@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "updated_at": "2026-12-29T17:15:26+00:00",
+  "updated_at": "2026-12-29T23:35:47+00:00",
   "items": {
     "5eaefeab8d0646d575c3": {
       "fingerprint": "6745507a5749e0c710ab88f8637d483f2cae3079e1aa8f3cda50b7291d3c3f28",
@@ -3663,6 +3663,14 @@
       "fingerprint": "f08d31cf0707c6ae9b4b70dcf8ea4704c26fc7dfdf85ebcb7cf46127070d176d",
       "source_id": "yokohama_open_data"
     },
+    "6b5a50ca40b263735d9a": {
+      "fingerprint": "231b9dcebec025f8198fcacabc65cac98edb77d09ccb2c09a5acd4ee18568788",
+      "source_id": "kanagawa_pref_news"
+    },
+    "a1342e47db9d263ab92c": {
+      "fingerprint": "aa8ca42a441e605454dcb1db4ca0ad84d42ecb0a18caa9d89082a59c5e86abfc",
+      "source_id": "kanagawa_pref_news"
+    },
     "092e2543fac73c9be81a": {
       "fingerprint": "388728753d3d2692aeed2a8eea9a41f81e3b592cf4b273390b51a0871d64af7f",
       "source_id": "kanagawa_pref_news"
@@ -4053,14 +4061,6 @@
     },
     "48274af021c9244c4194": {
       "fingerprint": "ab819e4ba394bdc9924e29234e3cbe5d9e06fa3dfa7552ac0fb4780b086940bb",
-      "source_id": "kanagawa_pref_news"
-    },
-    "45270059b2646ee8c22d": {
-      "fingerprint": "ecbd30a5069092930f23bc322403350ce365a7ecc2400080259fed6a166b7d42",
-      "source_id": "kanagawa_pref_news"
-    },
-    "a66bd3d69b968e020b16": {
-      "fingerprint": "7ae601318d9c2bd47aeebc4fb19474c9322344dd35c9a015540bfbcc0858ea26",
       "source_id": "kanagawa_pref_news"
     },
     "5a0036772565c529d868": {
@@ -6459,6 +6459,10 @@
       "fingerprint": "46e23b08ded6278916a3a479e48a25e5e231f4a0af59626c907075d28fe28b78",
       "source_id": "hiratsuka_business"
     },
+    "b323ffbe7225539e30ff": {
+      "fingerprint": "0a9032863b460101717bfb83e6d637958f3728904135eac9badd22193aaddaa4",
+      "source_id": "odawara_topics"
+    },
     "c9b9216ec226d056d641": {
       "fingerprint": "9721da7ee474c74648ed8c6c7dfdbdfa9a763330d93727bb0fda7e2998c58ebd",
       "source_id": "odawara_topics"
@@ -6533,10 +6537,6 @@
     },
     "631df46f4aaa35bc0b5b": {
       "fingerprint": "19188524fd990d12b746923fa08dedf2c1ca218bc6f7fed40bd1349ac69142cb",
-      "source_id": "odawara_topics"
-    },
-    "3105ab9f1b9cfc58f05b": {
-      "fingerprint": "a8a4c252bc8c56fcfb7cc9b725f2d9cd289ebf81f9b5d6707968d628a88be498",
       "source_id": "odawara_topics"
     },
     "88d1529c15ee7218367d": {
