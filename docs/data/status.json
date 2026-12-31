@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T14:41:44+00:00",
+  "generated_at": "2026-12-31T21:23:40+00:00",
   "sources_total": 21,
   "sources_ok": 21,
-  "items_seen": 1900,
-  "changes_this_run": 0,
+  "items_seen": 1893,
+  "changes_this_run": 121,
   "errors": [],
   "state_preserved": false,
-  "public_items": 442,
-  "public_duplicate_revisions_removed": 4,
+  "public_items": 439,
+  "public_duplicate_revisions_removed": 1,
   "public_duplicate_urls_removed": 0,
   "application_status_version": 3,
-  "application_status_checked_at": "2026-12-31T14:41:49+00:00",
-  "application_status_candidates": 126,
+  "application_status_checked_at": "2026-12-31T21:23:44+00:00",
+  "application_status_candidates": 122,
   "application_status_open_now": 17,
-  "application_status_fetches": 9,
+  "application_status_fetches": 11,
   "application_status_errors": [],
   "application_status_warnings": [
     {
@@ -45,7 +45,7 @@
       "warning": "公式ページ404。受付中にはしません"
     }
   ],
-  "employment_notices_excluded": 17,
+  "employment_notices_excluded": 24,
   "support_period_candidates_checked": 1,
   "support_period_open_enriched": 0,
   "support_period_errors": [],
@@ -74,6 +74,7 @@
     "伊勢原市",
     "大磯町",
     "小田原市",
+    "川崎市",
     "平塚市",
     "座間市",
     "横浜市",
@@ -111,10 +112,15 @@
   "preparation_due_now_high_value": 4,
   "gbiz_enabled": true,
   "gbiz_period": {
-    "from": "20261229",
-    "to": "20261231"
+    "from": "20261230",
+    "to": "20270101"
   },
   "gbiz_items_seen": 3,
-  "gbiz_errors": [],
+  "gbiz_errors": [
+    {
+      "source": "法人情報更新",
+      "error": "HTTPError: HTTP Error 404: "
+    }
+  ],
   "gbiz_endpoint_mode": "v2-period-corporate-update-only"
 }
