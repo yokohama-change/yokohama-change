@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "updated_at": "2026-12-31T06:17:48+00:00",
+  "updated_at": "2026-12-31T14:41:44+00:00",
   "items": {
     "5eaefeab8d0646d575c3": {
       "fingerprint": "6745507a5749e0c710ab88f8637d483f2cae3079e1aa8f3cda50b7291d3c3f28",
@@ -2283,10 +2283,6 @@
       "fingerprint": "b28e7f610778183170f352f4e226fc0552cf442eee555822cf237619d50ade24",
       "source_id": "yokohama_open_data"
     },
-    "f435e749554909731def": {
-      "fingerprint": "a20aa1e6288e65f045dbd7ebb070978ca7bb7d216b9fa93ae13ed3d577fa5dc2",
-      "source_id": "yokohama_open_data"
-    },
     "ee1295512d940a0ba945": {
       "fingerprint": "a10f3a9ffcb0a4e11ba335a5646d63c52e614e319a2f261ced8fed81eea4685b",
       "source_id": "yokohama_open_data"
@@ -2887,32 +2883,12 @@
       "fingerprint": "cafafd1c381da4700d1393feb3bc45bf6e7e8af92ab13fe601d46f70d20ef67b",
       "source_id": "yokohama_open_data"
     },
-    "96f31dbffc858d3c6da8": {
-      "fingerprint": "6392fce6c6502e262816a07bcccc72add44ddd1c4eac9c02bfb01aeb6553e31a",
-      "source_id": "yokohama_open_data"
-    },
-    "ac255108b5ef570aaeef": {
-      "fingerprint": "4eafc28eb46d90efc1f9ade2eb24b0633662b0b2a623dc0efed5668094fefd69",
-      "source_id": "yokohama_open_data"
-    },
     "eec21d9fc3964a8e14f0": {
       "fingerprint": "6804ae2ea0ec579482c6ebbe385f934fcaebc9862d596d26e8a68b0c6e40c14c",
       "source_id": "yokohama_open_data"
     },
     "5ac35bfc24783b0c5575": {
       "fingerprint": "42149303b18e17a9280959237639e9fd613c51b9cec48d0c3405a56bf5273291",
-      "source_id": "yokohama_open_data"
-    },
-    "0b7a39d4615ee3983094": {
-      "fingerprint": "b1e6569cc7309375f69b1535e9aa3aa365f75c29e69fa72cf81676c0a12f6f55",
-      "source_id": "yokohama_open_data"
-    },
-    "3c00a97e2c42bca25921": {
-      "fingerprint": "a133dfc09e9d18a6dcd49cfa78a8af3c4b22c0451984bac8124d07eaa41c9dca",
-      "source_id": "yokohama_open_data"
-    },
-    "af0497419aca96699bd0": {
-      "fingerprint": "e98d9a66eb90acb1e66815c2c113689a0b146f0f917121df5d67b3dad53c9596",
       "source_id": "yokohama_open_data"
     },
     "6a153641e282a0c6fda6": {
@@ -3109,26 +3085,6 @@
     },
     "0312c472bd0bb2aa2f0c": {
       "fingerprint": "b08fdae2178276965d30c5c83c447a308b76af0b374d96d96df3b33617c7a282",
-      "source_id": "yokohama_open_data"
-    },
-    "61f9d0af7d7825b8b29a": {
-      "fingerprint": "5b3672378ba2d5bffdfaca952e0d3d0f365e4c4464d3939592676af5267994e6",
-      "source_id": "yokohama_open_data"
-    },
-    "8357969fb023af03ee76": {
-      "fingerprint": "37bcf951c1fd010f4fce4555ebef037dc3f6d751de15e73b66c4f291b8589e77",
-      "source_id": "yokohama_open_data"
-    },
-    "93db4c49432b979efe98": {
-      "fingerprint": "0bd12b8a2329e2b419a219c83f5fa4bdd8f8e776429556cfa3739c4c80fcd2b8",
-      "source_id": "yokohama_open_data"
-    },
-    "d5edbf14bfb44cc5e4a9": {
-      "fingerprint": "30c52ee7b5b78d962ada43a84a3d5c27cd024597d2d16a6453980a4b156e0596",
-      "source_id": "yokohama_open_data"
-    },
-    "2e7fa1a2b0a3640cd650": {
-      "fingerprint": "3c7b3169d7a19bc09ceaf1c74e0b750fe2f74262f8b4e953be324cebff0bc73b",
       "source_id": "yokohama_open_data"
     },
     "c7ebeaacb00166e0c044": {
@@ -3361,10 +3317,6 @@
     },
     "dc8552e149ff050adcf9": {
       "fingerprint": "5b201ceadba1841ca2dd785edc561a291db1a8eea956fc7d2c8c95a60be26296",
-      "source_id": "yokohama_open_data"
-    },
-    "f2e07e6adff769f03ff1": {
-      "fingerprint": "22422672487f131c8396fe5d34fdba429d08a7454085c9b07c2eb7c6decd6b0e",
       "source_id": "yokohama_open_data"
     },
     "ee6e2a6bfd3b912c0118": {
@@ -7401,10 +7353,6 @@
     },
     "255dfa2f514f12932ce2": {
       "fingerprint": "38e37b56c9bf953fd22e0abe848b374f60f6b09356722c82d08b50a4f3195bd1",
-      "source_id": "zama_news"
-    },
-    "05870058796366093921": {
-      "fingerprint": "b9d79b9c96d6b85ed99622a77ef2a3f5551ff21cef3eba73b98d0c212f33be7b",
       "source_id": "zama_news"
     },
     "d020ed458a6c71a6929c": {
