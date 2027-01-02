@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T23:35:43+00:00",
+  "checked_at": "2027-01-02T06:07:59+00:00",
   "health": "warning",
   "health_label": "注意",
   "errors": [],
@@ -19,7 +19,7 @@
     "orphan_source_ids": []
   },
   "dedupe": {
-    "duplicate_revisions_removed": 0,
+    "duplicate_revisions_removed": 1,
     "duplicate_urls_removed": 0,
     "remaining_duplicate_urls": 0
   },
